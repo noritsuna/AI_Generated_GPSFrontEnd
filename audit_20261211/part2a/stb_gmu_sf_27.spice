@@ -1,0 +1,48 @@
+* STB gmu_sf_27
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice sf
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.temp 27
+.option gmin=1e-12 reltol=1e-4
+
+
+.subckt gm_unit_r5_stb INP INN VTN VCM OUTP OUTN VDD VSS
+XMT1 s1 VTN VSS VSS nfet_03v3 L=2u W=20u nf=4   m=1
+XMT2 s2 VTN VSS VSS nfet_03v3 L=2u W=20u nf=4   m=1
+XM1 OUTN INP s1 VSS nfet_03v3 L=1u W=12u nf=2   m=1
+XM2 OUTP INN s2 VSS nfet_03v3 L=1u W=12u nf=2   m=1
+XMDEG1 s1 INP s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2 s1 INN s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMP1 OUTN vcmfb_inj VDD VDD pfet_03v3 L=2u W=20u nf=4   m=1
+XMP2 OUTP vcmfb_inj VDD VDD pfet_03v3 L=2u W=20u nf=4   m=1
+XMCT1 ct1 VTN VSS VSS nfet_03v3 L=2u W=10u nf=2   m=1
+XMCT2 ct2 VTN VSS VSS nfet_03v3 L=2u W=10u nf=2   m=1
+XMC1A VDD OUTP ct1 VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMC2A vcmfb VCM ct1 VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMC1B VDD OUTN ct2 VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMC2B vcmfb VCM ct2 VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMPCML vcmfb vcmfb VDD VDD pfet_03v3 L=2u W=10u nf=2   m=1
+L_BRK vcmfb vcmfb_inj 1k
+C_BRK vcmfb_inj vac_in 1k
+VAC vac_in 0 dc 0 ac 1
+.ends
+VDD vdd 0 3.3
+VSS vss 0 0
+VVCM vcm 0 1.8133
+VVTN vtn 0 1.12
+CL1 op 0 2p
+CL2 on 0 2p
+XDUT vcm vcm vtn vcm op on vdd vss gm_unit_r5_stb
+
+.control
+set num_threads=1
+set width=250
+ac dec 25 1 1g
+echo "===AC==="
+print v(xdut.vcmfb)
+quit
+.endc
+.end

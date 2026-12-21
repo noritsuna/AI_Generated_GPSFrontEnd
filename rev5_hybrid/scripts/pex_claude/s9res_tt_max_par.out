@@ -1,0 +1,31 @@
+s9_tt_max_par.txt T 1.1000000085914508e-05
+ TIA 6.5-11.0u complex spectrum (peak mV; + is the wanted side): -24.21MHz 1.948, -23.99MHz 3.167, -23.77MHz 1.293, -16.66MHz 0.606, -16.44MHz 2.021, -16.22MHz 1.571, +16.22MHz 1.628, +16.44MHz 2.094, +16.66MHz 0.630, +23.77MHz 3.165, +23.99MHz 7.996, +24.21MHz 4.967, +35.76MHz 0.664, +35.98MHz 0.530
+    band -8.0..-0.3 MHz: rms 0.406 mV (approx)
+    band +0.3..+8.0 MHz: rms 0.502 mV (approx)
+    band -0.3..+0.3 MHz: rms 0.027 mV (approx)
+    band +8.0..+40.0 MHz: rms 16.925 mV (approx)
+    band -40.0..-8.0 MHz: rms 7.783 mV (approx)
+     6.5- 7.0u: wanted    0.043 mV, image   0.034 mV, DC    +9.2/  +12.7 mV, rest rms   3.504 (below ~8 MHz   0.658) mV per channel
+     7.0- 7.5u: wanted    0.130 mV, image   0.082 mV, DC    +9.1/  +12.6 mV, rest rms   3.455 (below ~8 MHz   0.656) mV per channel
+     7.5- 8.0u: wanted    0.098 mV, image   0.009 mV, DC    +9.2/  +12.7 mV, rest rms   3.453 (below ~8 MHz   0.670) mV per channel
+     8.0- 8.5u: wanted    0.012 mV, image   0.038 mV, DC    +9.1/  +12.7 mV, rest rms   3.392 (below ~8 MHz   0.671) mV per channel
+     8.5- 9.0u: wanted    0.043 mV, image   0.055 mV, DC    +9.1/  +12.7 mV, rest rms   3.462 (below ~8 MHz   0.659) mV per channel
+     9.0- 9.5u: wanted    0.055 mV, image   0.013 mV, DC    +9.1/  +12.7 mV, rest rms   3.465 (below ~8 MHz   0.651) mV per channel
+     9.5-10.0u: wanted    0.086 mV, image   0.017 mV, DC    +9.1/  +12.7 mV, rest rms   3.470 (below ~8 MHz   0.648) mV per channel
+    10.0-10.5u: wanted    0.064 mV, image   0.029 mV, DC    +9.2/  +12.7 mV, rest rms   3.494 (below ~8 MHz   0.662) mV per channel
+    10.5-11.0u: wanted    0.041 mV, image   0.070 mV, DC    +9.0/  +12.7 mV, rest rms   3.414 (below ~8 MHz   0.658) mV per channel
+ ADC 6.5-11.0u complex spectrum (peak mV; + is the wanted side): +2.00MHz 87.076, +2.22MHz 72.686, +2.44MHz 65.956, +2.89MHz 57.921, +3.11MHz 88.742, +3.55MHz 65.086, +4.00MHz 183.072, +4.22MHz 153.135, +4.66MHz 80.998, +4.89MHz 85.102, +5.11MHz 141.444, +5.33MHz 102.136, +5.55MHz 81.370, +5.78MHz 74.207
+    band -8.0..-0.3 MHz: rms 24.620 mV (approx)
+    band +0.3..+8.0 MHz: rms 641.949 mV (approx)
+    band -0.3..+0.3 MHz: rms 11.865 mV (approx)
+    band +8.0..+40.0 MHz: rms 17.922 mV (approx)
+    band -40.0..-8.0 MHz: rms 10.676 mV (approx)
+     6.5- 7.0u: wanted  135.959 mV, image   0.923 mV, DC   +18.8/  -10.8 mV, rest rms  50.174 (below ~8 MHz  46.289) mV per channel
+     7.0- 7.5u: wanted   59.502 mV, image   2.878 mV, DC    -8.1/   +9.6 mV, rest rms  97.067 (below ~8 MHz  88.156) mV per channel
+     7.5- 8.0u: wanted  218.927 mV, image  12.500 mV, DC   -18.1/   +1.7 mV, rest rms  60.444 (below ~8 MHz  54.613) mV per channel
+     8.0- 8.5u: wanted   60.230 mV, image   6.914 mV, DC   +10.8/   +9.3 mV, rest rms  90.898 (below ~8 MHz  75.317) mV per channel
+     8.5- 9.0u: wanted  121.158 mV, image   1.968 mV, DC    +1.7/   -4.6 mV, rest rms  69.956 (below ~8 MHz  54.382) mV per channel
+     9.0- 9.5u: wanted   56.984 mV, image   1.088 mV, DC    +1.3/   +6.5 mV, rest rms  53.130 (below ~8 MHz  48.687) mV per channel
+     9.5-10.0u: wanted  207.785 mV, image   4.850 mV, DC    -9.0/   -3.7 mV, rest rms  48.460 (below ~8 MHz  45.390) mV per channel
+    10.0-10.5u: wanted   81.094 mV, image   9.179 mV, DC    -2.5/  +24.6 mV, rest rms  78.370 (below ~8 MHz  71.117) mV per channel
+    10.5-11.0u: wanted  123.313 mV, image  11.129 mV, DC    +3.5/  -28.2 mV, rest rms  54.699 (below ~8 MHz  48.223) mV per channel

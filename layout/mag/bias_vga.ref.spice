@@ -1,0 +1,33 @@
+.subckt bias_vga NB NBV PCM VDD VSS
+XMPA a2 pg VDD VDD pfet_03v3 L=2u W=32u nf=4  m=2
+XMPB pg pg VDD VDD pfet_03v3 L=2u W=32u nf=4  m=2
+XMA2 a2 a2 a VSS nfet_03v3 L=0.28u W=40u nf=8  m=1
+XMA a a VSS VSS nfet_03v3 L=0.28u W=40u nf=8  m=1
+XMCB pg a2 b VSS nfet_03v3 L=0.28u W=40u nf=8  m=4
+XMB b a r VSS nfet_03v3 L=0.28u W=40u nf=8  m=4
+XRB_0 VSS r VSS ppolyf_u_1k r_width=1u r_length=2u
+XRB_1 VSS r VSS ppolyf_u_1k r_width=1u r_length=2u
+XRB_2 VSS r VSS ppolyf_u_1k r_width=1u r_length=2u
+XMSP st VSS VDD VDD pfet_03v3 L=20u W=1u nf=1  m=1
+XMSN st NBV VSS VSS nfet_03v3 L=2u W=8u nf=1  m=1
+XMSU pg st VSS VSS nfet_03v3 L=1u W=1u nf=1  m=1
+XCPG VDD pg cap_mim_2f0_m4m5_noshield c_width=20e-6 c_length=20e-6 m=1
+XMPN NBV pg VDD VDD pfet_03v3 L=2u W=32u nf=4  m=1
+XMND NBV NBV VSS VSS nfet_03v3 L=2u W=20u nf=2  m=1
+XCNB NBV VSS cap_mim_2f0_m4m5_noshield c_width=20e-6 c_length=20e-6 m=1
+XRCA vcm VDD VSS ppolyf_u_1k r_width=1u r_length=34u
+XRCB VSS vcm VSS ppolyf_u_1k r_width=1u r_length=25u
+XRVA vref VDD VSS ppolyf_u_1k r_width=1u r_length=64u
+XRVB VSS vref VSS ppolyf_u_1k r_width=1u r_length=36u
+XMRT rs NBV VSS VSS nfet_03v3 L=2u W=40u nf=4  m=7
+XMRP ro vcm rs VSS nfet_03v3 L=0.28u W=40u nf=8  m=7
+XRRL0 rl1 VDD VSS ppolyf_u_1k r_width=1u r_length=2u
+XRRL1 ro rl1 VSS ppolyf_u_1k r_width=1u r_length=2u
+XMRC ro PCM VDD VDD pfet_03v3 L=1.5u W=5u nf=1  m=8
+XMOT ot NB VSS VSS nfet_03v3 L=2u W=16u nf=2  m=1
+XMI1 o1 ro ot VSS nfet_03v3 L=1u W=16u nf=2  m=1
+XMI2 PCM vref ot VSS nfet_03v3 L=1u W=16u nf=2  m=1
+XML1 o1 o1 VDD VDD pfet_03v3 L=2u W=8u nf=1  m=1
+XML2 PCM o1 VDD VDD pfet_03v3 L=2u W=8u nf=1  m=1
+XCPC VDD PCM cap_mim_2f0_m4m5_noshield c_width=30e-6 c_length=30e-6 m=1
+.ends

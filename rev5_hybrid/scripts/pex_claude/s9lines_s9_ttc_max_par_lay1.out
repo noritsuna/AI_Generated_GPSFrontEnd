@@ -1,0 +1,38 @@
+s9_ttc_max_par_lay1.txt
+  TIA 0.3-10 MHz: +4.025 MHz 212.6 uV, -4.101 MHz 148.7 uV, -0.324 MHz 65.5 uV, -8.259 MHz 55.3 uV, +8.144 MHz 50.3 uV, +6.142 MHz 44.9 uV
+  TIA 10-30 MHz: +16.365 MHz 2017.1 uV, -16.365 MHz 1913.3 uV, +12.283 MHz 115.6 uV, -12.188 MHz 102.9 uV, -20.447 MHz 81.8 uV
+  ADC 0.3-10 MHz: +4.082 MHz 971.64 mV, +3.376 MHz 167.68 mV, +2.441 MHz 157.62 mV, +8.144 MHz 154.19 mV, +5.245 MHz 145.92 mV, -8.106 MHz 103.80 mV
+  band sums (complex, amplitude): TIA 1.5-3 59.1 uV, 3-5 276.2 uV, 5-7 53.6 uV; ADC 1.5-3 220.1 mV, 3-5 1004.0 mV, 5-7 165.4 mV
+  per node (real signals, amplitude) at 4.082 MHz and 16.365 MHz; mean
+    vbp: 24.0 uV, 221.2 uV; mean 1.4126
+    vtn: 31.3 uV, 150.2 uV; mean 0.9536
+    vcm_bg: 3538.0 uV, 372.8 uV; mean 0.7806
+    vbg_mon: 32.2 uV, 130.3 uV; mean 1.1898
+    vcm_gm: 8.0 uV, 2906.6 uV; mean 1.8101
+    fs: 246.0 uV, 2096579.9 uV; mean 1.6457
+    fb: 22.5 uV, 2096166.7 uV; mean 1.6448
+    refck: 19.7 uV, 2096134.1 uV; mean 1.6608
+    tia_ip: 2931.9 uV, 1091.9 uV; mean 0.7913
+    tia_in: 2978.1 uV, 1505.4 uV; mean 0.7772
+    tia_qp: 3025.9 uV, 1376.9 uV; mean 0.7920
+    tia_qn: 2835.5 uV, 1685.1 uV; mean 0.7763
+    aip: 470202.8 uV, 22908.7 uV; mean 2.3612
+    ain: 482595.5 uV, 29243.2 uV; mean 2.3579
+    aqp: 506520.7 uV, 21594.5 uV; mean 2.3585
+    aqn: 498958.7 uV, 21242.5 uV; mean 2.3704
+    I_SIGN: 2017016.3 uV, 1795.0 uV; mean 1.4742
+    I_MAG: 717936.8 uV, 8513.2 uV; mean 2.0910
+    Q_SIGN: 2034204.4 uV, 1959.8 uV; mean 1.6085
+    Q_MAG: 715320.9 uV, 8369.6 uV; mean 2.4784
+    p0: 13.2 uV, 33.9 uV; mean 1.7880
+    p2: 9.9 uV, 118.1 uV; mean 1.7801
+    VCTRL: 7.0 uV, 16.8 uV; mean 1.4133
+    VC_HI: 0.3 uV, 9.4 uV; mean 0.0022
+    VC_LO: 0.3 uV, 152.5 uV; mean 0.0022
+    IBIAS: 41.3 uV, 42.1 uV; mean 0.4267
+    VBGT: 4.6 uV, 5.9 uV; mean 1.1898
+    i(VVDD): 10.6 uV, 146.0 uV; mean -0.0396
+    i(VVDDV): 0.4 uV, 26.8 uV; mean -0.0259
+    VSS: 0.3 uV, 9.4 uV; mean 0.0022
+    VDD: 1.1 uV, 26.8 uV; mean 3.2960
+    VDDV: 0.0 uV, 4.9 uV; mean 3.2974

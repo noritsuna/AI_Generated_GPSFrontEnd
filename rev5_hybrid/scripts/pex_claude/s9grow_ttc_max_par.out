@@ -1,0 +1,35 @@
+s9_ttc_max_par.txt record 1.5-9.50 us
+ TIA: window, wanted side: amplitude (uV) and mean frequency (MHz); image side: the same
+    2.0- 2.5u    2964.98  +3.20    2061.95  -2.80
+    2.5- 3.0u    1029.25  +2.03    1530.91  -1.77
+    3.0- 3.5u     803.26  +2.50    1005.85  -1.94
+    3.5- 4.0u     394.14  +4.88    1020.76  -3.37
+    4.0- 4.5u     483.67  +3.71    1231.33  -2.20
+    4.5- 5.0u     438.92  +3.61     449.47  -1.98
+    5.0- 5.5u     295.63  +2.79     273.90  -4.63
+    5.5- 6.0u     381.88  +3.29     373.37  -3.34
+    6.0- 6.5u     313.29  +4.18     295.24  -2.75
+    6.5- 7.0u     345.20  +4.07     386.92  -3.66
+    7.0- 7.5u     394.57  +4.05     467.26  -2.05
+    7.5- 8.0u     468.25  +3.32     649.82  -2.70
+    8.0- 8.5u     510.01  +4.06     721.32  -2.38
+    8.5- 9.0u     911.22  +3.65    1192.17  -2.19
+   wanted side: straight-line fit of log amplitude: -1.16 dB/us (first 2964.98, last 911.22 uV; max/min in the windows 10.0)
+   image side: straight-line fit of log amplitude: -1.20 dB/us (first 2061.95, last 1192.17 uV; max/min in the windows 7.5)
+ ADC: window, wanted side: amplitude (mV) and mean frequency (MHz); image side: the same
+    2.0- 2.5u    1988.41  +3.05     566.82  -4.30
+    2.5- 3.0u    1251.47  +2.17     578.73  -3.51
+    3.0- 3.5u     738.75  +2.83     334.30  -2.93
+    3.5- 4.0u    1060.17  +3.56     466.66  -3.13
+    4.0- 4.5u    1247.25  +3.90     147.52  -4.29
+    4.5- 5.0u     870.65  +4.03     250.76  -3.20
+    5.0- 5.5u    1047.27  +3.98     167.82  -4.83
+    5.5- 6.0u    1122.35  +3.93     185.01  -6.36
+    6.0- 6.5u    1245.55  +4.07     127.67  -6.01
+    6.5- 7.0u     994.24  +3.98     133.89  -5.69
+    7.0- 7.5u     600.95  +4.02      77.05  -3.62
+    7.5- 8.0u    1025.63  +4.39     101.40  -2.37
+    8.0- 8.5u     961.47  +4.07     130.51  -3.22
+    8.5- 9.0u    1358.50  +4.00     106.47  -3.34
+   wanted side: straight-line fit of log amplitude: -0.34 dB/us (first 1988.41, last 1358.50 mV; max/min in the windows 3.3)
+   image side: straight-line fit of log amplitude: -2.44 dB/us (first 566.82, last 106.47 mV; max/min in the windows 7.5)

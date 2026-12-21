@@ -1,0 +1,144 @@
+* NGSPICE file created from refbuf_r5.ext - technology: gf180mcuD
+
+.subckt refbuf_r5_MN_LOC_MT t IREF VSS
+X0 VSS IREF IREF VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X1 t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X2 t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 VSS IREF t VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X4 VSS IREF t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X5 t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X6 VSS IREF t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X7 IREF IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X8 t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X9 VSS IREF t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt refbuf_r5_MP1 d1 VDD
+X0 d1 d1 VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.5u
+X1 d1 d1 VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X2 VDD d1 d1 VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X3 VDD d1 d1 VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.5u
+.ends
+
+.subckt refbuf_r5_MP2 ao d1 VDD
+X0 ao d1 VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.5u
+X1 ao d1 VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X2 VDD d1 ao VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X3 VDD d1 ao VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.5u
+.ends
+
+.subckt refbuf_r5_CVCM vcm VSS
+X0 vcm VSS cap_mim_2f0_m4m5_noshield c_width=50u c_length=50u
+.ends
+
+.subckt refbuf_r5_CSL ao_ac ao
+X0 ao_ac ao cap_mim_2f0_m4m5_noshield c_width=25u c_length=25u
+.ends
+
+.subckt refbuf_r5_M1 t d1 vcm VSS
+X0 d1 vcm t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.5u
+X1 d1 vcm t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.5u
+X2 t vcm d1 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.5u
+X3 t vcm d1 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.5u
+.ends
+
+.subckt refbuf_r5_R1u_0 vcm VDD VSS
+X0 a_320_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X1 VDD a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X2 a_1580_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X3 a_1580_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X4 a_320_2086# VSS VSS ppolyf_u_1k r_width=1u r_length=10u
+X5 vcm a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X6 a_2000_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X7 a_n100_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X8 a_2000_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X9 a_n100_2086# vcm VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt refbuf_r5_M2 t ao ip VSS
+X0 ao ip t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.5u
+X1 ao ip t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.5u
+X2 t ip ao VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.5u
+X3 t ip ao VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.5u
+.ends
+
+.subckt refbuf_r5_S1_MN bo ao_ac VSS
+X0 bo ao_ac VSS VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt refbuf_r5_S1_MP bo ao_ac VDD
+X0 bo ao_ac VDD VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt refbuf_r5_R1u_1 vcm ip bo ao_ac VSS
+X0 a_13760_2086# a_12920_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X1 a_320_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X2 a_3260_2086# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X3 a_12080_2086# a_12920_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X4 a_7040_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X5 a_15020_2086# ip VSS ppolyf_u_1k r_width=1u r_length=10u
+X6 a_3260_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X7 a_5360_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X8 a_1580_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X9 a_8300_2086# a_9140_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X10 a_5360_2086# a_4520_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X11 a_8300_2086# a_7460_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X12 a_1580_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X13 a_3680_2086# a_4520_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X14 a_12080_2086# a_11240_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X15 a_320_2086# bo VSS ppolyf_u_1k r_width=1u r_length=10u
+X16 a_6620_2086# a_7460_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X17 a_15020_2086# a_14180_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X18 a_3680_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X19 a_10400_2086# a_11240_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X20 a_6620_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X21 a_2000_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X22 a_10400_2086# a_9560_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X23 a_13340_2086# a_14180_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X24 a_8720_2086# a_9560_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X25 a_4940_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X26 a_13340_2086# a_12500_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X27 a_8720_2086# a_7880_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X28 a_4940_2086# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X29 a_11660_2086# a_12500_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X30 a_15440_2086# ao_ac VSS ppolyf_u_1k r_width=1u r_length=10u
+X31 a_n100_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X32 a_7040_2086# a_7880_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X33 a_15440_2086# a_14600_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X34 a_11660_2086# a_10820_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X35 a_13760_2086# a_14600_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X36 a_2000_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X37 a_9980_2086# a_10820_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X38 a_n100_2086# vcm VSS ppolyf_u_1k r_width=1u r_length=10u
+X39 a_9980_2086# a_9140_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt refbuf_r5_CIN ip IN
+X0 ip IN cap_mim_2f0_m4m5_noshield c_width=32.01u c_length=32.01u
+.ends
+
+.subckt refbuf_r5_S2_MN OUT bo VSS
+X0 OUT bo VSS VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt refbuf_r5_S2_MP OUT bo VDD
+X0 OUT bo VDD VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt refbuf_r5 VSS VDD IN IREF OUT
+XXMN_LOC_MT XM2/t IREF VSS refbuf_r5_MN_LOC_MT
+XXMP1 XM1/d1 VDD refbuf_r5_MP1
+XXMP2 XM2/ao XM1/d1 VDD refbuf_r5_MP2
+XXCVCM XM1/vcm VSS refbuf_r5_CVCM
+XXCSL XCSL/ao_ac XM2/ao refbuf_r5_CSL
+XXM1 XM2/t XM1/d1 XM1/vcm VSS refbuf_r5_M1
+XXR1u_0 XM1/vcm VDD VSS refbuf_r5_R1u_0
+XXM2 XM2/t XM2/ao XM2/ip VSS refbuf_r5_M2
+XXS1_MN XS2_MP/bo XCSL/ao_ac VSS refbuf_r5_S1_MN
+XXS1_MP XS2_MP/bo XCSL/ao_ac VDD refbuf_r5_S1_MP
+XXR1u_1 XM1/vcm XM2/ip XS2_MP/bo XCSL/ao_ac VSS refbuf_r5_R1u_1
+XXCIN XM2/ip IN refbuf_r5_CIN
+XXS2_MN OUT XS2_MP/bo VSS refbuf_r5_S2_MN
+XXS2_MP OUT XS2_MP/bo VDD refbuf_r5_S2_MP
+.ends
+

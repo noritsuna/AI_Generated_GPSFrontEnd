@@ -1,0 +1,110 @@
+# Floorplanning
+# GNSS AFE rev.5 on the tall half slot: the design is at the north end of the die, the south part stays free
+# for the layout that shares the die.
+# CORE_AREA: only the north part of the die (the template has [442, 442, 1494, 4680]).  It ends 130 um below the
+# analog macro (the digital strip); the core ring (25 um x 2) below it ends at y = 2777 um.  In x the core is 32 um
+# wider on each side than the template (thinner vertical ring, config_0p5x1.yaml) for the standard-cell columns
+# between the side pads and the macro.
+FP_SIZING: absolute
+DIE_AREA: [0, 0, 1936, 5122]
+CORE_AREA: [410, 2532.16, 1526, 4680]      # 2026-11-30: 71 rows further south again (test row + probe pads: the macro is 1988.8 um high); 2026-11-29: 2810.48
+
+VERILOG_DEFINES: ["SLOT_0P5X1"]
+
+# Specify the pad instances for the padring
+# The pad frame is fixed: 72 pads (8 / 28 / 8 / 28) at the bond positions of the wafer.space template (default
+# bonding setup).  Used: the 8 north pads and the 9 / 10 northernmost pads of the east / west side.
+#
+# wafer.space run-2 0p5x1 COB mezzanine (pad ring U102): the template's power pad positions are wired to GND and to
+# supply rails (VDD_IO_x / VDD_CORE_x / PWR_AUX_x).  Rule here (2026-11-29):
+#   * COB GND positions                    -> dvss pads (north x = 899; east y = 813, 2485, 4157; west y = 965, 2485, 4157; south x = 899)
+#   * COB supply positions, design area    -> NOT used: foundry dvdd cell cut off the ring (cobvdd[*] = gf180mcu_gnss_io__vddx
+#                                             with a fill10_noVDD on each side, placed by pad_cfg.tcl): west / east y = 4309,
+#                                             north x = 1037 (inside afe_n_pad)
+#   * supplies of the design               -> dvdd pads on signal positions of the COB board, one in every ring piece
+#                                             (dvdd_pads[0..3]: west y = 4461 / 3245, east y = 4461 / 3397)
+#   * ring break between design and south  -> zone_brk_w / zone_brk_e (fill10_noVDD) below the last pad of the design
+#   * COB supply positions, south part     -> template dvdd pads (dvdd_pads[4..8]); they feed the ring of the south part only
+#   * the other positions of the south part keep a pad without core connection (nc[*]) for the other design
+
+# South (west -> east): nc x 3, DVSS (COB GND), DVDD (COB supply, south part), nc x 3
+PAD_SOUTH: [
+    "nc\\[0\\].pad",
+    "nc\\[1\\].pad",
+    "nc\\[2\\].pad",
+    "dvss_pads\\[6\\].pad",
+    "dvdd_pads\\[6\\].pad",
+    "nc\\[3\\].pad",
+    "nc\\[4\\].pad",
+    "nc\\[5\\].pad"
+]
+
+# East (south -> north): ... | zone break | FB (test), IBIAS, VBGT, AMUX (test pads, 2026-11-30) | DVDD, CLKOUT, Q_MAG, Q_SIGN, I_MAG, DVSS (COB GND), COB VDD (cut off), DVDD, I_SIGN
+PAD_EAST: [
+    "nc\\[6\\].pad",
+    "nc\\[7\\].pad",
+    "dvss_pads\\[5\\].pad",
+    "dvdd_pads\\[5\\].pad",
+    "nc\\[8\\].pad",
+    "nc\\[9\\].pad",
+    "nc\\[10\\].pad",
+    "nc\\[11\\].pad",
+    "nc\\[12\\].pad",
+    "nc\\[13\\].pad",
+    "nc\\[14\\].pad",
+    "nc\\[15\\].pad",
+    "nc\\[16\\].pad",
+    "dvss_pads\\[4\\].pad",
+    "cobvdd\\[3\\].pad",
+    "bidir\\[7\\].pad",
+    "tpad\\[4\\].pad",
+    "tpad\\[3\\].pad",
+    "tpad\\[2\\].pad",
+    "dvdd_pads\\[3\\].pad",
+    "bidir\\[4\\].pad",
+    "bidir\\[3\\].pad",
+    "bidir\\[2\\].pad",
+    "bidir\\[1\\].pad",
+    "dvss_pads\\[1\\].pad",
+    "cobvdd\\[1\\].pad",
+    "dvdd_pads\\[1\\].pad",
+    "bidir\\[0\\].pad"
+]
+
+# North (west -> east): one pad block, REFIN | AFCOUT | VDDV | VSS (COB GND) | [break] COB VDD (cut off) [break] | VDDA | RF | VSS
+# (8 pads on the 138 um template pitch; the ring breaks at its two ends are placed by pad_cfg.tcl)
+PAD_NORTH: [
+    afe_n_pad
+]
+
+# West (south -> north): ... | zone break | REFCK (test), ATQ, ATI (test pads, 2026-11-30) | DVDD, RST_N, SDO, SDI, CS_N, SCLK, DVSS (COB GND), COB VDD (cut off), DVDD, VCTRL
+PAD_WEST: [
+    "nc\\[17\\].pad",
+    "nc\\[18\\].pad",
+    "nc\\[19\\].pad",
+    "dvss_pads\\[3\\].pad",
+    "dvdd_pads\\[4\\].pad",
+    "nc\\[20\\].pad",
+    "nc\\[21\\].pad",
+    "nc\\[22\\].pad",
+    "nc\\[23\\].pad",
+    "nc\\[24\\].pad",
+    "nc\\[25\\].pad",
+    "nc\\[26\\].pad",
+    "nc\\[27\\].pad",
+    "dvss_pads\\[2\\].pad",
+    "cobvdd\\[2\\].pad",
+    "bidir\\[6\\].pad",
+    "tpad\\[1\\].pad",
+    "tpad\\[0\\].pad",
+    "dvdd_pads\\[2\\].pad",
+    rst_n_pad,
+    "bidir\\[5\\].pad",
+    "inputs\\[0\\].pad",
+    "inputs\\[1\\].pad",
+    clk_pad,
+    "dvss_pads\\[0\\].pad",
+    "cobvdd\\[0\\].pad",
+    "dvdd_pads\\[0\\].pad",
+    vctrl_pad
+]

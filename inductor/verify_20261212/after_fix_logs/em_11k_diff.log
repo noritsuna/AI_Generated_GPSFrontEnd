@@ -1,0 +1,120 @@
+openEMS - fixed number of threads: 4
+openEMS - verbose level 1
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version v0.37.0-87-gccb4472
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: v0.7.0-11-g7a24c75
+		hdf5   -- Version: 1.10.10
+		          compiled against: HDF5 library version: 1.10.10
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		zlib   -- Version: 1.3
+		          compiled against: 1.3
+
+Create FDTD operator (compressed SSE + multi-threading)
+Memory: 44.5 GiB available, the engine needs at least 0.0 GiB
+Building the operator on 4 threads.
+Operator: 2157 distinct materials for 274995 nodes (3637 in the tables of the build threads)
+Operator: 2352 entries in the material table with the extensions, 448 KiB
+Compressing the FDTD operator... this may take a while...
+------- Stat: FDTD Operator -------
+Dimensions		: 97x105x27 = 274995 Cells (0.274995 MCells)
+Size of Operator	: 13199760 Byte (12.5883 MiB) 
+Size of Field-Data	: 6599880 Byte (6.29414 MiB) 
+-----------------------------------
+Background materials (epsR/mueR/kappa/sigma): 1/1/0/0
+-----------------------------------
+Number of PEC edges	: 8
+in x direction		: 0
+in y direction		: 4
+in z direction		: 4
+-----------------------------------
+Timestep (s)		: 2.26393e-15
+Timestep method name	: Rennings_2
+Nyquist criteria (TS)	: 8834
+Nyquist criteria (s)	: 1.99996e-11
+-----------------------------------
+SSE compression enabled	: yes
+Unique SSE operators	: 2019
+-----------------------------------
+-----------------------------------
+--- Excitation Extension ---
+Voltage excitations	: 8	 (8, 0, 0)
+Current excitations	: 0	 (0, 0, 0)
+Excitation Length (TS)	: 105451
+Excitation Length (s)	: 2.38734e-10
+--- Mur ABC Extension ---
+ Active direction	: x at line: 0
+--- Mur ABC Extension ---
+ Active direction	: x at line: 96
+--- Mur ABC Extension ---
+ Active direction	: y at line: 0
+--- Mur ABC Extension ---
+ Active direction	: y at line: 104
+--- Mur ABC Extension ---
+ Active direction	: z at line: 26
+--- Conducting Sheet Extension ---
+ Max. Dispersion Order N = 2
+ N=0:	 Active cells		: 928
+ N=0:	 Voltage ADE is 	: On
+ N=0:	 Voltage Lor-ADE is 	: Off
+ N=0:	 Current ADE is 	: Off
+ N=0:	 Current Lor-ADE is 	: Off
+ N=1:	 Active cells		: 928
+ N=1:	 Voltage ADE is 	: On
+ N=1:	 Voltage Lor-ADE is 	: Off
+ N=1:	 Current ADE is 	: Off
+ N=1:	 Current Lor-ADE is 	: Off
+--- Series/Parallel Lumped RLC load ---
+Active cells		: 0
+-----------------------------------
+Creation time for operator: 0.761922 s
+FDTD simulation size: 97x105x27 --> 274995 FDTD cells 
+FDTD timestep is: 2.26393e-15 s; Nyquist rate: 8834 timesteps @2.50005e+10 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 105451 timesteps (2.38734e-10s)
+Max. number of timesteps: 180000 ( --> 1.70695 * Excitation signal length)
+openEMS::SetupFDTD: Warning, max. number of timesteps is smaller than three times the excitation. 
+	You may want to choose a higher number of max. timesteps... 
+Create FDTD engine (compressed SSE + multi-threading)
+Setting up processing...
+Setup time: 0.768435 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+Evaluating the end criteria every 8834 timestep(s) during the first 60 s, with the progress report after that
+Multithreaded engine using 4 threads. Utilization: (25;24;24;24)
+[@        5s] Timestep:         6624 || Speed:  337.3 MC/s ( 1226 TS/s) || Energy: ~0.00e+00 (- 0.00dB)
+[@       10s] Timestep:        13248 || Speed:  340.5 MC/s ( 1238 TS/s) || Energy: ~1.36e-23 (- 0.00dB)
+[@       15s] Timestep:        19872 || Speed:  357.2 MC/s ( 1299 TS/s) || Energy: ~2.15e-21 (- 0.00dB)
+[@       20s] Timestep:        26496 || Speed:  380.8 MC/s ( 1385 TS/s) || Energy: ~2.15e-21 (- 0.00dB)
+[@       26s] Timestep:        33120 || Speed:  339.3 MC/s ( 1234 TS/s) || Energy: ~9.59e-20 (- 0.00dB)
+[@       31s] Timestep:        41952 || Speed:  427.8 MC/s ( 1556 TS/s) || Energy: ~1.47e-18 (- 0.00dB)
+[@       36s] Timestep:        48576 || Speed:  356.2 MC/s ( 1295 TS/s) || Energy: ~1.54e-17 (- 0.00dB)
+[@       42s] Timestep:        55200 || Speed:  320.3 MC/s ( 1165 TS/s) || Energy: ~1.88e-17 (- 0.00dB)
+[@       47s] Timestep:        61824 || Speed:  375.8 MC/s ( 1367 TS/s) || Energy: ~1.88e-17 (- 0.00dB)
+[@       53s] Timestep:        68448 || Speed:  316.2 MC/s ( 1150 TS/s) || Energy: ~6.06e-17 (- 0.00dB)
+[@       58s] Timestep:        75072 || Speed:  322.7 MC/s ( 1173 TS/s) || Energy: ~4.51e-18 (-11.28dB)
+Evaluating the end criteria with the progress report only from here on
+[@     1m04s] Timestep:        79488 || Speed:  228.2 MC/s (  830 TS/s) || Energy: ~5.11e-18 (-10.74dB)
+[@     1m08s] Timestep:        88320 || Speed:  502.2 MC/s ( 1826 TS/s) || Energy: ~1.31e-19 (-26.64dB)
+[@     1m14s] Timestep:        94944 || Speed:  348.7 MC/s ( 1268 TS/s) || Energy: ~3.27e-20 (-32.68dB)
+[@     1m19s] Timestep:       101568 || Speed:  336.5 MC/s ( 1224 TS/s) || Energy: ~1.41e-20 (-36.33dB)
+[@     1m25s] Timestep:       108192 || Speed:  324.8 MC/s ( 1181 TS/s) || Energy: ~8.70e-21 (-38.43dB)
+[@     1m30s] Timestep:       114816 || Speed:  319.3 MC/s ( 1161 TS/s) || Energy: ~7.19e-21 (-39.26dB)
+[@     1m36s] Timestep:       121440 || Speed:  318.5 MC/s ( 1158 TS/s) || Energy: ~6.56e-21 (-39.66dB)
+[@     1m40s] Timestep:       125856 || Speed:  298.3 MC/s ( 1085 TS/s) || Energy: ~6.33e-21 (-39.81dB)
+[@     1m45s] Timestep:       132480 || Speed:  377.7 MC/s ( 1374 TS/s) || Energy: ~6.14e-21 (-39.94dB)
+[@     1m50s] Timestep:       139104 || Speed:  384.7 MC/s ( 1399 TS/s) || Energy: ~6.04e-21 (-40.02dB)
+RunFDTD: end-criteria of -40dB reached after 139104 timesteps (-40.02dB)
+Time for 139104 iterations with 274995 cells : 110.191 sec
+Speed: 347.151 MCells/s 
+[OpenEMS] Cell=vco_oct_sym_3t | Metal5=11kA/9kA (1.0 um) | Mode=diff | BC=MUR | Threads=4
+[OpenEMS] Freq=0.5..12.0 GHz (231 pts) | sub_sigma=10.0 S/m
+[OpenEMS] Mesh=97x105x27 (275.0 kCells) | CSX=/home/noritsuna/GPS/inductor/out/vco_oct_sym_3t_11k_diff_csx.xml
+[DONE] Runtime: 111.1 s | Mesh: 97x105x27 | Port tail decay: -93.4 dB
+       Mohan est.  : L = 2.176 nH
+       @ 3.150 GHz : L_diff = 2.124 nH | R = 8.10 ohm | Q_diff = 5.19
+       Peak Q_diff : 7.89 @ 7.55 GHz | f_SRF = None GHz
+       Outputs     : /home/noritsuna/GPS/inductor/out/vco_oct_sym_3t_11k_diff_em.json, /home/noritsuna/GPS/inductor/out/vco_oct_sym_3t_11k_diff_em.png

@@ -1,0 +1,126 @@
+.subckt nor2 A B Y VDD VSS
+XMN1 Y A VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMN2 Y B VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMP1 n1 A VDD VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XMP2 Y B n1 VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+.ends
+.subckt gm_unit_r5 INP INN VTN VCM OUTP OUTN VDD VSS
+XMT1 s1 VTN VSS VSS nfet_03v3 L=2u W=20u nf=4   m=1
+XMT2 s2 VTN VSS VSS nfet_03v3 L=2u W=20u nf=4   m=1
+XM1 OUTN INP s1 VSS nfet_03v3 L=1u W=12u nf=2   m=1
+XM2 OUTP INN s2 VSS nfet_03v3 L=1u W=12u nf=2   m=1
+XMDEG1 s1 INP s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2 s1 INN s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMP1 OUTN vcmfb VDD VDD pfet_03v3 L=2u W=20u nf=4   m=1
+XMP2 OUTP vcmfb VDD VDD pfet_03v3 L=2u W=20u nf=4   m=1
+XMCT1 ct1 VTN VSS VSS nfet_03v3 L=2u W=10u nf=2   m=1
+XMCT2 ct2 VTN VSS VSS nfet_03v3 L=2u W=10u nf=2   m=1
+XMC1A VDD OUTP ct1 VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMC2A vcmfb VCM ct1 VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMC1B VDD OUTN ct2 VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMC2B vcmfb VCM ct2 VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMPCML vcmfb vcmfb VDD VDD pfet_03v3 L=2u W=10u nf=2   m=1
+.ends
+.subckt nand2 A B Y VDD VSS
+XMN1 Y A n1 VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMN2 n1 B VSS VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMP1 Y A VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XMP2 Y B VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+.ends
+.subckt inv_dig A Y VDD VSS
+XMN Y A VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMP Y A VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+.ends
+.subckt gm_master_r5 REFCK IREF VCM BWK BWN VTN VDD VSS
+XC0 REFCK ckb VDD VSS inv_dig
+XNA REFCK p2b a1 VDD VSS nor2
+XA1 a1 a2 VDD VSS inv_dig
+XA2 a2 p1b VDD VSS inv_dig
+XA3 p1b p1 VDD VSS inv_dig
+XNB ckb p1b b1 VDD VSS nor2
+XB1 b1 b2 VDD VSS inv_dig
+XB2 b2 p2b VDD VSS inv_dig
+XB3 p2b p2 VDD VSS inv_dig
+XMN_LOC IREF IREF VSS VSS nfet_03v3 L=2u W=16u nf=4   m=1
+XMN_S1 pb0 IREF VSS VSS nfet_03v3 L=2u W=4u nf=1   m=1
+XMP_S1 pb0 pb0 VDD VDD pfet_03v3 L=2u W=32u nf=8   m=1
+XMP_S2 nb0 pb0 VDD VDD pfet_03v3 L=2u W=4u nf=1   m=1
+XMN_S2 nb0 nb0 VSS VSS nfet_03v3 L=2u W=2u nf=1   m=1
+XMN_P1 pb_loc IREF VSS VSS nfet_03v3 L=2u W=16u nf=4   m=1
+XMP_P1 pb_loc pb_loc VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XGMREP gn gp VTN VCM gp gn VDD VSS gm_unit_r5
+XMPGM gp pb0 VDD VDD pfet_03v3 L=2u W=8u nf=2   m=1
+XMNGM gn nb0 VSS VSS nfet_03v3 L=2u W=4u nf=2   m=1
+XIBWK BWK bww VDD VSS inv_dig
+XIBWN BWN bwnb VDD VSS inv_dig
+XMPSC sp pb0 VDD VDD pfet_03v3 L=2u W=4u nf=1   m=1
+XMNSC sn nb0 VSS VSS nfet_03v3 L=2u W=2u nf=1   m=1
+XCSP sp VCM cap_mim_2f0_m4m5_noshield c_width=45e-6 c_length=45e-6 m=1
+XCSN sn VCM cap_mim_2f0_m4m5_noshield c_width=45e-6 c_length=45e-6 m=1
+XS1AN_BASE sp p1 ca_BASE VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XS1AP_BASE sp p1b ca_BASE VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XD1AN_BASE ca_BASE p1b ca_BASE VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XD1AP_BASE ca_BASE p1 ca_BASE VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XS1BN_BASE sn p1 cb_BASE VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XS1BP_BASE sn p1b cb_BASE VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XD1BN_BASE cb_BASE p1b cb_BASE VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XD1BP_BASE cb_BASE p1 cb_BASE VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XS2AN_BASE ca_BASE p2 VCM VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XS2AP_BASE ca_BASE p2b VCM VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XD2AN_BASE ca_BASE p2b ca_BASE VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XD2AP_BASE ca_BASE p2 ca_BASE VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XS2BN_BASE cb_BASE p2 VCM VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XS2BP_BASE cb_BASE p2b VCM VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XD2BN_BASE cb_BASE p2b cb_BASE VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XD2BP_BASE cb_BASE p2 cb_BASE VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XCMA_BASE ca_BASE cb_BASE cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=6
+XCMB_BASE cb_BASE ca_BASE cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=6
+XN_TN p1 bwnb p1n_b VDD VSS nand2
+XI_TN p1n_b p1n VDD VSS inv_dig
+XN_TW p1 bww p1w_b VDD VSS nand2
+XI_TW p1w_b p1w VDD VSS inv_dig
+XS1AN_TRN sp p1n ca_TRN VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XS1AP_TRN sp p1n_b ca_TRN VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XD1AN_TRN ca_TRN p1n_b ca_TRN VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XD1AP_TRN ca_TRN p1n ca_TRN VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XS1BN_TRN sn p1n cb_TRN VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XS1BP_TRN sn p1n_b cb_TRN VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XD1BN_TRN cb_TRN p1n_b cb_TRN VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XD1BP_TRN cb_TRN p1n cb_TRN VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XS2AN_TRN ca_TRN p2 VCM VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XS2AP_TRN ca_TRN p2b VCM VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XD2AN_TRN ca_TRN p2b ca_TRN VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XD2AP_TRN ca_TRN p2 ca_TRN VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XS2BN_TRN cb_TRN p2 VCM VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XS2BP_TRN cb_TRN p2b VCM VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XD2BN_TRN cb_TRN p2b cb_TRN VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XD2BP_TRN cb_TRN p2 cb_TRN VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XCMA_TRN ca_TRN cb_TRN cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=1
+XCMB_TRN cb_TRN ca_TRN cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=2
+XS1AN_TRW sp p1w ca_TRW VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XS1AP_TRW sp p1w_b ca_TRW VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XD1AN_TRW ca_TRW p1w_b ca_TRW VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XD1AP_TRW ca_TRW p1w ca_TRW VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XS1BN_TRW sn p1w cb_TRW VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XS1BP_TRW sn p1w_b cb_TRW VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XD1BN_TRW cb_TRW p1w_b cb_TRW VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XD1BP_TRW cb_TRW p1w cb_TRW VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XS2AN_TRW ca_TRW p2 VCM VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XS2AP_TRW ca_TRW p2b VCM VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XD2AN_TRW ca_TRW p2b ca_TRW VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XD2AP_TRW ca_TRW p2 ca_TRW VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XS2BN_TRW cb_TRW p2 VCM VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XS2BP_TRW cb_TRW p2b VCM VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XD2BN_TRW cb_TRW p2b cb_TRW VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XD2BP_TRW cb_TRW p2 cb_TRW VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XCMA_TRW ca_TRW cb_TRW cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=1
+XCMB_TRW cb_TRW ca_TRW cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=2
+XMEOT eot pb_loc VDD VDD pfet_03v3 L=2u W=16u nf=4   m=1
+XMEM1 eo1 gp eot VDD pfet_03v3 L=2u W=16u nf=2   m=1
+XMEM2 VTN sp eot VDD pfet_03v3 L=2u W=16u nf=2   m=1
+XMEM3 eo1 sn eot VDD pfet_03v3 L=2u W=16u nf=2   m=1
+XMEM4 VTN gn eot VDD pfet_03v3 L=2u W=16u nf=2   m=1
+XMEL1 eo1 eo1 VSS VSS nfet_03v3 L=2u W=8u nf=2   m=1
+XMEL2 VTN eo1 VSS VSS nfet_03v3 L=2u W=8u nf=2   m=1
+XCINT VTN VSS cap_mim_2f0_m4m5_noshield c_width=86.6e-6 c_length=86.6e-6 m=1
+.ends

@@ -1,0 +1,13 @@
+* Compact Yue-Wong Pi-Model extracted from OpenEMS 3D FDTD
+* Cell: bare_dut7_sq_3t_w14_d100 | Fit frequency: 3.128 GHz
+.subckt bare_dut7_sq_3t_w14_d100_pi p1 p2 gnd
+Rs    p1   n_mid 6.0043
+Ls    n_mid p2   1.9123n
+Cp    p1   p2    2.00f
+Cox1  p1   n_s1  112.19f
+Rsub1 n_s1 gnd   349.1
+Csub1 n_s1 gnd   33.66f
+Cox2  p2   n_s2  112.19f
+Rsub2 n_s2 gnd   349.1
+Csub2 n_s2 gnd   33.66f
+.ends bare_dut7_sq_3t_w14_d100_pi

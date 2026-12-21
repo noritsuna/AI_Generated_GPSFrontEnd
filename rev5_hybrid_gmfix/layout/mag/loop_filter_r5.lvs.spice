@@ -1,0 +1,37 @@
+* NGSPICE file created from loop_filter_r5.ext - technology: gf180mcuD
+
+.subckt loop_filter_r5_R1u_0 z VC VSS
+X0 VC z VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt loop_filter_r5_C2 VC VREF_CAP
+X0 VC VREF_CAP cap_mim_2f0_m4m5_noshield c_width=49.49u c_length=49.49u
+.ends
+
+.subckt loop_filter_r5_C3 VT VREF_CAP
+X0 VT VREF_CAP cap_mim_2f0_m4m5_noshield c_width=21.79u c_length=21.79u
+.ends
+
+.subckt loop_filter_r5_R2u_0 VT VC VSS
+X0 VC VT VSS ppolyf_u_1k r_width=2u r_length=4u
+.ends
+
+.subckt loop_filter_r5_C1_1 z VREF_CAP
+X0 z VREF_CAP cap_mim_2f0_m4m5_noshield c_width=86.09u c_length=86.09u
+X1 z VREF_CAP cap_mim_2f0_m4m5_noshield c_width=86.09u c_length=86.09u
+.ends
+
+.subckt loop_filter_r5_C1_0 z VREF_CAP
+X0 z VREF_CAP cap_mim_2f0_m4m5_noshield c_width=86.09u c_length=86.09u
+X1 z VREF_CAP cap_mim_2f0_m4m5_noshield c_width=86.09u c_length=86.09u
+.ends
+
+.subckt loop_filter_r5 VSS VC VREF_CAP VT
+XXR1u_0 XC1_1/z VC VSS loop_filter_r5_R1u_0
+XXC2 VC VREF_CAP loop_filter_r5_C2
+XXC3 VT VREF_CAP loop_filter_r5_C3
+XXR2u_0 VT VC VSS loop_filter_r5_R2u_0
+XXC1_1 XC1_1/z VREF_CAP loop_filter_r5_C1_1
+XXC1_0 XC1_1/z VREF_CAP loop_filter_r5_C1_0
+.ends
+

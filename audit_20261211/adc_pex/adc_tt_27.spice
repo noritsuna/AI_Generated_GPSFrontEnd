@@ -1,0 +1,31 @@
+* Fresh ADC2B PEX Ramp Verification (tt_27)
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.include /home/noritsuna/GPS/audit_20261211/adc_pex/adc2b_r5_fresh.pex.spice
+.temp 27
+.option gmin=1e-12 reltol=1e-3
+
+VDD vdd 0 3.3
+VSS vss 0 0
+IB vdd iref 47u
+VCLK clk 0 pulse(0 3.3 5n 0.2n 0.2n 30n 61.095n)
+VCM vcm 0 2.15
+* Start at 0V for 280ns so AC caps settle, then ramp -250mV to +250mV over 100 clocks (6110ns)
+VDIF vdif 0 pwl(0 0 280n 0 300n -0.25 6410n 0.25)
+EP inp vcm vdif 0 0.5
+EN inn vcm vdif 0 -0.5
+CL1 sign 0 20f
+CL2 mag 0 20f
+XADC vss vdd inp inn clk iref sign mag adc2b_r5_flat_new
+
+.control
+set num_threads=1
+tran 0.5n 6500n
+wrdata /home/noritsuna/GPS/audit_20261211/adc_pex/adc_tt_27.dat v(clk) v(vdif) v(sign) v(mag)
+quit
+.endc
+.end

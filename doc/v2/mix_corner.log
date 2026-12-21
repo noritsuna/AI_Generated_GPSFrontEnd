@@ -1,0 +1,23 @@
+v2d  mos/res/cap tt/tt/tt   27 C 3.3 V: LO pin load 160.7 160.8 160.6 160.8 160.8 160.8 160.9 160.7 fF, spread 0.3 fF (0.2 %); CG I / Q 12.28 / 12.31 dB (diff -0.02), phase -90.1 deg
+v2d  mos/res/cap ss/ss/ss  125 C 3.0 V: LO pin load 162.6 162.6 163.3 163.0 171.3 171.5 171.7 171.3 fF, spread 9.1 fF (5.4 %); CG I / Q 4.64 / 4.69 dB (diff -0.04), phase -90.4 deg
+v2d  mos/res/cap ff/ff/ff  -40 C 3.6 V: LO pin load 155.6 155.8 154.8 155.4 150.9 150.8 150.9 150.9 fF, spread 5.0 fF (3.3 %); CG I / Q 14.59 / 14.58 dB (diff +0.01), phase -90.0 deg
+v2d  mos/res/cap ss/ss/ss  -40 C 3.6 V: LO pin load 161.6 161.6 162.0 161.8 166.3 166.4 166.6 166.3 fF, spread 5.0 fF (3.1 %); CG I / Q 13.12 / 13.10 dB (diff +0.01), phase -90.0 deg
+v2d  mos/res/cap ff/ff/ff  125 C 3.0 V: LO pin load 158.7 158.9 158.2 158.5 158.6 158.4 158.5 158.5 fF, spread 0.7 fF (0.5 %); CG I / Q -0.79 / -0.51 dB (diff -0.28), phase -90.4 deg
+v2d  mos/res/cap tt/tt/ss   27 C 3.3 V: LO pin load 161.5 161.6 161.4 161.6 161.6 161.6 161.7 161.6 fF, spread 0.3 fF (0.2 %); CG I / Q 11.92 / 11.95 dB (diff -0.04), phase -90.1 deg
+v2d  mos/res/cap tt/tt/ff   27 C 3.3 V: LO pin load 159.7 159.8 159.7 159.8 159.8 159.8 159.9 159.8 fF, spread 0.2 fF (0.1 %); CG I / Q 12.69 / 12.69 dB (diff -0.00), phase -90.2 deg
+v2c  mos/res/cap tt/tt/tt   27 C 3.3 V: LO pin load 159.5 159.2 161.4 161.0 158.7 160.7 159.5 156.7 fF, spread 4.8 fF (3.0 %); CG I / Q 12.35 / 12.29 dB (diff +0.06), phase -88.3 deg
+v2c  mos/res/cap ss/ss/ss  125 C 3.0 V: LO pin load 161.5 160.8 163.7 163.2 169.3 171.2 170.4 167.1 fF, spread 10.4 fF (6.3 %); CG I / Q 4.84 / 4.51 dB (diff +0.33), phase -88.8 deg
+v2c  mos/res/cap ff/ff/ff  -40 C 3.6 V: LO pin load 154.4 154.3 156.0 155.7 148.6 150.6 149.6 147.0 fF, spread 9.0 fF (5.9 %); CG I / Q 14.66 / 14.54 dB (diff +0.12), phase -88.4 deg
+v2c  mos/res/cap ss/ss/ss  -40 C 3.6 V: LO pin load 160.4 159.9 162.5 162.1 164.1 166.2 165.1 162.1 fF, spread 6.3 fF (3.9 %); CG I / Q 13.20 / 13.04 dB (diff +0.16), phase -87.9 deg
+v2c  mos/res/cap ff/ff/ff  125 C 3.0 V: LO pin load 157.4 157.2 159.2 158.9 156.2 158.2 157.4 154.5 fF, spread 4.7 fF (3.0 %); CG I / Q -0.22 / -0.55 dB (diff +0.33), phase -89.6 deg
+v2c  mos/res/cap tt/tt/ss   27 C 3.3 V: LO pin load 160.3 160.0 162.2 161.8 159.5 161.5 160.3 157.4 fF, spread 4.8 fF (3.0 %); CG I / Q 11.99 / 11.92 dB (diff +0.07), phase -88.2 deg
+v2c  mos/res/cap tt/tt/ff   27 C 3.3 V: LO pin load 158.6 158.2 160.5 160.1 157.7 159.8 158.6 155.7 fF, spread 4.7 fF (3.0 %); CG I / Q 12.74 / 12.69 dB (diff +0.05), phase -88.4 deg
+-- schematic mixer (tb_mixer, ideal LO 0 - 2 V), conversion gain only (2026-11-26)
+sch  mos/res/cap tt/tt/tt   27 C 3.3 V: CG I / Q 13.14 / 13.06 dB, phase -90.2 deg
+sch  mos/res/cap ss/ss/ss  125 C 3.0 V: CG I / Q 6.70 / 6.69 dB, phase -90.1 deg
+sch  mos/res/cap ff/ff/ff  125 C 3.0 V: CG I / Q 0.72 / 0.75 dB, phase -90.0 deg
+sch  mos/res/cap tt/tt/tt  125 C 3.3 V: CG I / Q 3.43 / 3.47 dB, phase -90.0 deg
+sch  mos/res/cap tt/tt/tt   27 C 3.0 V: CG I / Q 11.64 / 11.63 dB, phase -90.2 deg
+sch  mos/res/cap tt/tt/tt  125 C 3.0 V: CG I / Q 5.76 / 5.76 dB, phase -90.0 deg
+sch  mos/res/cap tt/tt/tt   85 C 3.0 V: CG I / Q 7.59 / 7.58 dB, phase -90.1 deg
+sch  mos/res/cap tt/tt/tt   85 C 3.3 V: CG I / Q 8.07 / 8.06 dB, phase -90.1 deg

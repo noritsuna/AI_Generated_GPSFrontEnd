@@ -1,0 +1,29 @@
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice ss
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_ss
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_ss
+.include /home/noritsuna/GPS/rev5_hybrid_r5b/sim/netlist/gnss_afe_analog_r5.ref.spice
+VDD vdd 0 3.0
+IREF vdd iref 50u
+VVTN vtn 0 1.0
+VCM vcm 0 0.80
+VINIP inip vcm dc 0 ac 0.5 0
+VININ inin vcm dc 0 ac 0.5 180
+VINQP inqp vcm dc 0 ac 0.5 -90
+VINQN inqn vcm dc 0 ac 0.5 90
+XIF inip inin inqp inqn 0 0 0 0 0 0 iref vtn outip outin outqp outqn vdd 0 if_complex_r5
+.temp 85
+.control
+set num_threads=1
+op
+let vcm_if = v(xif.vcm_if)
+let mgn_bf1 = (@m.xif.xbf1.xg1_i.xmt1.m0[vds] - @m.xif.xbf1.xg1_i.xmt1.m0[vdsat])*1e3
+let mgn_bf2 = (@m.xif.xbf2.xss1_iq_0.xmt1.m0[vds] - @m.xif.xbf2.xss1_iq_0.xmt1.m0[vdsat])*1e3
+print vcm_if mgn_bf1 mgn_bf2
+ac dec 40 100k 20meg
+let g_pos = db(v(outip) - v(outin))
+meas ac g_4m find g_pos at=4.092meg
+print g_4m
+quit
+.endc
+.end

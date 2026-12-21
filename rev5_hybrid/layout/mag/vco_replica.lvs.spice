@@ -1,0 +1,130 @@
+* NGSPICE file created from vco_replica.ext - technology: gf180mcuD
+
+.subckt vco_replica_MO1_MO2 ot oa VBN vrep VBP VDD
+X0 VBN VBP ot VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X1 ot VBP VBN VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X2 ot vrep oa VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=1u
+X3 ot vrep oa VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X4 oa vrep ot VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X5 oa vrep ot VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=1u
+X6 VBN VBP ot VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X7 ot VBP VBN VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+.ends
+
+.subckt vco_replica_MTAIL t VBN VSS
+X0 t VBN VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X1 VSS VBN t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X2 t VBN VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=0.56u
+X3 VSS VBN t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X4 t VBN VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X5 t VBN VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X6 VSS VBN t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X7 t VBN VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X8 t VBN VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X9 t VBN VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X10 VSS VBN t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X11 VSS VBN t VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=0.56u
+X12 VSS VBN t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X13 VSS VBN t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X14 t VBN VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X15 t VBN VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X16 VSS VBN t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X17 t VBN VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X18 VSS VBN t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X19 VSS VBN t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X20 VSS VBN t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X21 t VBN VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X22 t VBN VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+X23 VSS VBN t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.56u
+.ends
+
+.subckt vco_replica_MOL1_MOL2 oa VBN VSS
+X0 oa oa VSS VSS nfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=1u
+X1 VSS oa oa VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X2 VSS oa VBN VSS nfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=1u
+X3 VBN oa VSS VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+.ends
+
+.subckt vco_replica_MPB vrep VBP VDD
+X0 VDD VBP vrep VDD pfet_03v3 ad=0.9275p pd=4.03u as=0.9275p ps=4.03u w=3.5u l=0.28u
+X1 vrep VBP VDD VDD pfet_03v3 ad=0.9275p pd=4.03u as=1.5575p ps=7.89u w=3.5u l=0.28u
+X2 VDD VBP vrep VDD pfet_03v3 ad=1.5575p pd=7.89u as=0.9275p ps=4.03u w=3.5u l=0.28u
+X3 vrep VBP VDD VDD pfet_03v3 ad=0.9275p pd=4.03u as=0.9275p ps=4.03u w=3.5u l=0.28u
+.ends
+
+.subckt vco_replica_CC_REP VBN VSS
+X0 VBN VSS cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X1 VBN VSS cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X2 VBN VSS cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X3 VBN VSS cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X4 VBN VSS cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X5 VBN VSS cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X6 VBN VSS cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X7 VBN VSS cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X8 VBN VSS cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+.ends
+
+.subckt vco_replica_MPD vrep VDD
+X0 VDD vrep vrep VDD pfet_03v3 ad=0.9275p pd=4.03u as=0.9275p ps=4.03u w=3.5u l=0.28u
+X1 vrep vrep VDD VDD pfet_03v3 ad=0.9275p pd=4.03u as=1.5575p ps=7.89u w=3.5u l=0.28u
+X2 VDD vrep vrep VDD pfet_03v3 ad=1.5575p pd=7.89u as=0.9275p ps=4.03u w=3.5u l=0.28u
+X3 vrep vrep VDD VDD pfet_03v3 ad=0.9275p pd=4.03u as=0.9275p ps=4.03u w=3.5u l=0.28u
+.ends
+
+.subckt vco_replica_MN_LOC_MN_P1 IREF pb VSS
+X0 IREF IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X1 VSS IREF pb VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X2 pb IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 VSS IREF IREF VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt vco_replica_MP_LOC_MOT ot pb VDD
+X0 ot pb VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X1 VDD pb ot VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X2 VDD pb ot VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 ot pb VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X4 pb pb VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X5 VDD pb pb VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X6 VDD pb pb VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X7 ot pb VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X8 VDD pb ot VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X9 ot pb VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X10 pb pb VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X11 VDD pb ot VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt vco_replica_MCL1 clm VBN VSS
+X0 VBN VBN clm VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=1u
+X1 clm VBN VBN VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=1u
+.ends
+
+.subckt vco_replica_MCL2 clm VSS
+X0 clm clm VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=1u
+X1 VSS clm clm VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=1u
+.ends
+
+.subckt vco_replica_MN_ON t vrep VDD VSS
+X0 t VDD vrep VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 vrep VDD t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X2 vrep VDD t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X3 vrep VDD t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X4 t VDD vrep VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X5 vrep VDD t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X6 t VDD vrep VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X7 t VDD vrep VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt vco_replica VSS VDD VBP IREF VBN
+XXMO1_MO2 XMO1_MO2/ot XMO1_MO2/oa VBN XMPD/vrep VBP VDD vco_replica_MO1_MO2
+XXMTAIL XMTAIL/t VBN VSS vco_replica_MTAIL
+XXMOL1_MOL2 XMO1_MO2/oa VBN VSS vco_replica_MOL1_MOL2
+XXMPB XMPD/vrep VBP VDD vco_replica_MPB
+XXCC_REP VBN VSS vco_replica_CC_REP
+XXMPD XMPD/vrep VDD vco_replica_MPD
+XXMN_LOC_MN_P1 IREF XMP_LOC_MOT/pb VSS vco_replica_MN_LOC_MN_P1
+XXMP_LOC_MOT XMO1_MO2/ot XMP_LOC_MOT/pb VDD vco_replica_MP_LOC_MOT
+XXMCL1 XMCL2/clm VBN VSS vco_replica_MCL1
+XXMCL2 XMCL2/clm VSS vco_replica_MCL2
+XXMN_ON XMTAIL/t XMPD/vrep VDD VSS vco_replica_MN_ON
+.ends
+

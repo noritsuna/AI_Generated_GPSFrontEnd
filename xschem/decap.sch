@@ -1,0 +1,56 @@
+v {xschem version=3.4.5 file_version=1.2}
+G {}
+K {}
+V {}
+S {}
+E {}
+
+T {VDD decoupling: 5 x 22 NMOS fingers 30/5 um (~66 pF)} 100 80 0 0 0.6 0.6 {}
+C {devices/iopin.sym} -100 300 0 0 {name=p0 lab=VDD}
+C {devices/iopin.sym} -100 330 0 0 {name=p1 lab=VSS}
+C {symbols/nfet_03v3.sym} 200 300 0 0 {name=MD0 L=5u W=660u nf=22 m=1 ad="'(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf'" pd="'2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf'" as="'((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'" ps="'2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'" nrd="'0.26u / W'" nrs="'0.26u / W'" sa=0 sb=0 sd=0 model=nfet_03v3 spiceprefix=X}
+N 220 270 220 250 {lab=VSS}
+C {devices/lab_pin.sym} 220 250 0 0 {name=l1 sig_type=std_logic lab=VSS}
+N 180 300 160 300 {lab=VDD}
+C {devices/lab_pin.sym} 160 300 0 0 {name=l2 sig_type=std_logic lab=VDD}
+N 220 330 220 350 {lab=VSS}
+C {devices/lab_pin.sym} 220 350 0 0 {name=l3 sig_type=std_logic lab=VSS}
+N 220 300 240 300 {lab=VSS}
+C {devices/lab_pin.sym} 240 300 0 1 {name=l4 sig_type=std_logic lab=VSS}
+C {symbols/nfet_03v3.sym} 460 300 0 0 {name=MD1 L=5u W=660u nf=22 m=1 ad="'(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf'" pd="'2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf'" as="'((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'" ps="'2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'" nrd="'0.26u / W'" nrs="'0.26u / W'" sa=0 sb=0 sd=0 model=nfet_03v3 spiceprefix=X}
+N 480 270 480 250 {lab=VSS}
+C {devices/lab_pin.sym} 480 250 0 0 {name=l5 sig_type=std_logic lab=VSS}
+N 440 300 420 300 {lab=VDD}
+C {devices/lab_pin.sym} 420 300 0 0 {name=l6 sig_type=std_logic lab=VDD}
+N 480 330 480 350 {lab=VSS}
+C {devices/lab_pin.sym} 480 350 0 0 {name=l7 sig_type=std_logic lab=VSS}
+N 480 300 500 300 {lab=VSS}
+C {devices/lab_pin.sym} 500 300 0 1 {name=l8 sig_type=std_logic lab=VSS}
+C {symbols/nfet_03v3.sym} 720 300 0 0 {name=MD2 L=5u W=660u nf=22 m=1 ad="'(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf'" pd="'2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf'" as="'((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'" ps="'2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'" nrd="'0.26u / W'" nrs="'0.26u / W'" sa=0 sb=0 sd=0 model=nfet_03v3 spiceprefix=X}
+N 740 270 740 250 {lab=VSS}
+C {devices/lab_pin.sym} 740 250 0 0 {name=l9 sig_type=std_logic lab=VSS}
+N 700 300 680 300 {lab=VDD}
+C {devices/lab_pin.sym} 680 300 0 0 {name=l10 sig_type=std_logic lab=VDD}
+N 740 330 740 350 {lab=VSS}
+C {devices/lab_pin.sym} 740 350 0 0 {name=l11 sig_type=std_logic lab=VSS}
+N 740 300 760 300 {lab=VSS}
+C {devices/lab_pin.sym} 760 300 0 1 {name=l12 sig_type=std_logic lab=VSS}
+C {symbols/nfet_03v3.sym} 980 300 0 0 {name=MD3 L=5u W=660u nf=22 m=1 ad="'(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf'" pd="'2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf'" as="'((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'" ps="'2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'" nrd="'0.26u / W'" nrs="'0.26u / W'" sa=0 sb=0 sd=0 model=nfet_03v3 spiceprefix=X}
+N 1000 270 1000 250 {lab=VSS}
+C {devices/lab_pin.sym} 1000 250 0 0 {name=l13 sig_type=std_logic lab=VSS}
+N 960 300 940 300 {lab=VDD}
+C {devices/lab_pin.sym} 940 300 0 0 {name=l14 sig_type=std_logic lab=VDD}
+N 1000 330 1000 350 {lab=VSS}
+C {devices/lab_pin.sym} 1000 350 0 0 {name=l15 sig_type=std_logic lab=VSS}
+N 1000 300 1020 300 {lab=VSS}
+C {devices/lab_pin.sym} 1020 300 0 1 {name=l16 sig_type=std_logic lab=VSS}
+C {symbols/nfet_03v3.sym} 1240 300 0 0 {name=MD4 L=5u W=660u nf=22 m=1 ad="'(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf'" pd="'2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf'" as="'((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'" ps="'2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'" nrd="'0.26u / W'" nrs="'0.26u / W'" sa=0 sb=0 sd=0 model=nfet_03v3 spiceprefix=X}
+N 1260 270 1260 250 {lab=VSS}
+C {devices/lab_pin.sym} 1260 250 0 0 {name=l17 sig_type=std_logic lab=VSS}
+N 1220 300 1200 300 {lab=VDD}
+C {devices/lab_pin.sym} 1200 300 0 0 {name=l18 sig_type=std_logic lab=VDD}
+N 1260 330 1260 350 {lab=VSS}
+C {devices/lab_pin.sym} 1260 350 0 0 {name=l19 sig_type=std_logic lab=VSS}
+N 1260 300 1280 300 {lab=VSS}
+C {devices/lab_pin.sym} 1280 300 0 1 {name=l20 sig_type=std_logic lab=VSS}
+C {devices/title.sym} 160 800 0 0 {name=l_title author="GNSS AFE / GF180MCU"}

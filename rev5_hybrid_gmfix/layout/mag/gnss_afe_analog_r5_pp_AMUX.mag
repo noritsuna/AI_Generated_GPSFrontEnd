@@ -1,0 +1,21 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 0
+<< metal3 >>
+rect 2000 16000 14000 16400
+rect 2000 16000 14000 16400
+<< metal4 >>
+rect 2000 16000 14000 16400
+rect 2000 16000 14000 16400
+<< metal5 >>
+rect 0 0 16000 16000
+rect 2000 16000 14000 16400
+<< via3 >>
+rect 2010 16010 13990 16390
+<< via4 >>
+rect 2010 16010 13990 16390
+<< labels >>
+flabel metal3 s 2000 16000 14000 16400 0 FreeSans 80 0 0 0 AMUX
+port 1 nsew signal bidirectional
+<< end >>

@@ -1,0 +1,217 @@
+.subckt vga_fix_r5 INP INN NB PBV OUTP OUTN VDD VSS
+XMT t NB VSS VSS nfet_03v3 L=2u W=32u nf=4   m=8
+XM1 OUTN INP t VSS nfet_03v3 L=0.5u W=48u nf=8   m=1
+XM2 OUTP INN t VSS nfet_03v3 L=0.5u W=48u nf=8   m=1
+XMPDN OUTN OUTN VDD VDD pfet_03v3 L=0.56u W=24u nf=4   m=1
+XMPDP OUTP OUTP VDD VDD pfet_03v3 L=0.56u W=24u nf=4   m=1
+XMPCN OUTN PBV VDD VDD pfet_03v3 L=0.56u W=72u nf=12   m=1
+XMPCP OUTP PBV VDD VDD pfet_03v3 L=0.56u W=72u nf=12   m=1
+.ends
+.subckt if_pre_r5 INP INN IREF OUTP OUTN VDD VSS
+XMN_LOC IREF IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMTR pbv IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMPR pbv pbv VDD VDD pfet_03v3 L=0.56u W=12u nf=2   m=1
+XCPBV pbv VDD cap_mim_2f0_m4m5_noshield c_width=35e-6 c_length=35e-6 m=1
+XCC1 g1p INP cap_mim_2f0_m4m5_noshield c_width=45e-6 c_length=45e-6 m=1
+XCC2 g1n INN cap_mim_2f0_m4m5_noshield c_width=45e-6 c_length=45e-6 m=1
+XRB1 pbv g1p VSS ppolyf_u_1k r_width=1u r_length=120u
+XRB2 pbv g1n VSS ppolyf_u_1k r_width=1u r_length=120u
+XP1 g1p g1n IREF pbv p1p p1n VDD VSS vga_fix_r5
+XP2 p1p p1n IREF pbv OUTP OUTN VDD VSS vga_fix_r5
+.ends
+.subckt cbpf_biquad1 INIP ININ INQP INQN VTN VCM OUTIP OUTIN OUTQP OUTQN VDD VSS
+XG1_I INIP ININ VTN VCM xip xin VDD VSS gm_unit_r5
+XG2_I OUTIN OUTIP VTN pbl xip xin VDD VSS gm_unit_nc_r5
+XC1P_I xip VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC1N_I xin VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC1A_I xip xin cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=23
+XC1B_I xin xip cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=23
+XG3_I xip xin VTN VCM OUTIP OUTIN VDD VSS gm_unit_r5
+XG4_I OUTIN OUTIP VTN pbl OUTIP OUTIN VDD VSS gm_unit_nc_r5
+XC2P_I OUTIP VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC2N_I OUTIN VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC2A_I OUTIP OUTIN cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=3
+XC2B_I OUTIN OUTIP cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=3
+XG1_Q INQP INQN VTN VCM xqp xqn VDD VSS gm_unit_r5
+XG2_Q OUTQN OUTQP VTN pbl xqp xqn VDD VSS gm_unit_nc_r5
+XC1P_Q xqp VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC1N_Q xqn VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC1A_Q xqp xqn cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=23
+XC1B_Q xqn xqp cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=23
+XG3_Q xqp xqn VTN VCM OUTQP OUTQN VDD VSS gm_unit_r5
+XG4_Q OUTQN OUTQP VTN pbl OUTQP OUTQN VDD VSS gm_unit_nc_r5
+XC2P_Q OUTQP VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC2N_Q OUTQN VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC2A_Q OUTQP OUTQN cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=3
+XC2B_Q OUTQN OUTQP cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=3
+XS1_QI_0 xqn xqp VTN pbl xip xin VDD VSS gm_unit_nc_r5
+XS1_IQ_0 xip xin VTN pbl xqp xqn VDD VSS gm_unit_nc_r5
+XS1_QI_1 xqn xqp VTN pbl xip xin VDD VSS gm_unit_nc_r5
+XS1_IQ_1 xip xin VTN pbl xqp xqn VDD VSS gm_unit_nc_r5
+XS1_QI_2 xqn xqp VTN pbl xip xin VDD VSS gm_unit_nc_r5
+XS1_IQ_2 xip xin VTN pbl xqp xqn VDD VSS gm_unit_nc_r5
+XS2_QI_0 OUTQN OUTQP VTN pbl OUTIP OUTIN VDD VSS gm_unit_nc_r5
+XS2_IQ_0 OUTIP OUTIN VTN pbl OUTQP OUTQN VDD VSS gm_unit_nc_r5
+XMBT bs VTN VSS VSS nfet_03v3 L=2u W=20u nf=4   m=1
+XMBC pbl VCM bs VSS nfet_03v3 L=1u W=12u nf=2   m=1
+XMBP pbl pbl VDD VDD pfet_03v3 L=2u W=20u nf=4   m=1
+XCPBL pbl VDD cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6 m=1
+.ends
+.subckt gm_unit_r5 INP INN VTN VCM OUTP OUTN VDD VSS
+XMT1 s1 VTN VSS VSS nfet_03v3 L=2u W=20u nf=4   m=1
+XMT2 s2 VTN VSS VSS nfet_03v3 L=2u W=20u nf=4   m=1
+XM1 OUTN INP s1 VSS nfet_03v3 L=1u W=12u nf=2   m=1
+XM2 OUTP INN s2 VSS nfet_03v3 L=1u W=12u nf=2   m=1
+XMDEG1 s1 INP s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2 s1 INN s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMP1 OUTN vcmfb VDD VDD pfet_03v3 L=2u W=20u nf=4   m=1
+XMP2 OUTP vcmfb VDD VDD pfet_03v3 L=2u W=20u nf=4   m=1
+XMCT1 ct1 VTN VSS VSS nfet_03v3 L=2u W=10u nf=2   m=1
+XMCT2 ct2 VTN VSS VSS nfet_03v3 L=2u W=10u nf=2   m=1
+XMC1A VDD OUTP ct1 VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMC2A vcmfb VCM ct1 VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMC1B VDD OUTN ct2 VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMC2B vcmfb VCM ct2 VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMPCML vcmfb vcmfb VDD VDD pfet_03v3 L=2u W=10u nf=2   m=1
+.ends
+.subckt gm_sub_nc_r5 INP INN VTN PBL OUTP OUTN VDD VSS
+XMT1 s1 VTN VSS VSS nfet_03v3 L=2u W=5u nf=1   m=1
+XMT2 s2 VTN VSS VSS nfet_03v3 L=2u W=5u nf=1   m=1
+XM1 OUTN INP s1 VSS nfet_03v3 L=1u W=3u nf=1   m=1
+XM2 OUTP INN s2 VSS nfet_03v3 L=1u W=3u nf=1   m=1
+XMDEG1A s1 INP md1a VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG1B md1a INP md1b VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG1C md1b INP md1c VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG1D md1c INP s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2A s1 INN md2a VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2B md2a INN md2b VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2C md2b INN md2c VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2D md2c INN s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMP1 OUTN PBL VDD VDD pfet_03v3 L=2u W=5u nf=1   m=1
+XMP2 OUTP PBL VDD VDD pfet_03v3 L=2u W=5u nf=1   m=1
+.ends
+.subckt gm_unit_nc_r5 INP INN VTN PBL OUTP OUTN VDD VSS
+XMT1 s1 VTN VSS VSS nfet_03v3 L=2u W=20u nf=4   m=1
+XMT2 s2 VTN VSS VSS nfet_03v3 L=2u W=20u nf=4   m=1
+XM1 OUTN INP s1 VSS nfet_03v3 L=1u W=12u nf=2   m=1
+XM2 OUTP INN s2 VSS nfet_03v3 L=1u W=12u nf=2   m=1
+XMDEG1 s1 INP s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2 s1 INN s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMP1 OUTN PBL VDD VDD pfet_03v3 L=2u W=20u nf=4   m=1
+XMP2 OUTP PBL VDD VDD pfet_03v3 L=2u W=20u nf=4   m=1
+.ends
+.subckt cbpf_biquad2 INIP ININ INQP INQN VTN VCM OUTIP OUTIN OUTQP OUTQN VDD VSS
+XG1_I INIP ININ VTN VCM xip xin VDD VSS gm_unit_r5
+XG2_I OUTIN OUTIP VTN pbl xip xin VDD VSS gm_unit_nc_r5
+XC1P_I xip VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC1N_I xin VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC1A_I xip xin cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=6
+XC1B_I xin xip cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=6
+XG3_I xip xin VTN VCM OUTIP OUTIN VDD VSS gm_unit_r5
+XG4_I OUTIN OUTIP VTN pbl OUTIP OUTIN VDD VSS gm_unit_nc_r5
+XC2P_I OUTIP VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC2N_I OUTIN VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC2A_I OUTIP OUTIN cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=13
+XC2B_I OUTIN OUTIP cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=13
+XG1_Q INQP INQN VTN VCM xqp xqn VDD VSS gm_unit_r5
+XG2_Q OUTQN OUTQP VTN pbl xqp xqn VDD VSS gm_unit_nc_r5
+XC1P_Q xqp VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC1N_Q xqn VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC1A_Q xqp xqn cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=6
+XC1B_Q xqn xqp cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=6
+XG3_Q xqp xqn VTN VCM OUTQP OUTQN VDD VSS gm_unit_r5
+XG4_Q OUTQN OUTQP VTN pbl OUTQP OUTQN VDD VSS gm_unit_nc_r5
+XC2P_Q OUTQP VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC2N_Q OUTQN VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=24
+XC2A_Q OUTQP OUTQN cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=13
+XC2B_Q OUTQN OUTQP cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=13
+XS1_QI_0 xqn xqp VTN pbl xip xin VDD VSS gm_unit_nc_r5
+XS1_IQ_0 xip xin VTN pbl xqp xqn VDD VSS gm_unit_nc_r5
+XSS1_QI_0 xqn xqp VTN pbl xip xin VDD VSS gm_sub_nc_r5
+XSS1_IQ_0 xip xin VTN pbl xqp xqn VDD VSS gm_sub_nc_r5
+XS2_QI_0 OUTQN OUTQP VTN pbl OUTIP OUTIN VDD VSS gm_unit_nc_r5
+XS2_IQ_0 OUTIP OUTIN VTN pbl OUTQP OUTQN VDD VSS gm_unit_nc_r5
+XS2_QI_1 OUTQN OUTQP VTN pbl OUTIP OUTIN VDD VSS gm_unit_nc_r5
+XS2_IQ_1 OUTIP OUTIN VTN pbl OUTQP OUTQN VDD VSS gm_unit_nc_r5
+XMBT bs VTN VSS VSS nfet_03v3 L=2u W=20u nf=4   m=1
+XMBC pbl VCM bs VSS nfet_03v3 L=1u W=12u nf=2   m=1
+XMBP pbl pbl VDD VDD pfet_03v3 L=2u W=20u nf=4   m=1
+XCPBL pbl VDD cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6 m=1
+.ends
+.subckt vga_r5 INP INN GA GB NB PBV OUTP OUTN VDD VSS
+XMT t NB VSS VSS nfet_03v3 L=2u W=32u nf=4   m=8
+XM1 OUTN INP t VSS nfet_03v3 L=0.5u W=48u nf=8   m=1
+XM2 OUTP INN t VSS nfet_03v3 L=0.5u W=48u nf=8   m=1
+XMP0N OUTN OUTN VDD VDD pfet_03v3 L=0.56u W=24u nf=4   m=1
+XMP0P OUTP OUTP VDD VDD pfet_03v3 L=0.56u W=24u nf=4   m=1
+XMGAN gab GA VSS VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMGAP gab GA VDD VDD pfet_03v3 L=1u W=4u nf=1   m=1
+XTGAN1 gan gab OUTN VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XTGAP1 gan GA OUTN VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XTGAN2 gan GA PBV VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XTGAP2 gan gab PBV VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XTGBN1 gap gab OUTP VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XTGBP1 gap GA OUTP VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XTGBN2 gap GA PBV VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XTGBP2 gap gab PBV VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XMPAN OUTN gan VDD VDD pfet_03v3 L=0.56u W=24u nf=4   m=1
+XMPAP OUTP gap VDD VDD pfet_03v3 L=0.56u W=24u nf=4   m=1
+XMGBN gbb GB VSS VSS nfet_03v3 L=1u W=4u nf=1   m=1
+XMGBP gbb GB VDD VDD pfet_03v3 L=1u W=4u nf=1   m=1
+XTGCN1 gbn gbb OUTN VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XTGCP1 gbn GB OUTN VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XTGCN2 gbn GB PBV VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XTGCP2 gbn gbb PBV VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XTGDN1 gbp gbb OUTP VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XTGDP1 gbp GB OUTP VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XTGDN2 gbp GB PBV VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XTGDP2 gbp gbb PBV VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XMPBN OUTN gbn VDD VDD pfet_03v3 L=0.56u W=48u nf=8   m=1
+XMPBP OUTP gbp VDD VDD pfet_03v3 L=0.56u W=48u nf=8   m=1
+.ends
+.subckt vga_chain_r5 INP INN G1A G1B G2A G2B G3A G3B IREF OUTP OUTN VDD VSS
+XMN_LOC IREF IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMTR pbv IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMPR pbv pbv VDD VDD pfet_03v3 L=0.56u W=12u nf=2   m=1
+XCPBV pbv VDD cap_mim_2f0_m4m5_noshield c_width=35e-6 c_length=35e-6 m=1
+XCC1 g1p INP cap_mim_2f0_m4m5_noshield c_width=45e-6 c_length=45e-6 m=1
+XCC2 g1n INN cap_mim_2f0_m4m5_noshield c_width=45e-6 c_length=45e-6 m=1
+XRB1 pbv g1p VSS ppolyf_u_1k r_width=1u r_length=120u
+XRB2 pbv g1n VSS ppolyf_u_1k r_width=1u r_length=120u
+XV1 g1p g1n G1A G1B IREF pbv a1p a1n VDD VSS vga_r5
+XV2 a1p a1n G2A G2B IREF pbv a2p a2n VDD VSS vga_r5
+XV3 a2p a2n G3A G3B IREF pbv OUTP OUTN VDD VSS vga_r5
+XRDC1 dcp OUTP VSS ppolyf_u_1k r_width=1u r_length=200u
+XRDC2 dcn OUTN VSS ppolyf_u_1k r_width=1u r_length=200u
+XCDC1 dcp dcn cap_mim_2f0_m4m5_noshield c_width=50e-6 c_length=50e-6 m=1
+XCDC2 dcn dcp cap_mim_2f0_m4m5_noshield c_width=50e-6 c_length=50e-6 m=1
+XMDC_T dct IREF VSS VSS nfet_03v3 L=2u W=32u nf=4   m=1
+XMDC1 a1p dcp dct VSS nfet_03v3 L=1u W=16u nf=2   m=1
+XMDC2 a1n dcn dct VSS nfet_03v3 L=1u W=16u nf=2   m=1
+.ends
+.subckt if_complex_r5 INIP ININ INQP INQN G1A G1B G2A G2B G3A G3B IREF_VGA VTN OUTIP OUTIN OUTQP OUTQN VDD VSS
+XRVH vcm_if VDD VSS ppolyf_u_1k r_width=1u r_length=38u
+XRVL VSS vcm_if VSS ppolyf_u_1k r_width=1u r_length=50u
+XCVCM vcm_if VSS cap_mim_2f0_m4m5_noshield c_width=35e-6 c_length=35e-6 m=1
+XMV_LOC IREF_VGA IREF_VGA VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMV_P1 pb_v IREF_VGA VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMP_V0 pb_v pb_v VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMP_PI iref_pi pb_v VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMP_PQ iref_pq pb_v VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XPRE_I INIP ININ iref_pi pip pin VDD VSS if_pre_r5
+XPRE_Q INQP INQN iref_pq pqp pqn VDD VSS if_pre_r5
+XCAC1_I ciIp pip cap_mim_2f0_m4m5_noshield c_width=45e-6 c_length=45e-6 m=1
+XCAC2_I ciIn pin cap_mim_2f0_m4m5_noshield c_width=45e-6 c_length=45e-6 m=1
+XRAC1_I vcm_if ciIp VSS ppolyf_u_1k r_width=1u r_length=120u
+XRAC2_I vcm_if ciIn VSS ppolyf_u_1k r_width=1u r_length=120u
+XCAC1_Q ciQp pqp cap_mim_2f0_m4m5_noshield c_width=45e-6 c_length=45e-6 m=1
+XCAC2_Q ciQn pqn cap_mim_2f0_m4m5_noshield c_width=45e-6 c_length=45e-6 m=1
+XRAC1_Q vcm_if ciQp VSS ppolyf_u_1k r_width=1u r_length=120u
+XRAC2_Q vcm_if ciQn VSS ppolyf_u_1k r_width=1u r_length=120u
+XBF1 ciIp ciIn ciQp ciQn VTN vcm_if b1ip b1in b1qp b1qn VDD VSS cbpf_biquad1
+XBF2 b1ip b1in b1qp b1qn VTN vcm_if b2ip b2in b2qp b2qn VDD VSS cbpf_biquad2
+XMP_VI iref_vi pb_v VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMP_VQ iref_vq pb_v VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XVGA_I b2ip b2in G1A G1B G2A G2B G3A G3B iref_vi OUTIP OUTIN VDD VSS vga_chain_r5
+XVGA_Q b2qp b2qn G1A G1B G2A G2B G3A G3B iref_vq OUTQP OUTQN VDD VSS vga_chain_r5
+.ends

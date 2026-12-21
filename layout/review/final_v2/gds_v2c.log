@@ -1,0 +1,56 @@
+chip_top.gds: 101916672 bytes, SHA-256 f7dcf2107052be07b3c5954c54a5e214048beeb0bdc25e285bb8377173765844
+top cells: ['chip_top'], cells 1853, dbu 0.001
+macro instances: [('chip_top', 'm90 1481.82,561.1')], macro bbox (0,-0.1;1022.42,1500.495) um
+reference macro: cells 722, bbox (0,-0.1;1022.42,1500.495) um; cut-out: cells 722
+  layer   0/0   chip         1  macro         1 shapes (merged area    1534136.1 /    1534136.1 um2)  XOR 0
+  layer  21/0   chip       306  macro       306 shapes (merged area      35827.5 /      35827.5 um2)  XOR 0
+  layer  21/10  chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  22/0   chip      4048  macro      4048 shapes (merged area      93108.1 /      93108.1 um2)  XOR 0
+  layer  22/4   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  23/5   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  24/5   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  30/0   chip      9913  macro      9913 shapes (merged area      80345.0 /      80345.0 um2)  XOR 0
+  layer  30/4   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  31/0   chip      7005  macro      7005 shapes (merged area      36381.4 /      36381.4 um2)  XOR 0
+  layer  32/0   chip      2715  macro      2715 shapes (merged area      68149.7 /      68149.7 um2)  XOR 0
+  layer  33/0   chip    183207  macro    183207 shapes (merged area       8867.2 /       8867.2 um2)  XOR 0
+  layer  34/0   chip     29750  macro     29750 shapes (merged area      29200.1 /      29200.1 um2)  XOR 0
+  layer  34/4   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  34/10  chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  35/0   chip     75400  macro     75400 shapes (merged area       5097.0 /       5097.0 um2)  XOR 0
+  layer  36/0   chip     19823  macro     19823 shapes (merged area      67733.9 /      67733.9 um2)  XOR 0
+  layer  36/4   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  36/10  chip      3624  macro      3624 shapes (merged area      22979.4 /      22979.4 um2)  XOR 0
+  layer  37/0   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  38/0   chip     21499  macro     21499 shapes (merged area       1453.3 /       1453.3 um2)  XOR 0
+  layer  40/0   chip     85033  macro     85033 shapes (merged area       5748.2 /       5748.2 um2)  XOR 0
+  layer  41/0   chip    462614  macro    462614 shapes (merged area      31272.7 /      31272.7 um2)  XOR 0
+  layer  42/0   chip     13125  macro     13125 shapes (merged area     140616.8 /     140616.8 um2)  XOR 0
+  layer  42/4   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  42/10  chip       536  macro       536 shapes (merged area      64936.2 /      64936.2 um2)  XOR 0
+  layer  46/0   chip      9493  macro      9493 shapes (merged area     673454.6 /     673454.6 um2)  XOR 0
+  layer  46/4   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  46/10  chip       292  macro       292 shapes (merged area        397.3 /        397.3 um2)  XOR 0
+  layer  49/0   chip       149  macro       149 shapes (merged area      18265.2 /      18265.2 um2)  XOR 0
+  layer  55/0   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  58/0   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  62/0   chip       130  macro       130 shapes (merged area      22911.2 /      22911.2 um2)  XOR 0
+  layer  63/63  chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  75/0   chip       743  macro       743 shapes (merged area     200523.4 /     200523.4 um2)  XOR 0
+  layer  81/0   chip      2076  macro      2076 shapes (merged area    1051960.7 /    1051960.7 um2)  XOR 0
+  layer  81/4   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer  81/10  chip        25  macro        25 shapes (merged area       7125.4 /       7125.4 um2)  XOR 0
+  layer 100/8   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer 110/5   chip      1976  macro      1976 shapes (merged area      14171.5 /      14171.5 um2)  XOR 0
+  layer 111/5   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer 112/1   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer 115/5   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer 117/5   chip       743  macro       743 shapes (merged area     206660.5 /     206660.5 um2)  XOR 0
+  layer 119/5   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer 137/5   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer 152/5   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer 166/5   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer 167/5   chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+  layer 204/0   chip       512  macro       512 shapes (merged area     127154.7 /     127154.7 um2)  XOR 0
+  layer 204/10  chip         0  macro         0 shapes (merged area          0.0 /          0.0 um2)  XOR 0
+XOR total: 0 polygons -> IDENTICAL geometry

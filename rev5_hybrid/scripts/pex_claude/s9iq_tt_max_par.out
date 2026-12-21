@@ -1,0 +1,26 @@
+s9_tt_max_par.txt
+  TIA  9.50-11.00u deg0: I   0.019 Q   0.072 mV Q/I +11.41 dB ph -156.59 image   1.8 dB | DC start/end I +9.1/+9.1 Q +12.7/+12.7 mV | I tones mV 0.06 0.06 2.24 0.27 1.19 0.30 | resid 3.66/2.61
+  TIA  9.50-11.00u deg2: I   0.013 Q   0.072 mV Q/I +14.66 dB ph -148.64 image   1.6 dB | DC start/end I +9.0/+9.1 Q +12.7/+12.7 mV | I tones mV 0.06 0.06 2.25 0.27 1.19 0.30 | resid 3.65/2.61
+  TIA  8.00- 9.50u deg2: I   0.066 Q   0.012 mV Q/I -14.91 dB ph -156.92 image   1.2 dB | DC start/end I +9.0/+9.2 Q +12.7/+12.7 mV | I tones mV 0.10 0.10 2.09 0.31 1.24 0.32 | resid 3.66/2.61
+  TIA  6.50- 8.00u deg2: I   0.065 Q   0.085 mV Q/I +2.39 dB ph -106.97 image  13.9 dB | DC start/end I +9.0/+9.3 Q +12.8/+12.8 mV | I tones mV 0.07 0.17 2.27 0.27 1.19 0.36 | resid 3.68/2.61
+  TIA  5.00- 6.50u deg2: I   0.082 Q   0.012 mV Q/I -16.81 dB ph -110.67 image   2.4 dB | DC start/end I +8.5/+9.2 Q +13.7/+12.6 mV | I tones mV 0.10 0.10 1.76 0.30 1.17 0.40 | resid 3.64/2.63
+  TIA  8.00-11.00u deg3: I   0.038 Q   0.039 mV Q/I +0.36 dB ph -113.03 image  13.8 dB | DC start/end I +9.0/+9.2 Q +12.6/+12.7 mV | I tones mV 0.06 0.02 2.15 0.17 0.97 0.31 | resid 3.70/2.64
+  TIA  5.00-11.00u deg4: I   0.043 Q   0.040 mV Q/I -0.53 dB ph -135.24 image   7.6 dB | DC start/end I +8.7/+9.0 Q +13.7/+12.7 mV | I tones mV 0.01 0.02 2.09 0.07 0.29 0.34 | resid 3.76/2.69
+     single-ended tia_ip: IF 0.584 mV ph -64.8, fs 0.97 mV
+     single-ended tia_in: IF 0.607 mV ph -67.7, fs 1.21 mV
+     single-ended tia_qp: IF 0.619 mV ph -64.1, fs 0.10 mV
+     single-ended tia_qn: IF 0.580 mV ph -64.9, fs 0.27 mV
+  ADC  9.50-11.00u deg0: I 128.301 Q 129.245 mV Q/I +0.06 dB ph  -90.19 image  47.9 dB | DC start/end I -2.8/-2.8 Q -2.7/-2.7 mV | I tones mV 2.78 0.54 3.73 0.53 0.38 0.23 | resid 80.97/81.53
+  ADC  9.50-11.00u deg2: I 128.523 Q 129.752 mV Q/I +0.08 dB ph  -89.52 image  43.9 dB | DC start/end I -20.2/-11.6 Q -17.7/-20.8 mV | I tones mV 3.26 0.86 3.94 0.63 0.29 0.16 | resid 80.73/81.19
+  ADC  8.00- 9.50u deg2: I  65.272 Q  63.575 mV Q/I -0.23 dB ph  -92.51 image  31.8 dB | DC start/end I +20.8/+34.5 Q +14.8/+13.6 mV | I tones mV 0.05 0.81 3.88 0.34 0.16 0.22 | resid 81.83/82.95
+  ADC  6.50- 8.00u deg2: I 126.318 Q 130.971 mV Q/I +0.31 dB ph  -87.05 image  30.0 dB | DC start/end I -0.8/-19.2 Q +15.4/+13.8 mV | I tones mV 8.09 0.97 3.35 0.37 0.70 0.36 | resid 92.07/94.24
+  ADC  5.00- 6.50u deg2: I 104.619 Q 114.834 mV Q/I +0.81 dB ph  -87.72 image  25.9 dB | DC start/end I -27.8/+23.2 Q -83.1/-1.7 mV | I tones mV 2.35 2.58 5.56 1.67 1.24 0.35 | resid 101.12/101.24
+  ADC  8.00-11.00u deg3: I  95.075 Q  94.321 mV Q/I -0.07 dB ph  -90.40 image  45.5 dB | DC start/end I +6.3/+1.1 Q +5.5/-15.3 mV | I tones mV 1.54 0.85 4.11 0.07 0.22 0.20 | resid 85.67/86.62
+  ADC  5.00-11.00u deg4: I  83.761 Q  84.197 mV Q/I +0.05 dB ph  -88.39 image  36.9 dB | DC start/end I -40.6/-0.5 Q -36.2/-33.1 mV | I tones mV 1.67 0.41 3.63 0.22 0.14 0.12 | resid 102.80/105.01
+     single-ended aip: IF 46.551 mV ph +56.5, fs 1.97 mV
+     single-ended ain: IF 48.526 mV ph -122.8, fs 2.13 mV
+     single-ended aqp: IF 45.709 mV ph -33.9, fs 1.32 mV
+     single-ended aqn: IF 48.615 mV ph +146.8, fs 1.50 mV
+  VSS: 4.09MHz 0.001mV 8.18MHz 0.001mV 12.28MHz 0.002mV 16.37MHz 0.011mV 20.46MHz 0.001mV 24.55MHz 0.001mV 32.74MHz 0.052mV resid 4.06 mV
+  VDD: 4.09MHz 0.002mV 8.18MHz 0.002mV 12.28MHz 0.004mV 16.37MHz 0.030mV 20.46MHz 0.003mV 24.55MHz 0.007mV 32.74MHz 0.141mV resid 8.96 mV
+  VDD-VSS: 4.09MHz 0.004mV 8.18MHz 0.003mV 12.28MHz 0.005mV 16.37MHz 0.041mV 20.46MHz 0.004mV 24.55MHz 0.008mV 32.74MHz 0.192mV resid 12.65 mV

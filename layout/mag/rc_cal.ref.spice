@@ -1,0 +1,61 @@
+.subckt cbank A B T0 T1 T2 T3 VSS
+XCF A B cap_mim_2f0_m4m5_noshield c_width=37.41e-6 c_length=37.41e-6 m=1
+XC0 n0 B cap_mim_2f0_m4m5_noshield c_width=10e-6 c_length=10e-6 m=1
+XMS0 n0 T0 A VSS nfet_03v3 L=0.28u W=4u nf=1  m=1
+XC1 n1 B cap_mim_2f0_m4m5_noshield c_width=14.14e-6 c_length=14.14e-6 m=1
+XMS1 n1 T1 A VSS nfet_03v3 L=0.28u W=8u nf=2  m=1
+XC2 n2 B cap_mim_2f0_m4m5_noshield c_width=20e-6 c_length=20e-6 m=1
+XMS2 n2 T2 A VSS nfet_03v3 L=0.28u W=16u nf=4  m=1
+XC3 n3 B cap_mim_2f0_m4m5_noshield c_width=28.28e-6 c_length=28.28e-6 m=1
+XMS3 n3 T3 A VSS nfet_03v3 L=0.28u W=32u nf=8  m=1
+.ends
+.subckt inv_dig A Y VDD VSS
+XMN Y A VSS VSS nfet_03v3 L=0.28u W=1u nf=1  m=1
+XMP Y A VDD VDD pfet_03v3 L=0.28u W=2u nf=1  m=1
+.ends
+.subckt nor2 A B Y VDD VSS
+XMN1 Y A VSS VSS nfet_03v3 L=0.28u W=1u nf=1  m=1
+XMN2 Y B VSS VSS nfet_03v3 L=0.28u W=1u nf=1  m=1
+XMP1 n1 A VDD VDD pfet_03v3 L=0.28u W=4u nf=1  m=1
+XMP2 Y B n1 VDD pfet_03v3 L=0.28u W=4u nf=1  m=1
+.ends
+.subckt sa_comp INP INN REFP REFN CLK Q QB VDD VSS
+XMT t CLK VSS VSS nfet_03v3 L=0.28u W=8u nf=2  m=1
+XM1 x1 INP t VSS nfet_03v3 L=0.28u W=4u nf=1  m=1
+XM2 x2 INN t VSS nfet_03v3 L=0.28u W=4u nf=1  m=1
+XM3 x2 REFP t VSS nfet_03v3 L=0.28u W=4u nf=1  m=1
+XM4 x1 REFN t VSS nfet_03v3 L=0.28u W=4u nf=1  m=1
+XM5 on op x1 VSS nfet_03v3 L=0.28u W=2u nf=1  m=1
+XM6 op on x2 VSS nfet_03v3 L=0.28u W=2u nf=1  m=1
+XM7 on op VDD VDD pfet_03v3 L=0.28u W=2u nf=1  m=1
+XM8 op on VDD VDD pfet_03v3 L=0.28u W=2u nf=1  m=1
+XM9 on CLK VDD VDD pfet_03v3 L=0.28u W=1u nf=1  m=1
+XM10 op CLK VDD VDD pfet_03v3 L=0.28u W=1u nf=1  m=1
+XM11 x1 CLK VDD VDD pfet_03v3 L=0.28u W=1u nf=1  m=1
+XM12 x2 CLK VDD VDD pfet_03v3 L=0.28u W=1u nf=1  m=1
+XI1 op opb VDD VSS inv_dig
+XI2 on onb VDD VSS inv_dig
+XS1 opb QB Q VDD VSS nor2
+XS2 onb Q QB VDD VSS nor2
+.ends
+.subckt rc_cal EN CK T0 T1 T2 T3 OUT VDD VSS
+XRR0 r1 VDD VSS ppolyf_u_1k r_width=1u r_length=13.68u
+XRR1 r2 r1 VSS ppolyf_u_1k r_width=1u r_length=13.68u
+XRR2 r3 r2 VSS ppolyf_u_1k r_width=1u r_length=13.68u
+XRR3 r4 r3 VSS ppolyf_u_1k r_width=1u r_length=13.68u
+XRR4 r5 r4 VSS ppolyf_u_1k r_width=1u r_length=13.68u
+XRR5 r6 r5 VSS ppolyf_u_1k r_width=1u r_length=13.68u
+XRR6 r7 r6 VSS ppolyf_u_1k r_width=1u r_length=13.68u
+XRR7 r8 r7 VSS ppolyf_u_1k r_width=1u r_length=13.68u
+XRR8 r9 r8 VSS ppolyf_u_1k r_width=1u r_length=13.68u
+XRR9 r10 r9 VSS ppolyf_u_1k r_width=1u r_length=13.68u
+XRR10 r11 r10 VSS ppolyf_u_1k r_width=1u r_length=13.68u
+XRR11 x r11 VSS ppolyf_u_1k r_width=1u r_length=13.68u
+XC VSS x T0 T1 T2 T3 VSS cbank
+XEN EN enb VDD VSS inv_dig
+XMR x enb VSS VSS nfet_03v3 L=0.28u W=20u nf=4  m=1
+XRTA vth VDD VSS ppolyf_u_1k r_width=1u r_length=100u
+XRTB VSS vth VSS ppolyf_u_1k r_width=1u r_length=100u
+XCTH vth VSS cap_mim_2f0_m4m5_noshield c_width=30e-6 c_length=30e-6 m=1
+XCMP x vth vth vth CK OUT outb VDD VSS sa_comp
+.ends

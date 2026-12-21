@@ -1,0 +1,15 @@
+.subckt maneatis_cell INP INN VBP VBN B0N B1N OUTP OUTN VDD VSS
+XMTAIL t VBN VSS VSS nfet_03v3 L=0.56u W=96u nf=16   m=1
+XMN1 OUTN INP t VSS nfet_03v3 L=0.28u W=24u nf=6   m=1
+XMN2 OUTP INN t VSS nfet_03v3 L=0.28u W=24u nf=6   m=1
+XMP1D OUTN OUTN VDD VDD pfet_03v3 L=0.28u W=7u nf=2   m=1
+XMP1B OUTN VBP VDD VDD pfet_03v3 L=0.28u W=7u nf=2   m=1
+XMP2D OUTP OUTP VDD VDD pfet_03v3 L=0.28u W=7u nf=2   m=1
+XMP2B OUTP VBP VDD VDD pfet_03v3 L=0.28u W=7u nf=2   m=1
+XCB0A OUTP c0a cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=1
+XSWB0 c0a B0N c0b VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XCB0B c0b OUTN cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=1
+XCB1A OUTP c1a cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=2
+XSWB1 c1a B1N c1b VSS nfet_03v3 L=0.28u W=16u nf=4   m=1
+XCB1B c1b OUTN cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=2
+.ends

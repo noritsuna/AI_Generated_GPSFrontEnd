@@ -1,0 +1,41 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 0
+<< metal3 >>
+rect 0 -340 4794 -160
+rect 0 5174 4794 5374
+rect 0 5174 4794 5494
+rect 0 5174 4794 5494
+rect 0 -480 4794 -160
+rect 0 -480 4794 -160
+<< metal4 >>
+rect -120 -360 4914 4914
+rect 0 -340 4794 -160
+rect 0 5174 4794 5374
+rect 0 5174 4794 5374
+<< mimcap >>
+rect 0 0 4794 4794
+<< metal5 >>
+rect 78 78 922 5274
+rect 1343 78 2187 5274
+rect 2607 78 3451 5274
+rect 3872 78 4716 5274
+rect 0 5174 4794 5374
+rect 0 5174 4794 5374
+<< via3 >>
+rect 10 -330 4784 -170
+rect 10 5184 4784 5364
+<< via4 >>
+rect 10 5184 4784 5364
+<< mimcapcontact >>
+rect 78 78 922 4716
+rect 1343 78 2187 4716
+rect 2607 78 3451 4716
+rect 3872 78 4716 4716
+<< labels >>
+flabel metal3 s 0 5174 4794 5494 0 FreeSans 80 0 0 0 OUTN
+port 1 nsew signal bidirectional
+flabel metal3 s 0 -480 4794 -160 0 FreeSans 80 0 0 0 mzn
+port 2 nsew signal bidirectional
+<< end >>

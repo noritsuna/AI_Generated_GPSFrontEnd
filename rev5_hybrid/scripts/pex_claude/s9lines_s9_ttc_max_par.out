@@ -1,0 +1,38 @@
+s9_ttc_max_par.txt
+  TIA 0.3-10 MHz: +4.101 MHz 212.6 uV, -4.025 MHz 137.7 uV, +8.984 MHz 78.7 uV, +5.283 MHz 63.6 uV, +8.106 MHz 58.5 uV, -7.534 MHz 54.7 uV
+  TIA 10-30 MHz: +23.689 MHz 4033.9 uV, +16.365 MHz 1876.5 uV, -23.689 MHz 1839.8 uV, -16.365 MHz 1791.9 uV, +24.471 MHz 127.8 uV
+  ADC 0.3-10 MHz: +4.101 MHz 873.16 mV, +5.226 MHz 307.90 mV, +3.319 MHz 177.19 mV, +1.183 MHz 161.45 mV, +8.202 MHz 116.68 mV, +1.907 MHz 99.02 mV
+  band sums (complex, amplitude): TIA 1.5-3 59.2 uV, 3-5 266.7 uV, 5-7 89.7 uV; ADC 1.5-3 148.0 mV, 3-5 911.4 mV, 5-7 339.7 mV
+  per node (real signals, amplitude) at 4.101 MHz and 23.689 MHz; mean
+    vbp: 20.6 uV, 21.4 uV; mean 1.4126
+    vtn: 46.0 uV, 13.2 uV; mean 0.9537
+    vcm_bg: 3120.7 uV, 1167.1 uV; mean 0.7807
+    vbg_mon: 38.8 uV, 2.3 uV; mean 1.1898
+    vcm_gm: 6.8 uV, 10.4 uV; mean 1.8101
+    fs: 146.5 uV, 88.6 uV; mean 1.6458
+    fb: 11.9 uV, 110.5 uV; mean 1.6448
+    refck: 17.2 uV, 111.1 uV; mean 1.6615
+    tia_ip: 2563.1 uV, 55163.2 uV; mean 0.7912
+    tia_in: 2640.5 uV, 56255.7 uV; mean 0.7775
+    tia_qp: 2676.6 uV, 57746.2 uV; mean 0.7915
+    tia_qn: 2487.6 uV, 54954.8 uV; mean 0.7770
+    aip: 442918.3 uV, 3728.1 uV; mean 2.3688
+    ain: 428602.0 uV, 12080.0 uV; mean 2.3652
+    aqp: 450600.7 uV, 5782.0 uV; mean 2.3698
+    aqn: 439571.0 uV, 7173.1 uV; mean 2.3739
+    I_SIGN: 1929828.4 uV, 36064.2 uV; mean 1.6190
+    I_MAG: 450794.1 uV, 93853.1 uV; mean 2.1546
+    Q_SIGN: 1964532.8 uV, 6767.0 uV; mean 1.4850
+    Q_MAG: 575670.0 uV, 96587.7 uV; mean 2.0870
+    p0: 11.7 uV, 989.4 uV; mean 1.7882
+    p2: 10.0 uV, 968.7 uV; mean 1.7800
+    VCTRL: 6.0 uV, 1.2 uV; mean 1.4133
+    VC_HI: 0.2 uV, 11.4 uV; mean 0.0022
+    VC_LO: 0.2 uV, 11.4 uV; mean 0.0022
+    IBIAS: 41.7 uV, 12.8 uV; mean 0.4267
+    VBGT: 6.1 uV, 0.3 uV; mean 1.1898
+    i(VVDD): 8.5 uV, 169.7 uV; mean -0.0396
+    i(VVDDV): 0.4 uV, 42.2 uV; mean -0.0259
+    VSS: 0.2 uV, 11.4 uV; mean 0.0022
+    VDD: 0.9 uV, 41.5 uV; mean 3.2960
+    VDDV: 0.0 uV, 10.3 uV; mean 3.2974

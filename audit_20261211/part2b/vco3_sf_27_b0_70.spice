@@ -1,0 +1,27 @@
+* VCO sf_27 B0 Vbp0.7
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice sf
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.include /home/noritsuna/GPS/rev5_hybrid_gmfix/layout/mag/gnss_afe_analog_r5.ref.spice
+.temp 27
+VDD vdd 0 3.3
+VSS vss 0 0
+IB vdd iref 47u
+VVBP vbp 0 0.7
+VB0 b0 0 0
+VB1 b1 0 0
+XVCO vbp iref b0 b1 p0 p1 p2 p3 p4 p5 p6 p7 ck_div vdd vss vco_maneatis4
+IKICK 0 xvco.o1p pulse(0 500u 0.5n 0.1n 0.1n 0.4n 100n)
+.control
+set num_threads=1
+tran 20p 30n
+meas tran t1 when v(ck_div)=1.65 rise=5
+meas tran t2 when v(ck_div)=1.65 rise=15
+let fvco = 10 / (t2 - t1)
+print fvco
+quit
+.endc
+.end

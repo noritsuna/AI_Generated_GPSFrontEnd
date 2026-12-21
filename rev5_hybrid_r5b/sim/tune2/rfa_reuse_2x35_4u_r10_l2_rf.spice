@@ -1,0 +1,94 @@
+* RF_GM RF reuse_2x35_4u_r10_l2
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.subckt rf_gm INP INN IREF OUTP OUTN VDD VSS
+*.ipin INP
+*.ipin INN
+*.ipin IREF
+*.opin OUTP
+*.opin OUTN
+*.iopin VDD
+*.iopin VSS
+XMN_LOC IREF IREF VSS VSS nfet_03v3 L=2u W=16u nf=2 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XMN_R1 pbr IREF VSS VSS nfet_03v3 L=2u W=16u nf=2 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XMP_R1 pbr pbr VDD VDD pfet_03v3 L=2u W=32u nf=4 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XMP_NR vbn_gm pbr VDD VDD pfet_03v3 L=2u W=80u nf=10 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XMN_NR vbn_gm vbn_gm VSS VSS nfet_03v3 L=0.35u W=3u nf=1 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XCBN vbn_gm VSS cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6
+XRBN_P vbn_gm gnp VSS ppolyf_u_1k r_width=1u r_length=20u
+XRBN_N vbn_gm gnn VSS ppolyf_u_1k r_width=1u r_length=20u
+XRBP_P vbp_gm gpp VSS ppolyf_u_1k r_width=1u r_length=10u
+XRBP_N vbp_gm gpn VSS ppolyf_u_1k r_width=1u r_length=10u
+XCN_P gnp INP cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6
+XCN_N gnn INN cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6
+XCP_P gpp INP cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6
+XCP_N gpn INN cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6
+XMN_P on_i gnp VSS VSS nfet_03v3 L=0.35u W=48u nf=12 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XMP_P on_i gpp VDD VDD pfet_03v3 L=0.35u W=128u nf=32 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XMN_N op_i gnn VSS VSS nfet_03v3 L=0.35u W=48u nf=12 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XMP_N op_i gpn VDD VDD pfet_03v3 L=0.35u W=128u nf=32 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XRCM1 vcm_o op_i VSS ppolyf_u_1k r_width=1u r_length=20u
+XRCM2 vcm_o on_i VSS ppolyf_u_1k r_width=1u r_length=20u
+XRVH vcm_ref VDD VSS ppolyf_u_1k r_width=1u r_length=50u
+XRVL VSS vcm_ref VSS ppolyf_u_1k r_width=1u r_length=50u
+XMCMT cmt IREF VSS VSS nfet_03v3 L=2u W=4u nf=1 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XMCM1 cmoa vcm_o cmt VSS nfet_03v3 L=2u W=4u nf=1 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XMCM2 vbp_gm vcm_ref cmt VSS nfet_03v3 L=2u W=4u nf=1 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XMPCM1 cmoa cmoa VDD VDD pfet_03v3 L=1u W=16u nf=4 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XMPCM2 vbp_gm cmoa VDD VDD pfet_03v3 L=1u W=16u nf=4 ad='(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) * W/nf' as='((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) * W/nf'
++ pd='2*(int(nf/2)*0.53u + (nf-2*int(nf/2))*0.445u) + 2*int((nf+1)/2)*W/nf' ps='2*((int((nf+1)/2)-1)*0.53u + (2-(nf-2*int(nf/2)))*0.445u) + 2*(int(nf/2)+1)*W/nf'
++ nrd='0.26u / W' nrs='0.26u / W' sa=0 sb=0 sd=0 m=1 par=1
+XCMIXP OUTP op_i cap_mim_2f0_m4m5_noshield c_width=32e-6 c_length=32e-6
+XCMIXN OUTN on_i cap_mim_2f0_m4m5_noshield c_width=32e-6 c_length=32e-6
+XCVBP1 vbp_gm VDD cap_mim_2f0_m4m5_noshield c_width=35e-6 c_length=35e-6
+XCVBP2 vbp_gm VDD cap_mim_2f0_m4m5_noshield c_width=35e-6 c_length=35e-6
+.ends
+VDD vdd 0 3.3
+IREF vdd iref 50u
+VS vin 0 dc 0 ac 1
+RS1 vin inp 50
+RS2 0 inn 50
+X1 inp inn iref outp outn vdd 0 rf_gm
+RLP outp vcm 100
+RLN outn vcm 100
+VVCM vcm 0 0.80
+.temp 27
+.control
+set num_threads=1
+ac dec 20 100meg 3g
+let gdb = db(v(outp) - v(outn))
+meas ac g1575 find gdb at=1.57542g
+print g1575
+quit
+.endc
+.end

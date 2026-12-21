@@ -1,0 +1,7 @@
+.subckt decap VDD VSS
+XMD0 VSS VDD VSS VSS nfet_03v3 L=5u W=660u nf=22  m=1
+XMD1 VSS VDD VSS VSS nfet_03v3 L=5u W=660u nf=22  m=1
+XMD2 VSS VDD VSS VSS nfet_03v3 L=5u W=660u nf=22  m=1
+XMD3 VSS VDD VSS VSS nfet_03v3 L=5u W=660u nf=22  m=1
+XMD4 VSS VDD VSS VSS nfet_03v3 L=5u W=660u nf=22  m=1
+.ends

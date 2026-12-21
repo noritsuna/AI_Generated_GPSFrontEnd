@@ -1,0 +1,9 @@
+.subckt tap_sf IN VB EN ENB OUT VDD VSS
+XMSN x EN IN VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMSP x ENB IN VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XCAC x g cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=41
+XRB vbm g VSS ppolyf_u_1k r_width=1u r_length=200u
+XMBP vbm ENB VB VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XMBN vbm ENB VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMSF VDD g OUT VSS nfet_03v3 L=0.5u W=20u nf=4   m=1
+.ends

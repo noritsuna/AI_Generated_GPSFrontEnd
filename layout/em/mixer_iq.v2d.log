@@ -1,0 +1,162 @@
+== tI (klayout net $43): MG1I_MG2I:sd +2.00 mA / 170 contacts = 0.012 mA each; MTI_MTQ:sd -2.00 mA / 672 contacts = 0.003 mA each
+   M1: 0.47 mA/um over a 0.2 um wide wire (0.09 mA) at 58.9,99.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 1.47 mA/um over a 1.2 um wide wire (1.76 mA) at 81.8,98.1 um  [limit 2.09 at 85 C / 1.00 at 110 C] over the 110 C limit
+   M3: 0.80 mA/um over a 2.5 um wide wire (2.00 mA) at 82.4,100.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.83 mA/um over a 2.4 um wide wire (2.00 mA) at 99.1,100.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 98 vias, max 0.060 mA per via at 80.0,98.9 um  [limit 0.58 / 0.28] OK
+   V2: 30 vias, max 0.218 mA per via at 82.6,98.9 um  [limit 0.58 / 0.28] OK
+   V3: 32 vias, max 0.141 mA per via at 84.5,100.9 um  [limit 0.58 / 0.28] OK
+== tQ (klayout net $44): MG1Q_MG2Q:sd +2.00 mA / 170 contacts = 0.012 mA each; MTI_MTQ:sd -2.00 mA / 672 contacts = 0.003 mA each
+   M1: 0.47 mA/um over a 0.2 um wide wire (0.09 mA) at 292.0,99.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 1.18 mA/um over a 1.2 um wide wire (1.41 mA) at 274.0,98.1 um  [limit 2.09 at 85 C / 1.00 at 110 C] over the 110 C limit
+   M3: 0.83 mA/um over a 2.4 um wide wire (2.00 mA) at 160.2,101.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.83 mA/um over a 2.4 um wide wire (2.00 mA) at 271.1,99.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 98 vias, max 0.060 mA per via at 269.4,98.9 um  [limit 0.58 / 0.28] OK
+   V2: 30 vias, max 0.213 mA per via at 273.7,98.9 um  [limit 0.58 / 0.28] OK
+   V3: 32 vias, max 0.141 mA per via at 162.3,101.3 um  [limit 0.58 / 0.28] OK
+== xpI (klayout net $24): MLApI_MLBpI:sd +1.00 mA / 90 contacts = 0.011 mA each; MG1I_MG2I:sd -1.00 mA / 80 contacts = 0.013 mA each
+   M1: 0.44 mA/um over a 0.2 um wide wire (0.09 mA) at 87.7,74.1 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.63 mA/um over a 1.2 um wide wire (0.75 mA) at 77.7,99.5 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.56 mA/um over a 1.8 um wide wire (1.00 mA) at 78.9,76.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 34 vias, max 0.063 mA per via at 80.8,100.3 um  [limit 0.58 / 0.28] OK
+   V2: 12 vias, max 0.171 mA per via at 80.3,73.7 um  [limit 0.58 / 0.28] OK
+   V3: 15 vias, max 0.005 mA per via at 80.4,99.5 um  [limit 0.58 / 0.28] OK
+== xnI (klayout net $26): MLAnI_MLBnI:sd +1.00 mA / 90 contacts = 0.011 mA each; MG1I_MG2I:sd -1.00 mA / 80 contacts = 0.013 mA each
+   M1: 0.44 mA/um over a 0.2 um wide wire (0.09 mA) at 135.1,74.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.56 mA/um over a 1.2 um wide wire (0.67 mA) at 129.2,72.9 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.59 mA/um over a 1.7 um wide wire (1.00 mA) at 127.9,77.3 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.59 mA/um over a 1.7 um wide wire (1.00 mA) at 127.8,88.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 34 vias, max 0.063 mA per via at 82.4,101.2 um  [limit 0.58 / 0.28] OK
+   V2: 12 vias, max 0.170 mA per via at 129.2,73.7 um  [limit 0.58 / 0.28] OK
+   V3: 18 vias, max 0.117 mA per via at 73.9,89.4 um  [limit 0.58 / 0.28] OK
+== xnQ (klayout net $28): MLAnQ_MLBnQ:sd +1.00 mA / 90 contacts = 0.011 mA each; MG1Q_MG2Q:sd -1.00 mA / 80 contacts = 0.013 mA each
+   M1: 0.44 mA/um over a 0.2 um wide wire (0.09 mA) at 212.2,74.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.73 mA/um over a 1.2 um wide wire (0.88 mA) at 271.4,100.9 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.59 mA/um over a 1.7 um wide wire (1.00 mA) at 266.6,99.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.59 mA/um over a 1.7 um wide wire (1.00 mA) at 268.5,102.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 34 vias, max 0.063 mA per via at 279.9,101.2 um  [limit 0.58 / 0.28] OK
+   V2: 30 vias, max 0.172 mA per via at 223.4,73.7 um  [limit 0.58 / 0.28] OK
+   V3: 18 vias, max 0.118 mA per via at 268.9,102.3 um  [limit 0.58 / 0.28] OK
+== xpQ (klayout net $29): MLApQ_MLBpQ:sd +1.00 mA / 90 contacts = 0.011 mA each; MG1Q_MG2Q:sd -1.00 mA / 80 contacts = 0.013 mA each
+   M1: 0.44 mA/um over a 0.2 um wide wire (0.09 mA) at 261.2,74.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.65 mA/um over a 1.2 um wide wire (0.78 mA) at 272.1,72.9 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.59 mA/um over a 1.7 um wide wire (1.00 mA) at 272.2,91.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 34 vias, max 0.063 mA per via at 288.0,100.3 um  [limit 0.58 / 0.28] OK
+   V2: 30 vias, max 0.172 mA per via at 272.4,73.7 um  [limit 0.58 / 0.28] OK
+== mpaI (klayout net $23): MU1pI_MU2pI:sd +0.50 mA / 50 contacts = 0.010 mA each; MLApI_MLBpI:sd -0.50 mA / 40 contacts = 0.013 mA each
+   M1: 0.40 mA/um over a 0.2 um wide wire (0.08 mA) at 62.4,74.1 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.39 mA/um over a 0.1 um wide wire (0.04 mA) at 66.4,73.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 77.6,73.9 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 66.7,72.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 18 vias, max 0.063 mA per via at 80.5,75.1 um  [limit 0.58 / 0.28] OK
+   V2: 8 vias, max 0.127 mA per via at 78.3,74.6 um  [limit 0.58 / 0.28] OK
+   V3: 8 vias, max 0.127 mA per via at 77.8,73.3 um  [limit 0.58 / 0.28] OK
+== mpbI (klayout net $18): MU3pI_MU4pI:sd +0.50 mA / 50 contacts = 0.010 mA each; MLApI_MLBpI:sd -0.50 mA / 40 contacts = 0.013 mA each
+   M1: 0.40 mA/um over a 0.2 um wide wire (0.08 mA) at 100.6,73.9 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 82.7,67.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 81.7,75.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 95.7,72.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 18 vias, max 0.063 mA per via at 83.7,76.0 um  [limit 0.58 / 0.28] OK
+   V2: 16 vias, max 0.127 mA per via at 82.4,67.7 um  [limit 0.58 / 0.28] OK
+   V3: 8 vias, max 0.127 mA per via at 95.0,72.8 um  [limit 0.58 / 0.28] OK
+== mnaI (klayout net $25): MU1nI_MU2nI:sd +0.50 mA / 50 contacts = 0.010 mA each; MLAnI_MLBnI:sd -0.50 mA / 40 contacts = 0.013 mA each
+   M1: 0.40 mA/um over a 0.2 um wide wire (0.08 mA) at 117.9,74.1 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.35 mA/um over a 0.1 um wide wire (0.03 mA) at 112.8,73.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 126.6,73.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 113.9,72.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 18 vias, max 0.063 mA per via at 129.5,75.1 um  [limit 0.58 / 0.28] OK
+   V2: 8 vias, max 0.127 mA per via at 127.3,74.6 um  [limit 0.58 / 0.28] OK
+   V3: 8 vias, max 0.127 mA per via at 126.8,73.3 um  [limit 0.58 / 0.28] OK
+== mnbI (klayout net $19): MU3nI_MU4nI:sd +0.50 mA / 50 contacts = 0.010 mA each; MLAnI_MLBnI:sd -0.50 mA / 40 contacts = 0.013 mA each
+   M1: 0.40 mA/um over a 0.2 um wide wire (0.08 mA) at 149.6,74.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 131.7,67.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 130.7,75.3 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 144.7,72.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 18 vias, max 0.063 mA per via at 132.7,76.0 um  [limit 0.58 / 0.28] OK
+   V2: 16 vias, max 0.127 mA per via at 131.4,67.7 um  [limit 0.58 / 0.28] OK
+   V3: 8 vias, max 0.127 mA per via at 144.0,72.8 um  [limit 0.58 / 0.28] OK
+== mnaQ (klayout net $20): MU1nQ_MU2nQ:sd +0.50 mA / 50 contacts = 0.010 mA each; MLAnQ_MLBnQ:sd -0.50 mA / 40 contacts = 0.013 mA each
+   M1: 0.40 mA/um over a 0.2 um wide wire (0.08 mA) at 236.4,74.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.34 mA/um over a 0.1 um wide wire (0.03 mA) at 233.8,73.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 219.0,73.1 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 220.1,69.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 18 vias, max 0.063 mA per via at 216.3,75.1 um  [limit 0.58 / 0.28] OK
+   V2: 8 vias, max 0.127 mA per via at 234.4,73.2 um  [limit 0.58 / 0.28] OK
+   V3: 16 vias, max 0.128 mA per via at 230.9,71.4 um  [limit 0.58 / 0.28] OK
+== mnbQ (klayout net $27): MU3nQ_MU4nQ:sd +0.50 mA / 50 contacts = 0.010 mA each; MLAnQ_MLBnQ:sd -0.50 mA / 40 contacts = 0.013 mA each
+   M1: 0.40 mA/um over a 0.2 um wide wire (0.08 mA) at 198.2,74.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.36 mA/um over a 1.1 um wide wire (0.40 mA) at 203.1,72.9 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 203.6,72.3 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 204.6,71.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 18 vias, max 0.063 mA per via at 222.8,76.0 um  [limit 0.58 / 0.28] OK
+   V2: 8 vias, max 0.127 mA per via at 203.7,73.2 um  [limit 0.58 / 0.28] OK
+   V3: 8 vias, max 0.128 mA per via at 204.3,71.9 um  [limit 0.58 / 0.28] OK
+== mpaQ (klayout net $30): MU1pQ_MU2pQ:sd +0.50 mA / 50 contacts = 0.010 mA each; MLApQ_MLBpQ:sd -0.50 mA / 40 contacts = 0.013 mA each
+   M1: 0.40 mA/um over a 0.2 um wide wire (0.08 mA) at 282.2,74.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 268.9,85.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 268.0,75.7 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 18 vias, max 0.063 mA per via at 270.1,75.1 um  [limit 0.58 / 0.28] OK
+   V2: 16 vias, max 0.128 mA per via at 268.7,85.4 um  [limit 0.58 / 0.28] OK
+== mpbQ (klayout net $31): MU3pQ_MU4pQ:sd +0.50 mA / 50 contacts = 0.010 mA each; MLApQ_MLBpQ:sd -0.50 mA / 40 contacts = 0.013 mA each
+   M1: 0.40 mA/um over a 0.2 um wide wire (0.08 mA) at 247.2,74.1 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 254.3,83.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.50 mA/um over a 1.0 um wide wire (0.50 mA) at 252.6,74.3 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 18 vias, max 0.063 mA per via at 266.9,76.0 um  [limit 0.58 / 0.28] OK
+   V2: 16 vias, max 0.128 mA per via at 253.3,84.0 um  [limit 0.58 / 0.28] OK
+== IFQa (klayout net $21): R4u_0:poly +1.00 mA / 8 contacts = 0.125 mA each; MU1pQ_MU2pQ:sd -0.25 mA / 20 contacts = 0.013 mA each; MU1nQ_MU2nQ:sd -0.25 mA / 20 contacts = 0.013 mA each; MU3pQ_MU4pQ:sd -0.25 mA / 20 contacts = 0.013 mA each; MU3nQ_MU4nQ:sd -0.25 mA / 20 contacts = 0.013 mA each
+   M1: 0.41 mA/um over a 0.2 um wide wire (0.08 mA) at 179.0,72.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.25 mA/um over a 0.1 um wide wire (0.03 mA) at 249.7,76.5 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 1.00 mA/um over a 1.0 um wide wire (1.00 mA) at 179.7,72.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] over the 110 C limit
+   M4: 1.00 mA/um over a 1.0 um wide wire (1.00 mA) at 182.0,74.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] over the 110 C limit
+   M5: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 4.50 at 85 C / 2.20 at 110 C] OK
+   V1: 30 vias, max 0.073 mA per via at 180.0,72.6 um  [limit 0.58 / 0.28] OK
+   V2: 46 vias, max 0.084 mA per via at 180.0,72.6 um  [limit 0.58 / 0.28] OK
+   V3: 208 vias, max 0.255 mA per via at 180.5,74.2 um  [limit 0.58 / 0.28] OK
+   V4: 180 vias, max 0.000 mA per via at 297.1,187.0 um  [limit 0.58 / 0.28] OK
+== IFQb (klayout net $22): R4u_0:poly +1.00 mA / 8 contacts = 0.125 mA each; MU1pQ_MU2pQ:sd -0.25 mA / 20 contacts = 0.013 mA each; MU1nQ_MU2nQ:sd -0.25 mA / 20 contacts = 0.013 mA each; MU3pQ_MU4pQ:sd -0.25 mA / 20 contacts = 0.013 mA each; MU3nQ_MU4nQ:sd -0.25 mA / 20 contacts = 0.013 mA each
+   M1: 0.41 mA/um over a 0.2 um wide wire (0.08 mA) at 184.6,72.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.40 mA/um over a 0.1 um wide wire (0.04 mA) at 185.5,72.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 1.04 mA/um over a 0.2 um wide wire (0.21 mA) at 185.3,72.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] over the 110 C limit
+   M4: 1.00 mA/um over a 1.0 um wide wire (1.00 mA) at 186.4,72.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] over the 110 C limit
+   M5: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 4.50 at 85 C / 2.20 at 110 C] OK
+   V1: 30 vias, max 0.072 mA per via at 184.6,72.6 um  [limit 0.58 / 0.28] OK
+   V2: 54 vias, max 0.085 mA per via at 185.5,72.6 um  [limit 0.58 / 0.28] OK
+   V3: 204 vias, max 0.253 mA per via at 186.1,72.8 um  [limit 0.58 / 0.28] OK
+   V4: 180 vias, max 0.000 mA per via at 349.6,187.0 um  [limit 0.58 / 0.28] OK
+== IFIa (klayout net $67): R4u_0:poly +1.00 mA / 8 contacts = 0.125 mA each; MU1pI_MU2pI:sd -0.25 mA / 20 contacts = 0.013 mA each; MU1nI_MU2nI:sd -0.25 mA / 20 contacts = 0.013 mA each; MU3pI_MU4pI:sd -0.25 mA / 20 contacts = 0.013 mA each; MU3nI_MU4nI:sd -0.25 mA / 20 contacts = 0.013 mA each
+   M1: 0.41 mA/um over a 0.1 um wide wire (0.04 mA) at 167.0,72.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.39 mA/um over a 0.1 um wide wire (0.04 mA) at 165.7,72.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.91 mA/um over a 1.1 um wide wire (1.00 mA) at 165.7,73.7 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 1.00 mA/um over a 1.0 um wide wire (1.00 mA) at 152.1,74.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] over the 110 C limit
+   M5: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 4.50 at 85 C / 2.20 at 110 C] OK
+   V1: 30 vias, max 0.072 mA per via at 166.2,72.6 um  [limit 0.58 / 0.28] OK
+   V2: 46 vias, max 0.080 mA per via at 165.8,72.6 um  [limit 0.58 / 0.28] OK
+   V3: 208 vias, max 0.256 mA per via at 165.9,74.2 um  [limit 0.58 / 0.28] OK
+   V4: 180 vias, max 0.000 mA per via at 52.2,187.0 um  [limit 0.58 / 0.28] OK
+== IFIb (klayout net $68): R4u_0:poly +1.00 mA / 8 contacts = 0.125 mA each; MU1pI_MU2pI:sd -0.25 mA / 20 contacts = 0.013 mA each; MU1nI_MU2nI:sd -0.25 mA / 20 contacts = 0.013 mA each; MU3pI_MU4pI:sd -0.25 mA / 20 contacts = 0.013 mA each; MU3nI_MU4nI:sd -0.25 mA / 20 contacts = 0.013 mA each
+   M1: 0.41 mA/um over a 0.1 um wide wire (0.04 mA) at 172.6,72.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.33 mA/um over a 0.1 um wide wire (0.03 mA) at 150.4,76.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.91 mA/um over a 1.1 um wide wire (1.00 mA) at 171.3,75.1 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 1.00 mA/um over a 1.0 um wide wire (1.00 mA) at 151.4,75.4 um  [limit 2.09 at 85 C / 1.00 at 110 C] over the 110 C limit
+   M5: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 4.50 at 85 C / 2.20 at 110 C] OK
+   V1: 30 vias, max 0.073 mA per via at 171.3,72.6 um  [limit 0.58 / 0.28] OK
+   V2: 38 vias, max 0.079 mA per via at 171.8,72.6 um  [limit 0.58 / 0.28] OK
+   V3: 212 vias, max 0.255 mA per via at 171.5,75.6 um  [limit 0.58 / 0.28] OK
+   V4: 180 vias, max 0.000 mA per via at 104.7,187.0 um  [limit 0.58 / 0.28] OK
+== VDD (klayout net $32): M4 rails 0 V; R4u_0:poly -4.00 mA / 32 contacts = 0.125 mA each
+   M1: 0.35 mA/um over a 0.2 um wide wire (0.07 mA) at 185.6,78.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.26 mA/um over a 3.8 um wide wire (1.00 mA) at 182.2,79.3 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 62 vias, max 0.072 mA per via at 185.6,78.8 um  [limit 0.58 / 0.28] OK
+   V2: 59 vias, max 0.072 mA per via at 185.6,79.3 um  [limit 0.58 / 0.28] OK
+   V3: 233 vias, max 0.037 mA per via at 174.4,82.7 um  [limit 0.58 / 0.28] OK
+== VSS (klayout net $1): M4 rails 0 V; MTI_MTQ:sd +4.00 mA / 1386 contacts = 0.003 mA each
+   M1: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 2326 vias, max 0.030 mA per via at 135.1,100.3 um  [limit 0.58 / 0.28] OK
+   V2: 369 vias, max 0.023 mA per via at 259.0,96.0 um  [limit 0.58 / 0.28] OK
+   V3: 2314 vias, max 0.017 mA per via at 104.2,93.0 um  [limit 0.58 / 0.28] OK

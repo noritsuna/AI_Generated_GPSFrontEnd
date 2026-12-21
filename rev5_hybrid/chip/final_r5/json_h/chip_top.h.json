@@ -1,0 +1,4826 @@
+{
+  "creator": "Yosys 0.70 (git sha1 28ba3cb926fe376fa05ebfc1b921747d011d4557, Release, Clang /nix/store/874j5xydsj6nr6i1zdrjvhln5gmxvvrr-clang-wrapper-21.1.8/bin/clang++ 21.1.8)",
+  "modules": {
+    "chip_top": {
+      "attributes": {
+        "hdlname": "chip_top",
+        "dynports": "00000000000000000000000000000001",
+        "top": "00000000000000000000000000000001",
+        "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:35.1-344.10"
+      },
+      "parameter_default_values": {
+        "NUM_ANALOG_PADS": "00000000000000000000000000000011",
+        "NUM_BIDIR_PADS": "00000000000000000000000000000110",
+        "NUM_DVDD_PADS": "00000000000000000000000000000011",
+        "NUM_DVSS_PADS": "00000000000000000000000000000011",
+        "NUM_INPUT_PADS": "00000000000000000000000000000010",
+        "NUM_NC_PADS": "00000000000000000000000000011101",
+        "NUM_VDD_PADS": "00000000000000000000000000000001",
+        "NUM_VSS_PADS": "00000000000000000000000000000001"
+      },
+      "ports": {
+        "VDD": {
+          "direction": "inout",
+          "bits": [ 2 ]
+        },
+        "VSS": {
+          "direction": "inout",
+          "bits": [ 3 ]
+        },
+        "VDDA": {
+          "direction": "inout",
+          "bits": [ 4 ]
+        },
+        "VDDV": {
+          "direction": "inout",
+          "bits": [ 5 ]
+        },
+        "DVDD": {
+          "direction": "inout",
+          "bits": [ 2 ]
+        },
+        "DVSS": {
+          "direction": "inout",
+          "bits": [ 3 ]
+        },
+        "clk_PAD": {
+          "direction": "inout",
+          "bits": [ 6 ]
+        },
+        "rst_n_PAD": {
+          "direction": "inout",
+          "bits": [ 7 ]
+        },
+        "input_PAD": {
+          "direction": "inout",
+          "bits": [ 8, 9 ]
+        },
+        "bidir_PAD": {
+          "direction": "inout",
+          "bits": [ 10, 11, 12, 13, 14, 15 ]
+        },
+        "analog_PAD": {
+          "direction": "inout",
+          "bits": [ 16, 17, 18 ]
+        },
+        "rf_PAD": {
+          "direction": "inout",
+          "bits": [ 19 ]
+        },
+        "nc_PAD": {
+          "direction": "inout",
+          "bits": [ 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48 ]
+        }
+      },
+      "cells": {
+        "$flatten\\i_chip_core.$add$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:177$36": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:177.23-177.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49, 50, 51, 52 ],
+            "B": [ "1", "0", "0", "0" ],
+            "Y": [ 53, 54, 55, 56 ]
+          }
+        },
+        "$flatten\\i_chip_core.$add$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:183$41": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000010000",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000010000",
+            "Y_WIDTH": "00000000000000000000000000010000"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:183.20-183.43"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72 ],
+            "B": [ 73, "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "Y": [ 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89 ]
+          }
+        },
+        "$flatten\\i_chip_core.$add$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:183$42": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000010000",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000010000",
+            "Y_WIDTH": "00000000000000000000000000010000"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:183.20-183.63"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89 ],
+            "B": [ 90, "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "Y": [ 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106 ]
+          }
+        },
+        "$flatten\\i_chip_core.$add$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:217$53": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:217.33-217.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107, 108 ],
+            "B": [ "1", "0" ],
+            "Y": [ 109, 110 ]
+          }
+        },
+        "$flatten\\i_chip_core.$add$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:262$73": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000101",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000101",
+            "Y_WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:262.20-262.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 111, 112, 113, 114, 115 ],
+            "B": [ "1", "0", "0", "0", "0" ],
+            "Y": [ 116, 117, 118, 119, 120 ]
+          }
+        },
+        "$flatten\\i_chip_core.$and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:111$15": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:111.22-111.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 121 ],
+            "B": [ 122 ],
+            "Y": [ 123 ]
+          }
+        },
+        "$flatten\\i_chip_core.$and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:112$18": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:112.20-112.38"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 124 ],
+            "B": [ 125 ],
+            "Y": [ 126 ]
+          }
+        },
+        "$flatten\\i_chip_core.$and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:256$69": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:256.30-256.43"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 127 ],
+            "B": [ 128 ],
+            "Y": [ 129 ]
+          }
+        },
+        "$flatten\\i_chip_core.$auto$mem.cc:305:emit$80": {
+          "hide_name": 1,
+          "type": "$memrd_v2",
+          "parameters": {
+            "ABITS": "00000000000000000000000000000100",
+            "ARST_VALUE": "xxxxxx",
+            "CE_OVER_SRST": "00000000000000000000000000000000",
+            "CLK_ENABLE": "00000000000000000000000000000000",
+            "CLK_POLARITY": "00000000000000000000000000000001",
+            "COLLISION_X_MASK": "",
+            "INIT_VALUE": "xxxxxx",
+            "MEMID": "$flatten\\i_chip_core.$auto$proc_rom.cc:155:do_switch$79",
+            "SRST_VALUE": "xxxxxx",
+            "TRANSPARENCY_MASK": "",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:188.9-199.16"
+          },
+          "port_directions": {
+            "ADDR": "input",
+            "ARST": "input",
+            "CLK": "input",
+            "DATA": "output",
+            "EN": "input",
+            "SRST": "input"
+          },
+          "connections": {
+            "ADDR": [ 49, 50, 51, 52 ],
+            "ARST": [ "0" ],
+            "CLK": [ "x" ],
+            "DATA": [ 130, 131, 132, 133, 134, 135 ],
+            "EN": [ "1" ],
+            "SRST": [ "0" ]
+          }
+        },
+        "$flatten\\i_chip_core.$auto$mem.cc:351:emit$81": {
+          "hide_name": 1,
+          "type": "$meminit",
+          "parameters": {
+            "ABITS": "00000000000000000000000000100000",
+            "MEMID": "$flatten\\i_chip_core.$auto$proc_rom.cc:155:do_switch$79",
+            "PRIORITY": "00000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110",
+            "WORDS": "00000000000000000000000000010000"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:188.9-199.16"
+          },
+          "port_directions": {
+            "ADDR": "input",
+            "DATA": "input"
+          },
+          "connections": {
+            "ADDR": [ "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "DATA": [ "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "1", "1", "0", "0", "0", "0", "1", "1", "1", "0", "0", "0", "1", "1", "0", "1", "0", "0", "1", "1", "1", "1", "0", "0", "1", "1", "1", "1", "1", "0", "1", "1", "1", "1", "0", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1" ]
+          }
+        },
+        "$flatten\\i_chip_core.$eq$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:150$24": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000001110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000001110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:150.26-150.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149 ],
+            "B": [ "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "Y": [ 150 ]
+          }
+        },
+        "$flatten\\i_chip_core.$gt$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178$37": {
+          "hide_name": 1,
+          "type": "$gt",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000010000",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000010000",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178.26-178.38"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "1", "1", "1", "1", "0", "0" ],
+            "Y": [ 151 ]
+          }
+        },
+        "$flatten\\i_chip_core.$logic_and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176$35": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176.22-176.48"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 152 ],
+            "B": [ 153 ],
+            "Y": [ 154 ]
+          }
+        },
+        "$flatten\\i_chip_core.$logic_and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178$39": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178.26-178.52"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 151 ],
+            "B": [ 155 ],
+            "Y": [ 156 ]
+          }
+        },
+        "$flatten\\i_chip_core.$logic_and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:214$51": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:214.21-214.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 157 ],
+            "B": [ 158 ],
+            "Y": [ 159 ]
+          }
+        },
+        "$flatten\\i_chip_core.$logic_and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:220$54": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:220.30-220.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 160 ],
+            "B": [ 161 ],
+            "Y": [ 162 ]
+          }
+        },
+        "$flatten\\i_chip_core.$logic_and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225$59": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225.21-225.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 163 ],
+            "B": [ 164 ],
+            "Y": [ 165 ]
+          }
+        },
+        "$flatten\\i_chip_core.$logic_not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225$57": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225.21-225.26"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 157 ],
+            "Y": [ 163 ]
+          }
+        },
+        "$flatten\\i_chip_core.$logic_not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225$58": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225.30-225.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 158 ],
+            "Y": [ 164 ]
+          }
+        },
+        "$flatten\\i_chip_core.$lt$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176$33": {
+          "hide_name": 1,
+          "type": "$lt",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000010000",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000010000",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176.22-176.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0", "1", "0", "0", "1", "1", "0", "0", "0" ],
+            "Y": [ 152 ]
+          }
+        },
+        "$flatten\\i_chip_core.$lt$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265$74": {
+          "hide_name": 1,
+          "type": "$lt",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000101",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000101",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265.22-265.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 111, 112, 113, 114, 115 ],
+            "B": [ "0", "0", "0", "1", "1" ],
+            "Y": [ 166 ]
+          }
+        },
+        "$flatten\\i_chip_core.$ne$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176$34": {
+          "hide_name": 1,
+          "type": "$ne",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176.38-176.48"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49, 50, 51, 52 ],
+            "B": [ "1", "0", "0", "1" ],
+            "Y": [ 153 ]
+          }
+        },
+        "$flatten\\i_chip_core.$ne$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178$38": {
+          "hide_name": 1,
+          "type": "$reduce_bool",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178.42-178.52"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49, 50, 51, 52 ],
+            "Y": [ 155 ]
+          }
+        },
+        "$flatten\\i_chip_core.$ne$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:216$52": {
+          "hide_name": 1,
+          "type": "$ne",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:216.25-216.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107, 108 ],
+            "B": [ "1", "1" ],
+            "Y": [ 167 ]
+          }
+        },
+        "$flatten\\i_chip_core.$ne$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:222$55": {
+          "hide_name": 1,
+          "type": "$reduce_bool",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:222.25-222.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107, 108 ],
+            "Y": [ 168 ]
+          }
+        },
+        "$flatten\\i_chip_core.$ne$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:261$72": {
+          "hide_name": 1,
+          "type": "$ne",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000101",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000101",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:261.18-261.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 111, 112, 113, 114, 115 ],
+            "B": [ "0", "0", "0", "1", "1" ],
+            "Y": [ 169 ]
+          }
+        },
+        "$flatten\\i_chip_core.$not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:111$14": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:111.32-111.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 124 ],
+            "Y": [ 122 ]
+          }
+        },
+        "$flatten\\i_chip_core.$not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:111$16": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:111.20-111.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 123 ],
+            "Y": [ 170 ]
+          }
+        },
+        "$flatten\\i_chip_core.$not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:112$17": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:112.30-112.38"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 121 ],
+            "Y": [ 125 ]
+          }
+        },
+        "$flatten\\i_chip_core.$not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:124$19": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:124.18-124.26"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 171 ],
+            "Y": [ 172 ]
+          }
+        },
+        "$flatten\\i_chip_core.$not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212$49": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212.22-212.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 173 ],
+            "Y": [ 174 ]
+          }
+        },
+        "$flatten\\i_chip_core.$not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:256$68": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:256.38-256.43"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 175 ],
+            "Y": [ 128 ]
+          }
+        },
+        "$flatten\\i_chip_core.$or$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212$46": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212.24-212.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 157 ],
+            "B": [ 160 ],
+            "Y": [ 176 ]
+          }
+        },
+        "$flatten\\i_chip_core.$or$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212$47": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212.24-212.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 176 ],
+            "B": [ 158 ],
+            "Y": [ 177 ]
+          }
+        },
+        "$flatten\\i_chip_core.$or$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212$48": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212.24-212.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 177 ],
+            "B": [ 161 ],
+            "Y": [ 173 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$164": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00000",
+            "CLK_POLARITY": "0",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:258.5-263.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 129 ],
+            "CLK": [ 178 ],
+            "D": [ 179, 180, 181, 182, 183 ],
+            "Q": [ 111, 112, 113, 114, 115 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$169": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00000000011",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000001011"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:238.5-243.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 184 ],
+            "CLK": [ 185 ],
+            "D": [ 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196 ],
+            "Q": [ 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$174": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:206.5-228.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 184 ],
+            "CLK": [ 185 ],
+            "D": [ 208, 209 ],
+            "Q": [ 107, 108 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$179": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:206.5-228.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 184 ],
+            "CLK": [ 185 ],
+            "D": [ 210 ],
+            "Q": [ 211 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$184": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:206.5-228.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 184 ],
+            "CLK": [ 185 ],
+            "D": [ 212 ],
+            "Q": [ 158 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$189": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:206.5-228.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 184 ],
+            "CLK": [ 185 ],
+            "D": [ 213 ],
+            "Q": [ 161 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$194": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:206.5-228.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 184 ],
+            "CLK": [ 185 ],
+            "D": [ 214 ],
+            "Q": [ 215 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$199": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0000000000000000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000010000"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:169.5-184.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 184 ],
+            "CLK": [ 185 ],
+            "D": [ 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231 ],
+            "Q": [ 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$204": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0011",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:169.5-184.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 184 ],
+            "CLK": [ 185 ],
+            "D": [ 232, 233, 234, 235 ],
+            "Q": [ 49, 50, 51, 52 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$209": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:169.5-184.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 184 ],
+            "CLK": [ 185 ],
+            "D": [ 236 ],
+            "Q": [ 237 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$210": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "0",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:167.5-167.53"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 185 ],
+            "D": [ 238, 239 ],
+            "Q": [ 73, 90 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$215": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00000000000010",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000001110"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:152.5-157.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 184 ],
+            "CLK": [ 185 ],
+            "D": [ 240, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148 ],
+            "Q": [ 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$220": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:137.5-144.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 184 ],
+            "CLK": [ 185 ],
+            "D": [ 241, 172, 242, 243, 175 ],
+            "Q": [ 244, 245, 246, 247, 248 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$225": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:137.5-144.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 184 ],
+            "CLK": [ 185 ],
+            "D": [ 244, 245, 246, 247, 248 ],
+            "Q": [ 157, 160, 249, 250, 251 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$230": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:129.5-132.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 127 ],
+            "CLK": [ 185 ],
+            "D": [ "1", 252 ],
+            "Q": [ 252, 184 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$235": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "000000001000000000000000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000011000"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:101.5-106.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 127 ],
+            "CLK": [ 175 ],
+            "D": [ 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276 ],
+            "Q": [ 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 121, 124, 294, 295, 296, 242, 243 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procdff$240": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "000000000000000000000000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000011000"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:94.5-99.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 127 ],
+            "CLK": [ 178 ],
+            "D": [ 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320 ],
+            "Q": [ 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$100": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:213.17-213.27|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:213.13-226.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 321 ],
+            "B": [ 157 ],
+            "S": [ 250 ],
+            "Y": [ 322 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$102": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:209.22-209.26|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:209.18-227.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 158 ],
+            "B": [ 322 ],
+            "S": [ 150 ],
+            "Y": [ 212 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$106": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:216.25-216.37|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:216.21-219.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ 211 ],
+            "S": [ 167 ],
+            "Y": [ 323 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$108": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:214.21-214.33|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:214.17-224.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 211 ],
+            "B": [ 323 ],
+            "S": [ 159 ],
+            "Y": [ 324 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$110": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225.21-225.35|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225.17-225.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 324 ],
+            "B": [ "0" ],
+            "S": [ 165 ],
+            "Y": [ 325 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$112": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:213.17-213.27|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:213.13-226.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 325 ],
+            "B": [ 211 ],
+            "S": [ 250 ],
+            "Y": [ 326 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$114": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:209.22-209.26|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:209.18-227.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 211 ],
+            "B": [ 326 ],
+            "S": [ 150 ],
+            "Y": [ 210 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$116": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:222.25-222.37|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:222.21-223.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107, 108 ],
+            "B": [ 327, 328 ],
+            "S": [ 168 ],
+            "Y": [ 329, 330 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$118": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:220.30-220.42|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:220.26-224.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107, 108 ],
+            "B": [ 329, 330 ],
+            "S": [ 162 ],
+            "Y": [ 331, 332 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$122": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:216.25-216.37|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:216.21-219.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107, 108 ],
+            "B": [ 109, 110 ],
+            "S": [ 167 ],
+            "Y": [ 333, 334 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$124": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:214.21-214.33|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:214.17-224.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 331, 332 ],
+            "B": [ 333, 334 ],
+            "S": [ 159 ],
+            "Y": [ 335, 336 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$126": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:213.17-213.27|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:213.13-226.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 335, 336 ],
+            "B": [ 107, 108 ],
+            "S": [ 250 ],
+            "Y": [ 337, 338 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$128": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:209.22-209.26|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:209.18-227.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107, 108 ],
+            "B": [ 337, 338 ],
+            "S": [ 150 ],
+            "Y": [ 208, 209 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$132": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000010000"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:172.22-172.26|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:172.18-183.64"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 150 ],
+            "Y": [ 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$136": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178.26-178.52|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178.22-181.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ "0" ],
+            "S": [ 156 ],
+            "Y": [ 339 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$139": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176.22-176.48|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176.18-181.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 339 ],
+            "B": [ "0" ],
+            "S": [ 154 ],
+            "Y": [ 340 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$142": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:174.17-174.26|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:174.13-181.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 340 ],
+            "B": [ "0" ],
+            "S": [ 249 ],
+            "Y": [ 341 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$144": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:172.22-172.26|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:172.18-183.64"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 237 ],
+            "B": [ 341 ],
+            "S": [ 150 ],
+            "Y": [ 236 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$148": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178.26-178.52|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178.22-181.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49, 50, 51, 52 ],
+            "B": [ 342, 343, 344, 345 ],
+            "S": [ 156 ],
+            "Y": [ 346, 347, 348, 349 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$151": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176.22-176.48|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176.18-181.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 346, 347, 348, 349 ],
+            "B": [ 53, 54, 55, 56 ],
+            "S": [ 154 ],
+            "Y": [ 350, 351, 352, 353 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$154": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:174.17-174.26|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:174.13-181.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 350, 351, 352, 353 ],
+            "B": [ 49, 50, 51, 52 ],
+            "S": [ 249 ],
+            "Y": [ 354, 355, 356, 357 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$156": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:172.22-172.26|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:172.18-183.64"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49, 50, 51, 52 ],
+            "B": [ 354, 355, 356, 357 ],
+            "S": [ 150 ],
+            "Y": [ 232, 233, 234, 235 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$158": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000011000"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:97.18-97.23|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:97.14-98.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 358, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275 ],
+            "B": [ 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276 ],
+            "S": [ 175 ],
+            "Y": [ 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$82": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:261.18-261.30|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:261.14-262.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 111, 112, 113, 114, 115 ],
+            "B": [ 116, 117, 118, 119, 120 ],
+            "S": [ 169 ],
+            "Y": [ 179, 180, 181, 182, 183 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$84": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001011"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:241.18-241.23|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:241.14-242.56"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207 ],
+            "B": [ 130, 131, 132, 133, 134, 135, 107, 108, 211, 237, 215 ],
+            "S": [ 251 ],
+            "Y": [ 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$86": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:209.22-209.26|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:209.18-227.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 215 ],
+            "B": [ 174 ],
+            "S": [ 150 ],
+            "Y": [ 214 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$88": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:220.30-220.42|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:220.26-224.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 160 ],
+            "B": [ "0" ],
+            "S": [ 162 ],
+            "Y": [ 359 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$91": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:214.21-214.33|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:214.17-224.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 359 ],
+            "B": [ 160 ],
+            "S": [ 159 ],
+            "Y": [ 360 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$93": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:213.17-213.27|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:213.13-226.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 360 ],
+            "B": [ 160 ],
+            "S": [ 250 ],
+            "Y": [ 361 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$95": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:209.22-209.26|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:209.18-227.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 161 ],
+            "B": [ 361 ],
+            "S": [ 150 ],
+            "Y": [ 213 ]
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$98": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:214.21-214.33|/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:214.17-224.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 157 ],
+            "B": [ "0" ],
+            "S": [ 159 ],
+            "Y": [ 321 ]
+          }
+        },
+        "$flatten\\i_chip_core.$shiftx$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265$76": {
+          "hide_name": 1,
+          "type": "$shiftx",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000011000",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000101",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265.39-265.52"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 362, 363, 364, 365, 366, 367, 368, 369, 285, 286, 287, 288, 289, 290, 291, 292, 370, 121, 124, "0", "0", "1", 206, 207 ],
+            "B": [ 371, 372, 373, 374, 375 ],
+            "Y": [ 376 ]
+          }
+        },
+        "$flatten\\i_chip_core.$sub$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:179$40": {
+          "hide_name": 1,
+          "type": "$sub",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:179.23-179.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49, 50, 51, 52 ],
+            "B": [ "1", "0", "0", "0" ],
+            "Y": [ 342, 343, 344, 345 ]
+          }
+        },
+        "$flatten\\i_chip_core.$sub$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:223$56": {
+          "hide_name": 1,
+          "type": "$sub",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:223.33-223.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107, 108 ],
+            "B": [ "1", "0" ],
+            "Y": [ 327, 328 ]
+          }
+        },
+        "$flatten\\i_chip_core.$sub$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265$75": {
+          "hide_name": 1,
+          "type": "$sub",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000101",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000101",
+            "Y_WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265.40-265.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1", "1", "1", "0", "1" ],
+            "B": [ 111, 112, 113, 114, 115 ],
+            "Y": [ 371, 372, 373, 374, 375 ]
+          }
+        },
+        "$flatten\\i_chip_core.$ternary$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:231$60": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:231.26-231.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 130, 131, 132, 133, 134, 135 ],
+            "B": [ 277, 278, 279, 280, 281, 282 ],
+            "S": [ 242 ],
+            "Y": [ 377, 378, 379, 380, 381, 382 ]
+          }
+        },
+        "$flatten\\i_chip_core.$ternary$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:232$61": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:232.26-232.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107, 108 ],
+            "B": [ 283, 284 ],
+            "S": [ 243 ],
+            "Y": [ 383, 384 ]
+          }
+        },
+        "$flatten\\i_chip_core.$ternary$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:233$62": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:233.26-233.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 211 ],
+            "B": [ 293 ],
+            "S": [ 243 ],
+            "Y": [ 385 ]
+          }
+        },
+        "$flatten\\i_chip_core.$ternary$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:249$67": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:249.23-249.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 205 ],
+            "B": [ 293 ],
+            "S": [ 243 ],
+            "Y": [ 370 ]
+          }
+        },
+        "$flatten\\i_chip_core.$ternary$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:251$66": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:251.23-251.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 203, 204 ],
+            "B": [ 283, 284 ],
+            "S": [ 243 ],
+            "Y": [ 368, 369 ]
+          }
+        },
+        "$flatten\\i_chip_core.$ternary$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:252$65": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:252.23-252.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 197, 198, 199, 200, 201, 202 ],
+            "B": [ 277, 278, 279, 280, 281, 282 ],
+            "S": [ 242 ],
+            "Y": [ 362, 363, 364, 365, 366, 367 ]
+          }
+        },
+        "$flatten\\i_chip_core.$ternary$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265$77": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265.21-265.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 376 ],
+            "S": [ 166 ],
+            "Y": [ 386 ]
+          }
+        },
+        "$flatten\\i_chip_core.$xor$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:156$27": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:156.34-156.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 149 ],
+            "B": [ 148 ],
+            "Y": [ 387 ]
+          }
+        },
+        "$flatten\\i_chip_core.$xor$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:156$28": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:156.34-156.64"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 387 ],
+            "B": [ 147 ],
+            "Y": [ 388 ]
+          }
+        },
+        "$flatten\\i_chip_core.$xor$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:156$29": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:156.34-156.74"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 388 ],
+            "B": [ 137 ],
+            "Y": [ 240 ]
+          }
+        },
+        "afe_aux_pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_gnss_io__afe_aux",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:264.31-272.6"
+          },
+          "port_directions": {
+            "AFCOUT": "inout",
+            "REFIN": "inout",
+            "VDDA": "inout",
+            "VDDV": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "AFCOUT": [ 17 ],
+            "REFIN": [ 16 ],
+            "VDDA": [ 4 ],
+            "VDDV": [ 5 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "afe_rf_pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_gnss_io__afe_rf",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:291.30-299.6"
+          },
+          "port_directions": {
+            "RF": "inout",
+            "VCTRL": "inout",
+            "VDDA": "inout",
+            "VDDV": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "RF": [ 19 ],
+            "VCTRL": [ 18 ],
+            "VDDA": [ 4 ],
+            "VDDV": [ 5 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "bidir[0].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__bi_24t",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:201.32-220.10"
+          },
+          "port_directions": {
+            "A": "input",
+            "CS": "input",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "IE": "input",
+            "OE": "input",
+            "PAD": "inout",
+            "PD": "input",
+            "PU": "input",
+            "SL": "input",
+            "VDD": "inout",
+            "VSS": "inout",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 389 ],
+            "CS": [ "0" ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "IE": [ "0" ],
+            "OE": [ "1" ],
+            "PAD": [ 10 ],
+            "PD": [ "0" ],
+            "PU": [ "0" ],
+            "SL": [ "1" ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ],
+            "Y": [ 390 ]
+          }
+        },
+        "bidir[1].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__bi_24t",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:201.32-220.10"
+          },
+          "port_directions": {
+            "A": "input",
+            "CS": "input",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "IE": "input",
+            "OE": "input",
+            "PAD": "inout",
+            "PD": "input",
+            "PU": "input",
+            "SL": "input",
+            "VDD": "inout",
+            "VSS": "inout",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 238 ],
+            "CS": [ "0" ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "IE": [ "0" ],
+            "OE": [ "1" ],
+            "PAD": [ 11 ],
+            "PD": [ "0" ],
+            "PU": [ "0" ],
+            "SL": [ "1" ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ],
+            "Y": [ 391 ]
+          }
+        },
+        "bidir[2].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__bi_24t",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:201.32-220.10"
+          },
+          "port_directions": {
+            "A": "input",
+            "CS": "input",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "IE": "input",
+            "OE": "input",
+            "PAD": "inout",
+            "PD": "input",
+            "PU": "input",
+            "SL": "input",
+            "VDD": "inout",
+            "VSS": "inout",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 392 ],
+            "CS": [ "0" ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "IE": [ "0" ],
+            "OE": [ "1" ],
+            "PAD": [ 12 ],
+            "PD": [ "0" ],
+            "PU": [ "0" ],
+            "SL": [ "1" ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ],
+            "Y": [ 393 ]
+          }
+        },
+        "bidir[3].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__bi_24t",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:201.32-220.10"
+          },
+          "port_directions": {
+            "A": "input",
+            "CS": "input",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "IE": "input",
+            "OE": "input",
+            "PAD": "inout",
+            "PD": "input",
+            "PU": "input",
+            "SL": "input",
+            "VDD": "inout",
+            "VSS": "inout",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 239 ],
+            "CS": [ "0" ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "IE": [ "0" ],
+            "OE": [ "1" ],
+            "PAD": [ 13 ],
+            "PD": [ "0" ],
+            "PU": [ "0" ],
+            "SL": [ "1" ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ],
+            "Y": [ 394 ]
+          }
+        },
+        "bidir[4].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__bi_24t",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:201.32-220.10"
+          },
+          "port_directions": {
+            "A": "input",
+            "CS": "input",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "IE": "input",
+            "OE": "input",
+            "PAD": "inout",
+            "PD": "input",
+            "PU": "input",
+            "SL": "input",
+            "VDD": "inout",
+            "VSS": "inout",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 185 ],
+            "CS": [ "0" ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "IE": [ "0" ],
+            "OE": [ "1" ],
+            "PAD": [ 14 ],
+            "PD": [ "0" ],
+            "PU": [ "0" ],
+            "SL": [ "1" ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ],
+            "Y": [ 395 ]
+          }
+        },
+        "bidir[5].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__bi_24t",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:201.32-220.10"
+          },
+          "port_directions": {
+            "A": "input",
+            "CS": "input",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "IE": "input",
+            "OE": "input",
+            "PAD": "inout",
+            "PD": "input",
+            "PU": "input",
+            "SL": "input",
+            "VDD": "inout",
+            "VSS": "inout",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 386 ],
+            "CS": [ "0" ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "IE": [ "0" ],
+            "OE": [ 396 ],
+            "PAD": [ 15 ],
+            "PD": [ "1" ],
+            "PU": [ "0" ],
+            "SL": [ "1" ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ],
+            "Y": [ 397 ]
+          }
+        },
+        "brk_aux_e": {
+          "hide_name": 0,
+          "type": "fill10_noVDD",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:257.18-262.6"
+          },
+          "port_directions": {
+            "DVSS": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "DVSS": [ 3 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "brk_aux_w": {
+          "hide_name": 0,
+          "type": "fill10_noVDD",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:250.18-255.6"
+          },
+          "port_directions": {
+            "DVSS": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "DVSS": [ 3 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "brk_e": {
+          "hide_name": 0,
+          "type": "fill10_noVDD",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:284.18-289.6"
+          },
+          "port_directions": {
+            "DVSS": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "DVSS": [ 3 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "brk_w": {
+          "hide_name": 0,
+          "type": "fill10_noVDD",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:277.18-282.6"
+          },
+          "port_directions": {
+            "DVSS": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "DVSS": [ 3 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "clk_pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__in_s",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:147.26-160.6"
+          },
+          "port_directions": {
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "PAD": "input",
+            "PD": "input",
+            "PU": "input",
+            "VDD": "inout",
+            "VSS": "inout",
+            "Y": "output"
+          },
+          "connections": {
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "PAD": [ 6 ],
+            "PD": [ "0" ],
+            "PU": [ "0" ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ],
+            "Y": [ 178 ]
+          }
+        },
+        "dvdd_pads[0].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__dvdd",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:100.30-107.10"
+          },
+          "port_directions": {
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "dvdd_pads[1].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__dvdd",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:100.30-107.10"
+          },
+          "port_directions": {
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "dvdd_pads[2].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__dvdd",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:100.30-107.10"
+          },
+          "port_directions": {
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "dvss_pads[0].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__dvss",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:111.30-118.10"
+          },
+          "port_directions": {
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "dvss_pads[1].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__dvss",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:111.30-118.10"
+          },
+          "port_directions": {
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "dvss_pads[2].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__dvss",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:111.30-118.10"
+          },
+          "port_directions": {
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "i_chip_core.i_afe": {
+          "hide_name": 0,
+          "type": "gnss_afe_analog_r5",
+          "parameters": {
+          },
+          "attributes": {
+            "hdlname": "i_chip_core i_afe",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:274.24-298.6"
+          },
+          "port_directions": {
+            "AFC0": "input",
+            "AFC1": "input",
+            "AFC2": "input",
+            "AFC3": "input",
+            "AFC4": "input",
+            "AFC5": "input",
+            "AFC6": "input",
+            "AFC7": "input",
+            "AFCOUT": "inout",
+            "B0": "input",
+            "B1": "input",
+            "BWK": "input",
+            "BWN": "input",
+            "CLKOUT": "output",
+            "ICP2": "input",
+            "IG1A": "input",
+            "IG1B": "input",
+            "IG2A": "input",
+            "IG2B": "input",
+            "IG3A": "input",
+            "IG3B": "input",
+            "I_MAG": "output",
+            "I_SIGN": "output",
+            "Q_MAG": "output",
+            "Q_SIGN": "output",
+            "REFIN": "inout",
+            "RFIN": "inout",
+            "VCTRL": "inout",
+            "VC_HI": "output",
+            "VC_LO": "output",
+            "VDDA": "inout",
+            "VDDV": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "AFC0": [ 285 ],
+            "AFC1": [ 286 ],
+            "AFC2": [ 287 ],
+            "AFC3": [ 288 ],
+            "AFC4": [ 289 ],
+            "AFC5": [ 290 ],
+            "AFC6": [ 291 ],
+            "AFC7": [ 292 ],
+            "AFCOUT": [ 17 ],
+            "B0": [ 383 ],
+            "B1": [ 384 ],
+            "BWK": [ 170 ],
+            "BWN": [ 126 ],
+            "CLKOUT": [ 185 ],
+            "ICP2": [ 385 ],
+            "IG1A": [ 377 ],
+            "IG1B": [ 378 ],
+            "IG2A": [ 379 ],
+            "IG2B": [ 380 ],
+            "IG3A": [ 381 ],
+            "IG3B": [ 382 ],
+            "I_MAG": [ 238 ],
+            "I_SIGN": [ 389 ],
+            "Q_MAG": [ 239 ],
+            "Q_SIGN": [ 392 ],
+            "REFIN": [ 16 ],
+            "RFIN": [ 19 ],
+            "VCTRL": [ 18 ],
+            "VC_HI": [ 241 ],
+            "VC_LO": [ 398 ],
+            "VDDA": [ 4 ],
+            "VDDV": [ 5 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "i_chip_core.u_sdo_oe_inv": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_sc_mcu7t5v0__inv_8",
+          "parameters": {
+          },
+          "attributes": {
+            "hdlname": "i_chip_core u_sdo_oe_inv",
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:268.47-268.83"
+          },
+          "port_directions": {
+            "I": "input",
+            "ZN": "output"
+          },
+          "connections": {
+            "I": [ 175 ],
+            "ZN": [ 396 ]
+          }
+        },
+        "i_chip_core.u_vc_lo_in": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_sc_mcu7t5v0__inv_8",
+          "parameters": {
+          },
+          "attributes": {
+            "hdlname": "i_chip_core u_vc_lo_in",
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:120.47-120.85"
+          },
+          "port_directions": {
+            "I": "input",
+            "ZN": "output"
+          },
+          "connections": {
+            "I": [ 398 ],
+            "ZN": [ 171 ]
+          }
+        },
+        "inputs[0].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__in_c",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:181.30-194.10"
+          },
+          "port_directions": {
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "PAD": "input",
+            "PD": "input",
+            "PU": "input",
+            "VDD": "inout",
+            "VSS": "inout",
+            "Y": "output"
+          },
+          "connections": {
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "PAD": [ 8 ],
+            "PD": [ "0" ],
+            "PU": [ "0" ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ],
+            "Y": [ 358 ]
+          }
+        },
+        "inputs[1].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__in_c",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:181.30-194.10"
+          },
+          "port_directions": {
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "PAD": "input",
+            "PD": "input",
+            "PU": "input",
+            "VDD": "inout",
+            "VSS": "inout",
+            "Y": "output"
+          },
+          "connections": {
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "PAD": [ 9 ],
+            "PD": [ "0" ],
+            "PU": [ "1" ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ],
+            "Y": [ 175 ]
+          }
+        },
+        "marker": {
+          "hide_name": 0,
+          "type": "gf180mcu_ws_ip__marker",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:339.39-339.48"
+          },
+          "port_directions": {
+          },
+          "connections": {
+          }
+        },
+        "nc[0].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 20 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[10].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 30 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[11].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 31 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[12].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 32 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[13].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 33 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[14].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 34 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[15].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 35 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[16].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 36 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[17].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 37 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[18].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 38 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[19].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 39 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[1].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 21 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[20].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 40 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[21].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 41 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[22].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 42 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[23].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 43 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[24].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 44 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[25].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 45 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[26].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 46 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[27].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 47 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[28].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 48 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[2].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 22 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[3].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 23 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[4].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 24 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[5].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 25 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[6].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 26 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[7].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 27 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[8].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 28 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "nc[9].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__asig_5p0",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:235.34-243.10"
+          },
+          "port_directions": {
+            "ASIG5V": "inout",
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "ASIG5V": [ 29 ],
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "project_id": {
+          "hide_name": 0,
+          "type": "gf180mcu_ws_ip__project_id",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:338.43-338.56"
+          },
+          "port_directions": {
+          },
+          "connections": {
+          }
+        },
+        "qrcode_id": {
+          "hide_name": 0,
+          "type": "gf180mcu_ws_ip__qrcode_id",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:336.42-336.54"
+          },
+          "port_directions": {
+          },
+          "connections": {
+          }
+        },
+        "rst_n_pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__in_c",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:163.26-176.6"
+          },
+          "port_directions": {
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "PAD": "input",
+            "PD": "input",
+            "PU": "input",
+            "VDD": "inout",
+            "VSS": "inout",
+            "Y": "output"
+          },
+          "connections": {
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "PAD": [ 7 ],
+            "PD": [ "0" ],
+            "PU": [ "0" ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ],
+            "Y": [ 127 ]
+          }
+        },
+        "shuttle_id": {
+          "hide_name": 0,
+          "type": "gf180mcu_ws_ip__shuttle_id",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:337.43-337.56"
+          },
+          "port_directions": {
+          },
+          "connections": {
+          }
+        },
+        "vdd_pads[0].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__dvdd",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:122.30-129.10"
+          },
+          "port_directions": {
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "vss_pads[0].pad": {
+          "hide_name": 0,
+          "type": "gf180mcu_fd_io__dvss",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:133.30-140.10"
+          },
+          "port_directions": {
+            "DVDD": "inout",
+            "DVSS": "inout",
+            "VDD": "inout",
+            "VSS": "inout"
+          },
+          "connections": {
+            "DVDD": [ 2 ],
+            "DVSS": [ 3 ],
+            "VDD": [ 2 ],
+            "VSS": [ 3 ]
+          }
+        },
+        "wafer_space_logo": {
+          "hide_name": 0,
+          "type": "gf180mcu_ws_ip__logo",
+          "parameters": {
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:342.37-342.56"
+          },
+          "port_directions": {
+          },
+          "connections": {
+          }
+        }
+      },
+      "memories": {
+        "$flatten\\i_chip_core.$auto$proc_rom.cc:155:do_switch$79": {
+          "hide_name": 1,
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:188.9-199.16"
+          },
+          "width": 6,
+          "start_offset": 0,
+          "size": 16
+        }
+      },
+      "netnames": {
+        "$flatten\\i_chip_core.$0\\acc[15:0]": {
+          "hide_name": 1,
+          "bits": [ 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:169.5-184.8"
+          }
+        },
+        "$flatten\\i_chip_core.$0\\agc_ok[0:0]": {
+          "hide_name": 1,
+          "bits": [ 236 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:169.5-184.8"
+          }
+        },
+        "$flatten\\i_chip_core.$0\\band[1:0]": {
+          "hide_name": 1,
+          "bits": [ 208, 209 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:206.5-228.8"
+          }
+        },
+        "$flatten\\i_chip_core.$0\\cnt[4:0]": {
+          "hide_name": 1,
+          "bits": [ 179, 180, 181, 182, 183 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:258.5-263.8"
+          }
+        },
+        "$flatten\\i_chip_core.$0\\gi[3:0]": {
+          "hide_name": 1,
+          "bits": [ 232, 233, 234, 235 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:169.5-184.8"
+          }
+        },
+        "$flatten\\i_chip_core.$0\\hi_d[0:0]": {
+          "hide_name": 1,
+          "bits": [ 212 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:206.5-228.8"
+          }
+        },
+        "$flatten\\i_chip_core.$0\\icp[0:0]": {
+          "hide_name": 1,
+          "bits": [ 210 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:206.5-228.8"
+          }
+        },
+        "$flatten\\i_chip_core.$0\\inwin[0:0]": {
+          "hide_name": 1,
+          "bits": [ 214 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:206.5-228.8"
+          }
+        },
+        "$flatten\\i_chip_core.$0\\lfsr[13:0]": {
+          "hide_name": 1,
+          "bits": [ 240, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:152.5-157.8"
+          }
+        },
+        "$flatten\\i_chip_core.$0\\lo_d[0:0]": {
+          "hide_name": 1,
+          "bits": [ 213 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:206.5-228.8"
+          }
+        },
+        "$flatten\\i_chip_core.$0\\snap[10:0]": {
+          "hide_name": 1,
+          "bits": [ 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:238.5-243.8"
+          }
+        },
+        "$flatten\\i_chip_core.$0\\sr[23:0]": {
+          "hide_name": 1,
+          "bits": [ 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:94.5-99.8"
+          }
+        },
+        "$flatten\\i_chip_core.$add$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:177$36_Y": {
+          "hide_name": 1,
+          "bits": [ 53, 54, 55, 56 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:177.23-177.32"
+          }
+        },
+        "$flatten\\i_chip_core.$add$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:183$41_Y": {
+          "hide_name": 1,
+          "bits": [ 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:183.20-183.43"
+          }
+        },
+        "$flatten\\i_chip_core.$add$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:183$42_Y": {
+          "hide_name": 1,
+          "bits": [ 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:183.20-183.63"
+          }
+        },
+        "$flatten\\i_chip_core.$add$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:217$53_Y": {
+          "hide_name": 1,
+          "bits": [ 109, 110 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:217.33-217.44"
+          }
+        },
+        "$flatten\\i_chip_core.$add$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:262$73_Y": {
+          "hide_name": 1,
+          "bits": [ 116, 117, 118, 119, 120 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:262.20-262.30"
+          }
+        },
+        "$flatten\\i_chip_core.$and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:111$15_Y": {
+          "hide_name": 1,
+          "bits": [ 123 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:111.22-111.40"
+          }
+        },
+        "$flatten\\i_chip_core.$gt$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178$37_Y": {
+          "hide_name": 1,
+          "bits": [ 151 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178.26-178.38"
+          }
+        },
+        "$flatten\\i_chip_core.$logic_and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176$35_Y": {
+          "hide_name": 1,
+          "bits": [ 154 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176.22-176.48"
+          }
+        },
+        "$flatten\\i_chip_core.$logic_and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178$39_Y": {
+          "hide_name": 1,
+          "bits": [ 156 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178.26-178.52"
+          }
+        },
+        "$flatten\\i_chip_core.$logic_and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:214$51_Y": {
+          "hide_name": 1,
+          "bits": [ 159 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:214.21-214.33"
+          }
+        },
+        "$flatten\\i_chip_core.$logic_and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:220$54_Y": {
+          "hide_name": 1,
+          "bits": [ 162 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:220.30-220.42"
+          }
+        },
+        "$flatten\\i_chip_core.$logic_and$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225$59_Y": {
+          "hide_name": 1,
+          "bits": [ 165 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225.21-225.35"
+          }
+        },
+        "$flatten\\i_chip_core.$logic_not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225$57_Y": {
+          "hide_name": 1,
+          "bits": [ 163 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225.21-225.26"
+          }
+        },
+        "$flatten\\i_chip_core.$logic_not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225$58_Y": {
+          "hide_name": 1,
+          "bits": [ 164 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:225.30-225.35"
+          }
+        },
+        "$flatten\\i_chip_core.$lt$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176$33_Y": {
+          "hide_name": 1,
+          "bits": [ 152 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176.22-176.34"
+          }
+        },
+        "$flatten\\i_chip_core.$lt$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265$74_Y": {
+          "hide_name": 1,
+          "bits": [ 166 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265.22-265.33"
+          }
+        },
+        "$flatten\\i_chip_core.$ne$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176$34_Y": {
+          "hide_name": 1,
+          "bits": [ 153 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:176.38-176.48"
+          }
+        },
+        "$flatten\\i_chip_core.$ne$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178$38_Y": {
+          "hide_name": 1,
+          "bits": [ 155 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:178.42-178.52"
+          }
+        },
+        "$flatten\\i_chip_core.$ne$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:216$52_Y": {
+          "hide_name": 1,
+          "bits": [ 167 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:216.25-216.37"
+          }
+        },
+        "$flatten\\i_chip_core.$ne$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:222$55_Y": {
+          "hide_name": 1,
+          "bits": [ 168 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:222.25-222.37"
+          }
+        },
+        "$flatten\\i_chip_core.$ne$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:261$72_Y": {
+          "hide_name": 1,
+          "bits": [ 169 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:261.18-261.30"
+          }
+        },
+        "$flatten\\i_chip_core.$not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:111$14_Y": {
+          "hide_name": 1,
+          "bits": [ 122 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:111.32-111.40"
+          }
+        },
+        "$flatten\\i_chip_core.$not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:112$17_Y": {
+          "hide_name": 1,
+          "bits": [ 125 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:112.30-112.38"
+          }
+        },
+        "$flatten\\i_chip_core.$not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212$49_Y": {
+          "hide_name": 1,
+          "bits": [ 174 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212.22-212.50"
+          }
+        },
+        "$flatten\\i_chip_core.$not$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:256$68_Y": {
+          "hide_name": 1,
+          "bits": [ 128 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:256.38-256.43"
+          }
+        },
+        "$flatten\\i_chip_core.$or$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212$46_Y": {
+          "hide_name": 1,
+          "bits": [ 176 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212.24-212.35"
+          }
+        },
+        "$flatten\\i_chip_core.$or$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212$47_Y": {
+          "hide_name": 1,
+          "bits": [ 177 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212.24-212.42"
+          }
+        },
+        "$flatten\\i_chip_core.$or$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212$48_Y": {
+          "hide_name": 1,
+          "bits": [ 173 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:212.24-212.49"
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$100_Y": {
+          "hide_name": 1,
+          "bits": [ 322 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$106_Y": {
+          "hide_name": 1,
+          "bits": [ 323 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$108_Y": {
+          "hide_name": 1,
+          "bits": [ 324 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$110_Y": {
+          "hide_name": 1,
+          "bits": [ 325 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$112_Y": {
+          "hide_name": 1,
+          "bits": [ 326 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$116_Y": {
+          "hide_name": 1,
+          "bits": [ 329, 330 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$118_Y": {
+          "hide_name": 1,
+          "bits": [ 331, 332 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$122_Y": {
+          "hide_name": 1,
+          "bits": [ 333, 334 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$124_Y": {
+          "hide_name": 1,
+          "bits": [ 335, 336 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$126_Y": {
+          "hide_name": 1,
+          "bits": [ 337, 338 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$136_Y": {
+          "hide_name": 1,
+          "bits": [ 339 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$139_Y": {
+          "hide_name": 1,
+          "bits": [ 340 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$142_Y": {
+          "hide_name": 1,
+          "bits": [ 341 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$148_Y": {
+          "hide_name": 1,
+          "bits": [ 346, 347, 348, 349 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$151_Y": {
+          "hide_name": 1,
+          "bits": [ 350, 351, 352, 353 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$154_Y": {
+          "hide_name": 1,
+          "bits": [ 354, 355, 356, 357 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$88_Y": {
+          "hide_name": 1,
+          "bits": [ 359 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$91_Y": {
+          "hide_name": 1,
+          "bits": [ 360 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$93_Y": {
+          "hide_name": 1,
+          "bits": [ 361 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$procmux$98_Y": {
+          "hide_name": 1,
+          "bits": [ 321 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\i_chip_core.$shiftx$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265$76_Y": {
+          "hide_name": 1,
+          "bits": [ 376 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265.39-265.52"
+          }
+        },
+        "$flatten\\i_chip_core.$sub$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:179$40_Y": {
+          "hide_name": 1,
+          "bits": [ 342, 343, 344, 345 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:179.23-179.32"
+          }
+        },
+        "$flatten\\i_chip_core.$sub$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:223$56_Y": {
+          "hide_name": 1,
+          "bits": [ 327, 328 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:223.33-223.44"
+          }
+        },
+        "$flatten\\i_chip_core.$sub$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265$75_Y": {
+          "hide_name": 1,
+          "bits": [ 371, 372, 373, 374, 375 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:265.40-265.51"
+          }
+        },
+        "$flatten\\i_chip_core.$xor$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:156$27_Y": {
+          "hide_name": 1,
+          "bits": [ 387 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:156.34-156.53"
+          }
+        },
+        "$flatten\\i_chip_core.$xor$/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:156$28_Y": {
+          "hide_name": 1,
+          "bits": [ 388 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:156.34-156.64"
+          }
+        },
+        "DVDD": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:56.17-56.21"
+          }
+        },
+        "DVSS": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:57.17-57.21"
+          }
+        },
+        "VDD": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:52.17-52.20"
+          }
+        },
+        "VDDA": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:54.17-54.21"
+          }
+        },
+        "VDDV": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:55.17-55.21"
+          }
+        },
+        "VSS": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:53.17-53.20"
+          }
+        },
+        "analog_PAD": {
+          "hide_name": 0,
+          "bits": [ 16, 17, 18 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:66.39-66.49"
+          }
+        },
+        "bidir_PAD": {
+          "hide_name": 0,
+          "bits": [ 10, 11, 12, 13, 14, 15 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:64.38-64.47"
+          }
+        },
+        "bidir_PAD2CORE": {
+          "hide_name": 0,
+          "bits": [ 390, 391, 393, 394, 395, 397 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:78.31-78.45"
+          }
+        },
+        "clk_PAD": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:60.17-60.24"
+          }
+        },
+        "clk_PAD2CORE": {
+          "hide_name": 0,
+          "bits": [ 178 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:71.10-71.22"
+          }
+        },
+        "i_chip_core.acc": {
+          "hide_name": 0,
+          "bits": [ 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72 ],
+          "attributes": {
+            "hdlname": "i_chip_core acc",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:163.18-163.21"
+          }
+        },
+        "i_chip_core.agc_ok": {
+          "hide_name": 0,
+          "bits": [ 237 ],
+          "attributes": {
+            "hdlname": "i_chip_core agc_ok",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:165.18-165.24"
+          }
+        },
+        "i_chip_core.b_use": {
+          "hide_name": 0,
+          "bits": [ 383, 384 ],
+          "attributes": {
+            "hdlname": "i_chip_core b_use",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:232.16-232.21"
+          }
+        },
+        "i_chip_core.band": {
+          "hide_name": 0,
+          "bits": [ 107, 108 ],
+          "attributes": {
+            "hdlname": "i_chip_core band",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:203.17-203.21"
+          }
+        },
+        "i_chip_core.bwk_use": {
+          "hide_name": 0,
+          "bits": [ 170 ],
+          "attributes": {
+            "hdlname": "i_chip_core bwk_use",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:111.10-111.17"
+          }
+        },
+        "i_chip_core.bwn_use": {
+          "hide_name": 0,
+          "bits": [ 126 ],
+          "attributes": {
+            "hdlname": "i_chip_core bwn_use",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:112.10-112.17"
+          }
+        },
+        "i_chip_core.clkout": {
+          "hide_name": 0,
+          "bits": [ 185 ],
+          "attributes": {
+            "hdlname": "i_chip_core clkout",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:115.40-115.46"
+          }
+        },
+        "i_chip_core.cnt": {
+          "hide_name": 0,
+          "bits": [ 111, 112, 113, 114, 115 ],
+          "attributes": {
+            "hdlname": "i_chip_core cnt",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:255.18-255.21"
+          }
+        },
+        "i_chip_core.cnt_rst_n": {
+          "hide_name": 0,
+          "bits": [ 129 ],
+          "attributes": {
+            "hdlname": "i_chip_core cnt_rst_n",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:256.18-256.27"
+          }
+        },
+        "i_chip_core.cs_n": {
+          "hide_name": 0,
+          "bits": [ 175 ],
+          "attributes": {
+            "hdlname": "i_chip_core cs_n",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:85.10-85.14"
+          }
+        },
+        "i_chip_core.ctl": {
+          "hide_name": 0,
+          "bits": [ 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 121, 124, 294, 295, 296, 242, 243 ],
+          "attributes": {
+            "hdlname": "i_chip_core ctl",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:89.18-89.21"
+          }
+        },
+        "i_chip_core.frst": {
+          "hide_name": 0,
+          "bits": [ 252, 184 ],
+          "attributes": {
+            "hdlname": "i_chip_core frst",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:128.17-128.21"
+          }
+        },
+        "i_chip_core.g_auto": {
+          "hide_name": 0,
+          "bits": [ 130, 131, 132, 133, 134, 135 ],
+          "attributes": {
+            "hdlname": "i_chip_core g_auto",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:186.17-186.23"
+          }
+        },
+        "i_chip_core.g_use": {
+          "hide_name": 0,
+          "bits": [ 377, 378, 379, 380, 381, 382 ],
+          "attributes": {
+            "hdlname": "i_chip_core g_use",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:231.16-231.21"
+          }
+        },
+        "i_chip_core.gi": {
+          "hide_name": 0,
+          "bits": [ 49, 50, 51, 52 ],
+          "attributes": {
+            "hdlname": "i_chip_core gi",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:164.18-164.20"
+          }
+        },
+        "i_chip_core.hi_d": {
+          "hide_name": 0,
+          "bits": [ 158 ],
+          "attributes": {
+            "hdlname": "i_chip_core hi_d",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:204.22-204.26"
+          }
+        },
+        "i_chip_core.i_mag": {
+          "hide_name": 0,
+          "bits": [ 238 ],
+          "attributes": {
+            "hdlname": "i_chip_core i_mag",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:115.18-115.23"
+          }
+        },
+        "i_chip_core.i_sign": {
+          "hide_name": 0,
+          "bits": [ 389 ],
+          "attributes": {
+            "hdlname": "i_chip_core i_sign",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:115.10-115.16"
+          }
+        },
+        "i_chip_core.icp": {
+          "hide_name": 0,
+          "bits": [ 211 ],
+          "attributes": {
+            "hdlname": "i_chip_core icp",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:204.17-204.20"
+          }
+        },
+        "i_chip_core.icp_use": {
+          "hide_name": 0,
+          "bits": [ 385 ],
+          "attributes": {
+            "hdlname": "i_chip_core icp_use",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:233.16-233.23"
+          }
+        },
+        "i_chip_core.inwin": {
+          "hide_name": 0,
+          "bits": [ 215 ],
+          "attributes": {
+            "hdlname": "i_chip_core inwin",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:204.34-204.39"
+          }
+        },
+        "i_chip_core.lfsr": {
+          "hide_name": 0,
+          "bits": [ 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149 ],
+          "attributes": {
+            "hdlname": "i_chip_core lfsr",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:149.18-149.22"
+          }
+        },
+        "i_chip_core.lo_d": {
+          "hide_name": 0,
+          "bits": [ 161 ],
+          "attributes": {
+            "hdlname": "i_chip_core lo_d",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:204.28-204.32"
+          }
+        },
+        "i_chip_core.mag_n": {
+          "hide_name": 0,
+          "bits": [ 73, 90 ],
+          "attributes": {
+            "hdlname": "i_chip_core mag_n",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:162.18-162.23"
+          }
+        },
+        "i_chip_core.q_mag": {
+          "hide_name": 0,
+          "bits": [ 239 ],
+          "attributes": {
+            "hdlname": "i_chip_core q_mag",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:115.33-115.38"
+          }
+        },
+        "i_chip_core.q_sign": {
+          "hide_name": 0,
+          "bits": [ 392 ],
+          "attributes": {
+            "hdlname": "i_chip_core q_sign",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:115.25-115.31"
+          }
+        },
+        "i_chip_core.rd": {
+          "hide_name": 0,
+          "bits": [ 362, 363, 364, 365, 366, 367, 368, 369, 285, 286, 287, 288, 289, 290, 291, 292, 370, 121, 124, "0", "0", "1", 206, 207 ],
+          "attributes": {
+            "hdlname": "i_chip_core rd",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:245.17-245.19"
+          }
+        },
+        "i_chip_core.rst_n": {
+          "hide_name": 0,
+          "bits": [ 127 ],
+          "attributes": {
+            "hdlname": "i_chip_core rst_n",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:49.17-49.22"
+          }
+        },
+        "i_chip_core.sdi": {
+          "hide_name": 0,
+          "bits": [ 358 ],
+          "attributes": {
+            "hdlname": "i_chip_core sdi",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:84.10-84.13"
+          }
+        },
+        "i_chip_core.sdo": {
+          "hide_name": 0,
+          "bits": [ 386 ],
+          "attributes": {
+            "hdlname": "i_chip_core sdo",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:75.10-75.13"
+          }
+        },
+        "i_chip_core.sdo_oe": {
+          "hide_name": 0,
+          "bits": [ 396 ],
+          "attributes": {
+            "hdlname": "i_chip_core sdo_oe",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:75.15-75.21"
+          }
+        },
+        "i_chip_core.snap": {
+          "hide_name": 0,
+          "bits": [ 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207 ],
+          "attributes": {
+            "hdlname": "i_chip_core snap",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:237.18-237.22"
+          }
+        },
+        "i_chip_core.sr": {
+          "hide_name": 0,
+          "bits": [ 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276 ],
+          "attributes": {
+            "hdlname": "i_chip_core sr",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:88.18-88.20"
+          }
+        },
+        "i_chip_core.sy0": {
+          "hide_name": 0,
+          "bits": [ 244, 245, 246, 247, 248 ],
+          "attributes": {
+            "hdlname": "i_chip_core sy0",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:136.17-136.20"
+          }
+        },
+        "i_chip_core.sy1": {
+          "hide_name": 0,
+          "bits": [ 157, 160, 249, 250, 251 ],
+          "attributes": {
+            "hdlname": "i_chip_core sy1",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:136.22-136.25"
+          }
+        },
+        "i_chip_core.tick": {
+          "hide_name": 0,
+          "bits": [ 150 ],
+          "attributes": {
+            "hdlname": "i_chip_core tick",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:150.18-150.22"
+          }
+        },
+        "i_chip_core.vc_hi": {
+          "hide_name": 0,
+          "bits": [ 241 ],
+          "attributes": {
+            "hdlname": "i_chip_core vc_hi",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:116.10-116.15"
+          }
+        },
+        "i_chip_core.vc_lo": {
+          "hide_name": 0,
+          "bits": [ 172 ],
+          "attributes": {
+            "hdlname": "i_chip_core vc_lo",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:124.10-124.15"
+          }
+        },
+        "i_chip_core.vc_lo_m": {
+          "hide_name": 0,
+          "bits": [ 398 ],
+          "attributes": {
+            "hdlname": "i_chip_core vc_lo_m",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:118.10-118.17"
+          }
+        },
+        "i_chip_core.vc_lo_n": {
+          "hide_name": 0,
+          "bits": [ 171 ],
+          "attributes": {
+            "hdlname": "i_chip_core vc_lo_n",
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_core.sv:118.19-118.26"
+          }
+        },
+        "input_PAD": {
+          "hide_name": 0,
+          "bits": [ 8, 9 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:63.38-63.47"
+          }
+        },
+        "nc_PAD": {
+          "hide_name": 0,
+          "bits": [ 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:68.35-68.41"
+          }
+        },
+        "rf_PAD": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:67.17-67.23"
+          }
+        },
+        "rst_n_PAD": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/home/noritsuna/GPS/rev5_hybrid/chip/src/chip_top.sv:61.17-61.26"
+          }
+        }
+      }
+    }
+  }
+}

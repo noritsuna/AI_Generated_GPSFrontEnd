@@ -1,0 +1,104 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 0
+<< pwell >>
+rect -668 -464 4028 836
+<< psubdiff >>
+rect -644 -440 4004 -336
+rect -644 708 4004 812
+rect -644 -336 -540 708
+rect 3900 -336 4004 708
+<< polysilicon >>
+rect -400 286 400 408
+rect -400 -36 400 86
+rect 720 286 1520 408
+rect 720 -36 1520 86
+rect 1840 286 2640 408
+rect 1840 -36 2640 86
+rect 2960 286 3760 408
+rect 2960 -36 3760 86
+<< nhighres >>
+rect -400 86 400 286
+rect 720 86 1520 286
+rect 1840 86 2640 286
+rect 2960 86 3760 286
+<< psubdiffcont >>
+rect -631 -416 -553 788
+rect 3913 -416 3991 788
+rect -493 721 3853 799
+rect -493 -427 3853 -349
+<< polycontact >>
+rect -387 349 387 395
+rect -387 -23 387 23
+rect 733 349 1507 395
+rect 733 -23 1507 23
+rect 1853 349 2627 395
+rect 1853 -23 2627 23
+rect 2973 349 3747 395
+rect 2973 -23 3747 23
+<< metal1 >>
+rect -398 349 398 395
+rect -398 -23 398 23
+rect 722 349 1518 395
+rect 722 -23 1518 23
+rect 1842 349 2638 395
+rect 1842 -23 2638 23
+rect 2962 349 3758 395
+rect 2962 -23 3758 23
+rect -398 -38 398 38
+rect -398 334 398 410
+rect 722 -38 1518 38
+rect 722 334 1518 410
+rect 1842 -38 2638 38
+rect 1842 334 2638 410
+rect 2962 -38 3758 38
+rect 2962 334 3758 410
+rect -631 -427 3991 -349
+rect -631 721 3991 799
+rect -631 -427 -553 799
+rect 3913 -427 3991 799
+rect -631 -427 3991 -349
+rect -631 721 3991 799
+<< metal2 >>
+rect -398 -38 398 38
+rect -398 334 398 410
+rect 722 -38 1518 38
+rect 722 334 1518 410
+rect 1842 -38 2638 38
+rect 1842 334 2638 410
+rect 2962 -38 3758 38
+rect 2962 334 3758 410
+rect -631 -427 3991 -349
+rect -631 721 3991 799
+<< via1 >>
+rect -386 -26 386 26
+rect -386 346 386 398
+rect 734 -26 1506 26
+rect 734 346 1506 398
+rect 1854 -26 2626 26
+rect 1854 346 2626 398
+rect 2974 -26 3746 26
+rect 2974 346 3746 398
+rect -619 -415 3979 -361
+rect -619 733 3979 787
+<< labels >>
+flabel metal2 s -398 -38 398 38 0 FreeSans 80 0 0 0 AI_x1
+port 1 nsew signal bidirectional
+flabel metal2 s -398 334 398 410 0 FreeSans 80 0 0 0 AI_z1
+port 2 nsew signal bidirectional
+flabel metal2 s 722 -38 1518 38 0 FreeSans 80 0 0 0 AI_x2
+port 3 nsew signal bidirectional
+flabel metal2 s 722 334 1518 410 0 FreeSans 80 0 0 0 AI_z2
+port 4 nsew signal bidirectional
+flabel metal2 s 1842 -38 2638 38 0 FreeSans 80 0 0 0 AQ_x1
+port 5 nsew signal bidirectional
+flabel metal2 s 1842 334 2638 410 0 FreeSans 80 0 0 0 AQ_z1
+port 6 nsew signal bidirectional
+flabel metal2 s 2962 -38 3758 38 0 FreeSans 80 0 0 0 AQ_x2
+port 7 nsew signal bidirectional
+flabel metal2 s 2962 334 3758 410 0 FreeSans 80 0 0 0 AQ_z2
+port 8 nsew signal bidirectional
+flabel metal2 s -631 -427 3991 -349 0 FreeSans 80 0 0 0 VSS
+port 9 nsew signal bidirectional
+<< end >>

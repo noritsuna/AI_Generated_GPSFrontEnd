@@ -1,0 +1,27 @@
+== ss125_3v0_10M  (SCLK 10 MHz, half period 50 ns)
+  frame 1: sent F2A5A5, SDO read 008003 (expected 008003) OK; SCLK fall -> SDO valid max 21.2 ns; CS_N fall -> first bit valid 0.0 ns; least margin before the rising edge 28.8 ns
+           control outputs 100 ns after CS_N rises: 12A5A5 (expected 12A5A5) OK, full swing True; SDO -0.02 V 250 ns after CS_N rises
+  frame 2: sent ED5A5A, SDO read 12A5A5 (expected 12A5A5) OK; SCLK fall -> SDO valid max 22.1 ns; CS_N fall -> first bit valid 0.0 ns; least margin before the rising edge 27.9 ns
+           control outputs 100 ns after CS_N rises: 0D5A5A (expected 0D5A5A) OK, full swing True; SDO -0.02 V 250 ns after CS_N rises
+  frame 3: sent ED5A5A, SDO read 0D5A5A (expected 0D5A5A) OK; SCLK fall -> SDO valid max 21.7 ns; CS_N fall -> first bit valid 0.0 ns; least margin before the rising edge 28.3 ns
+           control outputs 100 ns after CS_N rises: 0D5A5A (expected 0D5A5A) OK, full swing True; SDO -0.02 V 250 ns after CS_N rises
+  CAL_EN / CAL_CK / CALT0..3 stay low: max 0.000 V
+  -> PASS
+== tt27_3v3_10M  (SCLK 10 MHz, half period 50 ns)
+  frame 1: sent F2A5A5, SDO read 008003 (expected 008003) OK; SCLK fall -> SDO valid max 11.6 ns; CS_N fall -> first bit valid 0.0 ns; least margin before the rising edge 38.4 ns
+           control outputs 100 ns after CS_N rises: 12A5A5 (expected 12A5A5) OK, full swing True; SDO -0.02 V 250 ns after CS_N rises
+  frame 2: sent ED5A5A, SDO read 12A5A5 (expected 12A5A5) OK; SCLK fall -> SDO valid max 12.0 ns; CS_N fall -> first bit valid 0.0 ns; least margin before the rising edge 38.0 ns
+           control outputs 100 ns after CS_N rises: 0D5A5A (expected 0D5A5A) OK, full swing True; SDO -0.02 V 250 ns after CS_N rises
+  frame 3: sent ED5A5A, SDO read 0D5A5A (expected 0D5A5A) OK; SCLK fall -> SDO valid max 11.9 ns; CS_N fall -> first bit valid 0.0 ns; least margin before the rising edge 38.1 ns
+           control outputs 100 ns after CS_N rises: 0D5A5A (expected 0D5A5A) OK, full swing True; SDO -0.02 V 250 ns after CS_N rises
+  CAL_EN / CAL_CK / CALT0..3 stay low: max 0.000 V
+  -> PASS
+== ff_m40_3v465_10M  (SCLK 10 MHz, half period 50 ns)
+  frame 1: sent F2A5A5, SDO read 008003 (expected 008003) OK; SCLK fall -> SDO valid max 7.5 ns; CS_N fall -> first bit valid 0.0 ns; least margin before the rising edge 42.5 ns
+           control outputs 100 ns after CS_N rises: 12A5A5 (expected 12A5A5) OK, full swing True; SDO -0.01 V 250 ns after CS_N rises
+  frame 2: sent ED5A5A, SDO read 12A5A5 (expected 12A5A5) OK; SCLK fall -> SDO valid max 7.8 ns; CS_N fall -> first bit valid 0.0 ns; least margin before the rising edge 42.2 ns
+           control outputs 100 ns after CS_N rises: 0D5A5A (expected 0D5A5A) OK, full swing True; SDO -0.01 V 250 ns after CS_N rises
+  frame 3: sent ED5A5A, SDO read 0D5A5A (expected 0D5A5A) OK; SCLK fall -> SDO valid max 7.6 ns; CS_N fall -> first bit valid 0.0 ns; least margin before the rising edge 42.4 ns
+           control outputs 100 ns after CS_N rises: 0D5A5A (expected 0D5A5A) OK, full swing True; SDO -0.01 V 250 ns after CS_N rises
+  CAL_EN / CAL_CK / CALT0..3 stay low: max 0.000 V
+  -> PASS

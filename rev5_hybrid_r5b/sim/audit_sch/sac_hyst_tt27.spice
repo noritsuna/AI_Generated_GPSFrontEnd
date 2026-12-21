@@ -1,0 +1,30 @@
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.include /home/noritsuna/GPS/rev5_hybrid_r5b/sim/netlist/gnss_afe_analog_r5.ref.spice
+VDD vdd 0 3.3
+IREF vdd iref 50u
+VCLK clk 0 PULSE(0 3.3 20n 0.6n 0.6n 30n 61n)
+VREFM thm 0 1.18
+VINP inp thm PWL(0 -0.1 65n -0.1 70n 0.0001 125n 0.0001 130n 0.1 185n 0.1 190n -0.0001 250n -0.0001)
+VINN inn thm PWL(0  0.1 65n  0.1 70n -0.0001 125n -0.0001 130n -0.1 185n -0.1 190n 0.0001 250n 0.0001)
+XCS inp inn thm thm clk iref q qb vdd 0 sa_comp_r5
+XMN iref iref 0 0 nfet_03v3 L=2u W=16u nf=2 ad='int((nf+1)/2)*W/nf*0.18u' as='int((nf+2)/2)*W/nf*0.18u' pd='2*int((nf+1)/2)*(W/nf+0.18u)' ps='2*int((nf+2)/2)*(W/nf+0.18u)' nrd='0.18u/W' nrs='0.18u/W' sa=0 sb=0 sd=0 m=1
+.temp 27
+.control
+set num_threads=1
+tran 0.2n 250n
+meas tran q_neg200 find v(q) at=45n
+meas tran q_pos02m find v(q) at=105n
+meas tran q_pos200 find v(q) at=165n
+meas tran q_neg02m find v(q) at=230n
+let vm_on  = vecmax(v(xcs.on))
+let vm_op  = vecmax(v(xcs.op))
+let vm_on1 = vecmax(v(xcs.on1))
+let vm_on2 = vecmax(v(xcs.on2))
+let vm_q   = vecmax(v(q))
+print q_neg200 q_pos02m q_pos200 q_neg02m vm_on vm_op vm_on1 vm_on2 vm_q
+quit
+.endc
+.end

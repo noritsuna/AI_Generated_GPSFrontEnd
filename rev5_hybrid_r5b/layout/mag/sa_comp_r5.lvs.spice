@@ -1,0 +1,171 @@
+* NGSPICE file created from sa_comp_r5.ext - technology: gf180mcuD
+
+.subckt sa_comp_r5_M12 x2 CLK VDD
+X0 x2 CLK VDD VDD pfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt sa_comp_r5_MPT pt NB VSS
+X0 pt NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X1 VSS NB pt VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt sa_comp_r5_MP3_MP4 pt pp pn REFP REFN VSS
+X0 pn REFN pt VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.5u
+X1 pp REFP pt VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.5u
+X2 pt REFP pp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.5u
+X3 pt REFN pn VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.5u
+.ends
+
+.subckt sa_comp_r5_BP2_MN op2 op1 VSS
+X0 op2 op1 VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt sa_comp_r5_MT t CLK VSS
+X0 VSS CLK t VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X1 t CLK VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt sa_comp_r5_BP2_MP op2 op1 VDD
+X0 op2 op1 VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_M1 t x1 pp VSS
+X0 x1 pp t VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt sa_comp_r5_R1u_0 pn VDD pp VSS
+X0 a_320_2086# VDD VSS ppolyf_u_1k r_width=1u r_length=10u
+X1 a_320_2086# pp VSS ppolyf_u_1k r_width=1u r_length=10u
+X2 a_n100_2086# VDD VSS ppolyf_u_1k r_width=1u r_length=10u
+X3 a_n100_2086# pn VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt sa_comp_r5_M2 t x2 pn VSS
+X0 x2 pn t VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt sa_comp_r5_S2_MP1 QB op2 VDD
+X0 QB op2 VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_S2_MN1 S2_n1 QB op2 VSS
+X0 QB op2 S2_n1 VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_S2_MP2 QB Q VDD
+X0 QB Q VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_M5 x1 on op VSS
+X0 on op x1 VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_S2_MN2 S2_n1 Q VSS
+X0 S2_n1 Q VSS VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_M6 x2 op on VSS
+X0 op on x2 VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_M7 on op VDD
+X0 on op VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_BN1_MN on1 on VSS
+X0 on1 on VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt sa_comp_r5_M8 op on VDD
+X0 op on VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_M9 on CLK VDD
+X0 on CLK VDD VDD pfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt sa_comp_r5_BN1_MP on1 on VDD
+X0 on1 on VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_S1_MP2 Q QB VDD
+X0 Q QB VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_S1_MP1 Q on2 VDD
+X0 Q on2 VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_S1_MN1 S1_n1 Q on2 VSS
+X0 Q on2 S1_n1 VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_MP1_MP2 pt pn pp INP INN VSS
+X0 pp INN pt VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.5u
+X1 pn INP pt VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.5u
+X2 pt INP pn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.5u
+X3 pt INN pp VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.5u
+.ends
+
+.subckt sa_comp_r5_S1_MN2 S1_n1 QB VSS
+X0 S1_n1 QB VSS VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_BN2_MN on2 on1 VSS
+X0 on2 on1 VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt sa_comp_r5_BP1_MN op1 op VSS
+X0 op1 op VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt sa_comp_r5_BN2_MP on2 on1 VDD
+X0 on2 on1 VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_M10 op CLK VDD
+X0 op CLK VDD VDD pfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt sa_comp_r5_BP1_MP op1 op VDD
+X0 op1 op VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt sa_comp_r5_M11 x1 CLK VDD
+X0 x1 CLK VDD VDD pfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt sa_comp_r5 VSS VDD INP INN REFP REFN CLK NB Q QB
+XXM12 XM6/x2 CLK VDD sa_comp_r5_M12
+XXMPT XMPT/pt NB VSS sa_comp_r5_MPT
+XXMP3_MP4 XMPT/pt XM1/pp XM2/pn REFP REFN VSS sa_comp_r5_MP3_MP4
+XXBP2_MN XS2_MP1/op2 XBP2_MP/op1 VSS sa_comp_r5_BP2_MN
+XXMT XMT/t CLK VSS sa_comp_r5_MT
+XXBP2_MP XS2_MP1/op2 XBP2_MP/op1 VDD sa_comp_r5_BP2_MP
+XXM1 XMT/t XM5/x1 XM1/pp VSS sa_comp_r5_M1
+XXR1u_0 XM2/pn VDD XM1/pp VSS sa_comp_r5_R1u_0
+XXM2 XMT/t XM6/x2 XM2/pn VSS sa_comp_r5_M2
+XXS2_MP1 QB XS2_MP1/op2 VDD sa_comp_r5_S2_MP1
+XXS2_MN1 XS2_MN2/S2_n1 QB XS2_MP1/op2 VSS sa_comp_r5_S2_MN1
+XXS2_MP2 QB Q VDD sa_comp_r5_S2_MP2
+XXM5 XM5/x1 XM9/on XM8/op VSS sa_comp_r5_M5
+XXS2_MN2 XS2_MN2/S2_n1 Q VSS sa_comp_r5_S2_MN2
+XXM6 XM6/x2 XM8/op XM9/on VSS sa_comp_r5_M6
+XXM7 XM9/on XM8/op VDD sa_comp_r5_M7
+XXBN1_MN XBN2_MP/on1 XM9/on VSS sa_comp_r5_BN1_MN
+XXM8 XM8/op XM9/on VDD sa_comp_r5_M8
+XXM9 XM9/on CLK VDD sa_comp_r5_M9
+XXBN1_MP XBN2_MP/on1 XM9/on VDD sa_comp_r5_BN1_MP
+XXS1_MP2 Q QB VDD sa_comp_r5_S1_MP2
+XXS1_MP1 Q XS1_MP1/on2 VDD sa_comp_r5_S1_MP1
+XXS1_MN1 XS1_MN2/S1_n1 Q XS1_MP1/on2 VSS sa_comp_r5_S1_MN1
+XXMP1_MP2 XMPT/pt XM2/pn XM1/pp INP INN VSS sa_comp_r5_MP1_MP2
+XXS1_MN2 XS1_MN2/S1_n1 QB VSS sa_comp_r5_S1_MN2
+XXBN2_MN XS1_MP1/on2 XBN2_MP/on1 VSS sa_comp_r5_BN2_MN
+XXBP1_MN XBP2_MP/op1 XM8/op VSS sa_comp_r5_BP1_MN
+XXBN2_MP XS1_MP1/on2 XBN2_MP/on1 VDD sa_comp_r5_BN2_MP
+XXM10 XM8/op CLK VDD sa_comp_r5_M10
+XXBP1_MP XBP2_MP/op1 XM8/op VDD sa_comp_r5_BP1_MP
+XXM11 XM5/x1 CLK VDD sa_comp_r5_M11
+.ends
+

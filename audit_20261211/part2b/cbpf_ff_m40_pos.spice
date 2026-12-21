@@ -1,0 +1,30 @@
+* CBPF ff_m40 pos
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice ff
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_ff
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_ff
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_ff
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_ff
+.temp -40
+.option gmin=1e-12 reltol=1e-4
+
+.include /home/noritsuna/GPS/rev5_hybrid_gmfix/layout/mag/gnss_afe_analog_r5.ref.spice
+VDD vdd 0 3.465
+VSS vss 0 0
+VVCM vcm 0 1.9038
+VVTN vtn 0 0.8004
+VIP inip vcm dc 0 ac 0.5 0
+VIN inin vcm dc 0 ac -0.5 0
+VQP inqp vcm dc 0 ac 0.5 -90
+VQN inqn vcm dc 0 ac -0.5 -90
+XBF1 inip inin inqp inqn vtn vcm b1ip b1in b1qp b1qn vdd vss cbpf_biquad1
+XBF2 b1ip b1in b1qp b1qn vtn vcm oip oin oqp oqn vdd vss cbpf_biquad2
+.control
+set num_threads=1
+set width=250
+ac lin 180 0.5meg 9.5meg
+echo "===AC==="
+print v(oip)-v(oin)
+quit
+.endc
+.end

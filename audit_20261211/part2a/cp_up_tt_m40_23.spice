@@ -1,0 +1,80 @@
+* CP UP tt_m40 2.3
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.temp -40
+.option gmin=1e-12 reltol=1e-4
+
+.subckt cp_r5 UPB DN DNB IREF HI OUT VDD VSS
+XMN_LOCC IREF nbc nl0 VSS nfet_03v3 L=1u W=16u nf=2   m=1
+XMN_LOC nl0 IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMN_P1 np1 IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMN_P1C pb nbc np1 VSS nfet_03v3 L=1u W=16u nf=2   m=1
+XMP_LOC pl0 pb VDD VDD pfet_03v3 L=2u W=48u nf=6   m=1
+XMP_LOCC pb pbc pl0 VDD pfet_03v3 L=1u W=48u nf=6   m=1
+XMP_NC nbc pb VDD VDD pfet_03v3 L=2u W=12u nf=2   m=1
+XMN_WS nbc nbc VSS VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMN_SU VDD IREF nbc VSS nfet_03v3 L=1u W=2u nf=1   m=1
+XMN_PC pbc IREF VSS VSS nfet_03v3 L=2u W=4u nf=1   m=1
+XMP_WS pbc pbc VDD VDD pfet_03v3 L=2u W=3u nf=1   m=1
+XMP_BUF iref_buf pb VDD VDD pfet_03v3 L=2u W=48u nf=6   m=1
+XBUF OUT iref_buf vd VDD VSS r2r_buf
+XCVD vd VSS cap_mim_2f0_m4m5_noshield c_width=32.01e-6 c_length=32.01e-6 m=1
+XUD UPB upd VDD VSS inv_dig
+XMPC p1 pb VDD VDD pfet_03v3 L=2u W=96u nf=12   m=1
+XMPCC pc pbc p1 VDD pfet_03v3 L=1u W=96u nf=12   m=1
+XMPS OUT UPB pc VDD pfet_03v3 L=0.28u W=8u nf=2   m=1
+XMP_DUM OUT upd OUT VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XMPD vd upd pc VDD pfet_03v3 L=0.28u W=8u nf=2   m=1
+XMNC n1 IREF VSS VSS nfet_03v3 L=2u W=32u nf=4   m=1
+XMNCC nc nbc n1 VSS nfet_03v3 L=1u W=32u nf=4   m=1
+XMNS OUT DN nc VSS nfet_03v3 L=0.28u W=3u nf=1   m=1
+XMN_DUM OUT DNB OUT VSS nfet_03v3 L=0.28u W=1.5u nf=1   m=1
+XMND vd DNB nc VSS nfet_03v3 L=0.28u W=3u nf=1   m=1
+XHI HI hib VDD VSS inv_dig
+XMPC2 p2 pb VDD VDD pfet_03v3 L=2u W=96u nf=12   m=1
+XMPCC2 pc2 pbc p2 VDD pfet_03v3 L=1u W=96u nf=12   m=1
+XMPE2 pe2 hib pc2 VDD pfet_03v3 L=0.28u W=24u nf=4   m=1
+XMPS2 OUT UPB pe2 VDD pfet_03v3 L=0.28u W=8u nf=2   m=1
+XMPD2 vd upd pe2 VDD pfet_03v3 L=0.28u W=8u nf=2   m=1
+XMNC2 n2 IREF VSS VSS nfet_03v3 L=2u W=32u nf=4   m=1
+XMNCC2 nc2 nbc n2 VSS nfet_03v3 L=1u W=32u nf=4   m=1
+XMNE2 ne2 HI nc2 VSS nfet_03v3 L=0.28u W=6u nf=2   m=1
+XMNS2 OUT DN ne2 VSS nfet_03v3 L=0.28u W=3u nf=1   m=1
+XMND2 vd DNB ne2 VSS nfet_03v3 L=0.28u W=3u nf=1   m=1
+.ends
+.subckt r2r_buf IN IREF OUT VDD VSS
+XMN_LOC IREF IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMN_P1 pb IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMP_LOC pb pb VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPT pt pb VDD VDD pfet_03v3 L=2u W=64u nf=8   m=1
+XMP1 n1 IN pt VDD pfet_03v3 L=1u W=48u nf=8   m=1
+XMP2 OUT OUT pt VDD pfet_03v3 L=1u W=48u nf=8   m=1
+XMNL1 n1 n1 VSS VSS nfet_03v3 L=1u W=16u nf=4   m=1
+XMNL2 OUT n1 VSS VSS nfet_03v3 L=1u W=16u nf=4   m=1
+XMNT nt IREF VSS VSS nfet_03v3 L=2u W=32u nf=4   m=1
+XMN1 p1 IN nt VSS nfet_03v3 L=1u W=24u nf=4   m=1
+XMN2 OUT OUT nt VSS nfet_03v3 L=1u W=24u nf=4   m=1
+XMPL1 p1 p1 VDD VDD pfet_03v3 L=1u W=32u nf=8   m=1
+XMPL2 OUT p1 VDD VDD pfet_03v3 L=1u W=32u nf=8   m=1
+XCOUT OUT VSS cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6 m=1
+.ends
+.subckt inv_dig A Y VDD VSS
+XMN Y A VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMP Y A VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+.ends
+VDD vdd 0 3.3
+VSS vss 0 0
+IB vdd iref 47u
+VOUT out 0 2.3
+XCP vss vss vdd iref vss out vdd vss cp_r5
+.control
+set num_threads=1
+op
+print i(vout)
+quit
+.endc
+.end

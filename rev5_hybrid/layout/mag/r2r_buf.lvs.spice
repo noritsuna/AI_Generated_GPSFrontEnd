@@ -1,0 +1,102 @@
+* NGSPICE file created from r2r_buf.ext - technology: gf180mcuD
+
+.subckt r2r_buf_MPL1_MPL2 p1 OUT VDD
+X0 VDD p1 OUT VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X1 p1 p1 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=1u
+X2 VDD p1 p1 VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X3 VDD p1 OUT VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X4 VDD p1 p1 VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X5 p1 p1 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X6 VDD p1 p1 VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X7 p1 p1 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X8 VDD p1 p1 VDD pfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=1u
+X9 p1 p1 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X10 OUT p1 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X11 VDD p1 OUT VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X12 OUT p1 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X13 VDD p1 OUT VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X14 OUT p1 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X15 OUT p1 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+.ends
+
+.subckt r2r_buf_MN1_MN2 nt p1 OUT IN VSS
+X0 OUT OUT nt VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X1 nt OUT OUT VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X2 nt IN p1 VSS nfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=1u
+X3 nt IN p1 VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X4 p1 IN nt VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X5 p1 IN nt VSS nfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=1u
+X6 OUT OUT nt VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X7 nt OUT OUT VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+.ends
+
+.subckt r2r_buf_COUT OUT VSS
+X0 OUT VSS cap_mim_2f0_m4m5_noshield c_width=25u c_length=25u
+.ends
+
+.subckt r2r_buf_MP1_MP2 pt n1 OUT IN VDD
+X0 n1 IN pt VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X1 pt IN n1 VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X2 pt OUT OUT VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X3 pt IN n1 VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X4 OUT OUT pt VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X5 OUT OUT pt VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X6 n1 IN pt VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X7 n1 IN pt VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=1u
+X8 pt OUT OUT VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X9 pt IN n1 VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X10 OUT OUT pt VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X11 pt OUT OUT VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X12 OUT OUT pt VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X13 n1 IN pt VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X14 pt OUT OUT VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X15 pt IN n1 VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=1u
+.ends
+
+.subckt r2r_buf_MN_LOC_MN_P1_MNT nt IREF pb VSS
+X0 VSS IREF pb VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X1 nt IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X2 VSS IREF IREF VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 nt IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X4 VSS IREF nt VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X5 pb IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X6 IREF IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X7 VSS IREF nt VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt r2r_buf_MP_LOC_MPT pt pb VDD
+X0 pt pb VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X1 VDD pb pt VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X2 VDD pb pt VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 pt pb VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X4 pb pb VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X5 VDD pb pb VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X6 VDD pb pb VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X7 pt pb VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X8 VDD pb pt VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X9 pt pb VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X10 pb pb VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X11 VDD pb pt VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt r2r_buf_MNL1_MNL2 n1 OUT VSS
+X0 n1 n1 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=1u
+X1 VSS n1 n1 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X2 OUT n1 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X3 VSS n1 OUT VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X4 VSS n1 n1 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=1u
+X5 VSS n1 OUT VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X6 OUT n1 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X7 n1 n1 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+.ends
+
+.subckt r2r_buf VSS VDD IN IREF OUT
+XXMPL1_MPL2 XMN1_MN2/p1 OUT VDD r2r_buf_MPL1_MPL2
+XXMN1_MN2 XMN1_MN2/nt XMN1_MN2/p1 OUT IN VSS r2r_buf_MN1_MN2
+XXCOUT OUT VSS r2r_buf_COUT
+XXMP1_MP2 XMP1_MP2/pt XMP1_MP2/n1 OUT IN VDD r2r_buf_MP1_MP2
+XXMN_LOC_MN_P1_MNT XMN1_MN2/nt IREF XMP_LOC_MPT/pb VSS r2r_buf_MN_LOC_MN_P1_MNT
+XXMP_LOC_MPT XMP1_MP2/pt XMP_LOC_MPT/pb VDD r2r_buf_MP_LOC_MPT
+XXMNL1_MNL2 XMP1_MP2/n1 OUT VSS r2r_buf_MNL1_MNL2
+.ends
+

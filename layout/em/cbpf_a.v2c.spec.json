@@ -1,0 +1,43 @@
+{
+ "cell": "cbpf_a",
+ "nets": {
+  "$19": {
+   "AI_MT_AQ_MT:sd": 0.44,
+   "AI_M1_AI_M2:sd": -0.44
+  },
+  "$20": {
+   "AI_MT_AQ_MT:sd": 0.44,
+   "AQ_M1_AQ_M2:sd": -0.44
+  },
+  "$21": {
+   "AI_MP3_AI_MP4_AI_MPD:sd": 0.57,
+   "AI_M3_AI_M4:sd": -0.57
+  },
+  "$22": {
+   "AI_MP3_AI_MP4_AI_MPD:sd": 0.57,
+   "AI_M3_AI_M4:sd": -0.57
+  },
+  "$25": {
+   "AQ_MP3_AQ_MP4_AQ_MPD:sd": 0.57,
+   "AQ_M3_AQ_M4:sd": -0.57
+  },
+  "$28": {
+   "AQ_MP3_AQ_MP4_AQ_MPD:sd": 0.57,
+   "AQ_M3_AQ_M4:sd": -0.57
+  }
+ },
+ "opts": {
+  "$21": {
+   "pick": "$21"
+  },
+  "$22": {
+   "pick": "$22"
+  },
+  "$25": {
+   "pick": "$25"
+  },
+  "$28": {
+   "pick": "$28"
+  }
+ }
+}

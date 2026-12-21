@@ -1,0 +1,560 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1521" height="706" viewBox="0 -88 1521 706" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="0" y="-88" width="1521" height="706" fill="white"/>
+<text x="20" y="-58" font-size="22" font-weight="bold" fill="#000000">VGA_FIX: AC coupled, fixed source degeneration (~17 dB), constant-gm x R tails</text>
+<text x="20" y="-38" font-size="11" fill="#444">Supply pins: VDD, VSS (drawn as supply symbols at each device pin; ground symbol = VSS)</text>
+<text x="20" y="-24" font-size="11" fill="#444">Devices: GF180MCU PDK (nfet_03v3 / pfet_03v3 / ppolyf_u_1k / cap_mim_2f0fF); W, L in metres (u = um); bulk drawn to source where tied, otherwise tagged.</text>
+<line x1="453.0" y1="88.0" x2="456.0" y2="88.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="456.0" y1="88.0" x2="468.0" y2="88.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="468.0" y1="88.0" x2="468.0" y2="148.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="468.0" y1="148.0" x2="395.0" y2="148.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="395.0" y1="148.0" x2="395.0" y2="188.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="395.0" y1="188.0" x2="395.0" y2="191.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="395.0" y1="257.0" x2="395.0" y2="260.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="395.0" y1="260.0" x2="395.0" y2="302.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="395.0" y1="302.0" x2="779.0" y2="302.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="302.0" x2="779.0" y2="331.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="331.0" x2="779.0" y2="334.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="395.0" y1="257.0" x2="395.0" y2="260.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="395.0" y1="260.0" x2="395.0" y2="302.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="395.0" y1="302.0" x2="240.0" y2="302.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="240.0" y1="302.0" x2="240.0" y2="371.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="240.0" y1="371.0" x2="252.0" y2="371.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="252.0" y1="371.0" x2="255.0" y2="371.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="395.0" cy="302.0" r="2.6" fill="#1e7b34"/>
+<line x1="1165.0" y1="88.0" x2="1168.0" y2="88.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1168.0" y1="88.0" x2="1180.0" y2="88.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1180.0" y1="88.0" x2="1180.0" y2="188.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1180.0" y1="188.0" x2="1180.0" y2="191.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1180.0" y1="257.0" x2="1180.0" y2="260.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1180.0" y1="260.0" x2="1180.0" y2="284.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1180.0" y1="284.0" x2="1340.0" y2="284.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1340.0" y1="284.0" x2="1340.0" y2="431.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1340.0" y1="431.0" x2="1250.0" y2="431.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1250.0" y1="431.0" x2="1250.0" y2="470.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1250.0" y1="470.0" x2="1250.0" y2="473.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1180.0" y1="257.0" x2="1180.0" y2="260.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1180.0" y1="260.0" x2="1180.0" y2="371.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1180.0" y1="371.0" x2="1192.0" y2="371.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1192.0" y1="371.0" x2="1195.0" y2="371.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="1180.0" cy="284.0" r="2.6" fill="#1e7b34"/>
+<line x1="779.0" y1="400.0" x2="779.0" y2="403.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="403.0" x2="779.0" y2="569.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="569.0" x2="1250.0" y2="569.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1250.0" y1="569.0" x2="1250.0" y2="542.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1250.0" y1="542.0" x2="1250.0" y2="539.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="400.0" x2="779.0" y2="403.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="403.0" x2="779.0" y2="449.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="449.0" x2="870.0" y2="449.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="870.0" y1="449.0" x2="870.0" y2="272.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="870.0" y1="272.0" x2="870.0" y2="269.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="400.0" x2="779.0" y2="403.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="403.0" x2="779.0" y2="449.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="449.0" x2="832.0" y2="449.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="832.0" y1="449.0" x2="832.0" y2="470.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="832.0" y1="470.0" x2="832.0" y2="473.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="400.0" x2="779.0" y2="403.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="403.0" x2="779.0" y2="449.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="779.0" y1="449.0" x2="953.0" y2="449.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="953.0" y1="449.0" x2="953.0" y2="470.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="953.0" y1="470.0" x2="953.0" y2="473.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="779.0" cy="449.0" r="2.6" fill="#1e7b34"/>
+<circle cx="870.0" cy="449.0" r="2.6" fill="#1e7b34"/>
+<circle cx="832.0" cy="449.0" r="2.6" fill="#1e7b34"/>
+<line x1="81.0" y1="257.0" x2="81.0" y2="260.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="81.0" y1="260.0" x2="81.0" y2="311.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="81.0" y1="311.0" x2="298.0" y2="311.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="298.0" y1="311.0" x2="298.0" y2="335.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="298.0" y1="335.0" x2="298.0" y2="338.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="81.0" y1="257.0" x2="81.0" y2="260.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="81.0" y1="260.0" x2="81.0" y2="431.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="81.0" y1="431.0" x2="149.0" y2="431.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="149.0" y1="431.0" x2="149.0" y2="419.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="149.0" y1="419.0" x2="149.0" y2="416.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="81.0" y1="257.0" x2="81.0" y2="260.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="81.0" y1="260.0" x2="81.0" y2="513.5" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="81.0" y1="513.5" x2="93.0" y2="513.5" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="93.0" y1="513.5" x2="96.0" y2="513.5" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="81.0" cy="431.0" r="2.6" fill="#1e7b34"/>
+<circle cx="81.0" cy="311.0" r="2.6" fill="#1e7b34"/>
+<line x1="298.0" y1="404.0" x2="298.0" y2="407.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="298.0" y1="407.0" x2="298.0" y2="440.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="298.0" y1="440.0" x2="1106.0" y2="440.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1106.0" y1="440.0" x2="1106.0" y2="470.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1106.0" y1="470.0" x2="1106.0" y2="473.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="298.0" y1="404.0" x2="298.0" y2="407.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="298.0" y1="407.0" x2="298.0" y2="440.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="298.0" y1="440.0" x2="677.0" y2="440.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="677.0" y1="440.0" x2="677.0" y2="470.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="677.0" y1="470.0" x2="677.0" y2="473.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="677.0" cy="440.0" r="2.6" fill="#1e7b34"/>
+<line x1="549.0" y1="257.0" x2="549.0" y2="260.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="549.0" y1="260.0" x2="549.0" y2="293.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="549.0" y1="293.0" x2="1238.0" y2="293.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1238.0" y1="293.0" x2="1238.0" y2="335.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1238.0" y1="335.0" x2="1238.0" y2="338.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="549.0" y1="257.0" x2="549.0" y2="260.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="549.0" y1="260.0" x2="549.0" y2="431.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="549.0" y1="431.0" x2="458.0" y2="431.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="458.0" y1="431.0" x2="458.0" y2="419.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="458.0" y1="419.0" x2="458.0" y2="416.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="549.0" y1="257.0" x2="549.0" y2="260.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="549.0" y1="260.0" x2="549.0" y2="513.5" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="549.0" y1="513.5" x2="561.0" y2="513.5" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="561.0" y1="513.5" x2="564.0" y2="513.5" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="549.0" cy="431.0" r="2.6" fill="#1e7b34"/>
+<circle cx="549.0" cy="293.0" r="2.6" fill="#1e7b34"/>
+<line x1="1238.0" y1="404.0" x2="1238.0" y2="407.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1238.0" y1="407.0" x2="1238.0" y2="458.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1238.0" y1="458.0" x2="1408.0" y2="458.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1408.0" y1="458.0" x2="1408.0" y2="470.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1408.0" y1="470.0" x2="1408.0" y2="473.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1238.0" y1="404.0" x2="1238.0" y2="407.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1238.0" y1="407.0" x2="1238.0" y2="458.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1238.0" y1="458.0" x2="1341.0" y2="458.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1341.0" y1="458.0" x2="1341.0" y2="578.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1341.0" y1="578.0" x2="677.0" y2="578.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="677.0" y1="578.0" x2="677.0" y2="542.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="677.0" y1="542.0" x2="677.0" y2="539.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="1341.0" cy="458.0" r="2.6" fill="#1e7b34"/>
+<line x1="1335.0" y1="88.0" x2="1338.0" y2="88.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1338.0" y1="88.0" x2="1350.0" y2="88.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1350.0" y1="88.0" x2="1350.0" y2="449.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1350.0" y1="449.0" x2="1048.0" y2="449.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1048.0" y1="449.0" x2="1048.0" y2="506.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1048.0" y1="506.0" x2="1060.0" y2="506.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1060.0" y1="506.0" x2="1063.0" y2="506.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1335.0" y1="88.0" x2="1338.0" y2="88.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1338.0" y1="88.0" x2="1350.0" y2="88.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1350.0" y1="88.0" x2="1350.0" y2="506.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1350.0" y1="506.0" x2="1362.0" y2="506.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1362.0" y1="506.0" x2="1365.0" y2="506.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="1350.0" cy="449.0" r="2.6" fill="#1e7b34"/>
+<line x1="81.0" y1="133.0" x2="81.0" y2="136.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="81.0" y1="136.0" x2="81.0" y2="188.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="81.0" y1="188.0" x2="81.0" y2="191.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="298.0" y1="133.0" x2="298.0" y2="136.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="298.0" y1="136.0" x2="298.0" y2="157.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="298.0" y1="157.0" x2="549.0" y2="157.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="549.0" y1="157.0" x2="549.0" y2="188.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="549.0" y1="188.0" x2="549.0" y2="191.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="230.0" y1="88.0" x2="233.0" y2="88.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="233.0" y1="88.0" x2="245.0" y2="88.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="245.0" y1="88.0" x2="245.0" y2="284.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="245.0" y1="284.0" x2="91.0" y2="284.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="91.0" y1="284.0" x2="91.0" y2="383.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="91.0" y1="383.0" x2="103.0" y2="383.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="103.0" y1="383.0" x2="106.0" y2="383.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="230.0" y1="88.0" x2="233.0" y2="88.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="233.0" y1="88.0" x2="245.0" y2="88.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="245.0" y1="88.0" x2="245.0" y2="284.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="245.0" y1="284.0" x2="400.0" y2="284.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="400.0" y1="284.0" x2="400.0" y2="383.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="400.0" y1="383.0" x2="412.0" y2="383.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="412.0" y1="383.0" x2="415.0" y2="383.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="245.0" cy="284.0" r="2.6" fill="#1e7b34"/>
+<g transform="translate(395.00,224.00)">
+<line x1="0" y1="5" x2="0" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-15" y1="-5" x2="15" y2="-5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-15" y1="5" x2="15" y2="5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="0" y1="30" x2="0" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<text x="20" y="-14" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">CC1</text>
+<text x="20" y="-4" font-size="7.5" text-anchor="start" fill="#222222">cap_mim_2f0fF</text>
+<text x="20" y="9" font-size="9" text-anchor="start" fill="#8e3b00">W=50u L=50u</text>
+<text x="20" y="20" font-size="7.5" text-anchor="start" fill="#8e3b00">≈5 pF</text>
+</g>
+<g transform="translate(1180.00,224.00)">
+<line x1="0" y1="5" x2="0" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-15" y1="-5" x2="15" y2="-5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-15" y1="5" x2="15" y2="5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="0" y1="30" x2="0" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<text x="20" y="-14" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">CC2</text>
+<text x="20" y="-4" font-size="7.5" text-anchor="start" fill="#222222">cap_mim_2f0fF</text>
+<text x="20" y="9" font-size="9" text-anchor="start" fill="#8e3b00">W=50u L=50u</text>
+<text x="20" y="20" font-size="7.5" text-anchor="start" fill="#8e3b00">≈5 pF</text>
+</g>
+<g transform="translate(779.00,367.00)">
+<line x1="0" y1="20" x2="0" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="20" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-32" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-32" y1="8" x2="-32" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-35" y1="5" x2="-35" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-38" y1="2" x2="-38" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="0" y1="30" x2="0" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<text x="16" y="-14" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">RB1</text>
+<text x="16" y="-4" font-size="7.5" text-anchor="start" fill="#222222">ppolyf_u_1k</text>
+<text x="16" y="9" font-size="9" text-anchor="start" fill="#8e3b00">W=1u L=100u</text>
+<text x="16" y="20" font-size="7.5" text-anchor="start" fill="#8e3b00">≈100 kΩ</text>
+</g>
+<g transform="translate(1250.00,506.00)">
+<line x1="0" y1="20" x2="0" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="20" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-32" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-32" y1="8" x2="-32" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-35" y1="5" x2="-35" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-38" y1="2" x2="-38" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="0" y1="30" x2="0" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<text x="16" y="-14" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">RB2</text>
+<text x="16" y="-4" font-size="7.5" text-anchor="start" fill="#222222">ppolyf_u_1k</text>
+<text x="16" y="9" font-size="9" text-anchor="start" fill="#8e3b00">W=1u L=100u</text>
+<text x="16" y="20" font-size="7.5" text-anchor="start" fill="#8e3b00">≈100 kΩ</text>
+</g>
+<g transform="translate(870.00,236.00)">
+<line x1="0" y1="20" x2="0" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="20" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-8" y1="-42" x2="8" y2="-42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-32" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-32" y1="8" x2="-32" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-35" y1="5" x2="-35" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-38" y1="2" x2="-38" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="0" y1="30" x2="0" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<text x="16" y="-14" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">RCA</text>
+<text x="16" y="-4" font-size="7.5" text-anchor="start" fill="#222222">ppolyf_u_1k</text>
+<text x="16" y="9" font-size="9" text-anchor="start" fill="#8e3b00">W=1u L=34u</text>
+<text x="16" y="20" font-size="7.5" text-anchor="start" fill="#8e3b00">≈34 kΩ</text>
+<text x="0" y="-51" font-size="7" text-anchor="middle" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(832.00,506.00)">
+<line x1="0" y1="20" x2="0" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="20" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="30" x2="0" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="8" y1="42" x2="-8" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="5" y1="45" x2="-5" y2="45" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="2" y1="48" x2="-2" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-32" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-32" y1="8" x2="-32" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-35" y1="5" x2="-35" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-38" y1="2" x2="-38" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<text x="16" y="-14" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">RCB</text>
+<text x="16" y="-4" font-size="7.5" text-anchor="start" fill="#222222">ppolyf_u_1k</text>
+<text x="16" y="9" font-size="9" text-anchor="start" fill="#8e3b00">W=1u L=25u</text>
+<text x="16" y="20" font-size="7.5" text-anchor="start" fill="#8e3b00">≈25 kΩ</text>
+</g>
+<g transform="translate(953.00,506.00)">
+<line x1="0" y1="5" x2="0" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-15" y1="-5" x2="15" y2="-5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-15" y1="5" x2="15" y2="5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="30" x2="0" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="8" y1="42" x2="-8" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="5" y1="45" x2="-5" y2="45" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="2" y1="48" x2="-2" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<text x="20" y="-14" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">CCM</text>
+<text x="20" y="-4" font-size="7.5" text-anchor="start" fill="#222222">cap_mim_2f0fF</text>
+<text x="20" y="9" font-size="9" text-anchor="start" fill="#8e3b00">W=30u L=30u</text>
+<text x="20" y="20" font-size="7.5" text-anchor="start" fill="#8e3b00">≈1.8 pF</text>
+</g>
+<g transform="translate(278.00,371.00)">
+<line x1="7.5" y1="-22.5" x2="7.5" y2="22.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="2.5" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="-30" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="17.5" x2="20" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="2.5" y1="-15" x2="2.5" y2="15" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="7.5" y1="-17.5" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="7.5" y1="17.5" x2="15" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="0" x2="30" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="20" y1="-30" x2="20" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-23" y2="0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="20" y1="30" x2="20" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<polygon points="15 15 20 17.5 15 20 15 15" fill="#1f3a93" stroke="#1f3a93" stroke-width="1.2"/>
+<text x="36" y="-18" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">M1</text>
+<text x="36" y="-7" font-size="7.5" text-anchor="start" fill="#222222">nfet_03v3</text>
+<text x="36" y="13" font-size="9" text-anchor="start" fill="#8e3b00">W=40u L=0.28u</text>
+<text x="36" y="24" font-size="9" text-anchor="start" fill="#8e3b00">nf=8 m=14</text>
+<text x="32" y="3" font-size="7" text-anchor="start" fill="#7d3c98">VSS</text>
+</g>
+<g transform="translate(1218.00,371.00)">
+<line x1="7.5" y1="-22.5" x2="7.5" y2="22.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="2.5" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="-30" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="17.5" x2="20" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="2.5" y1="-15" x2="2.5" y2="15" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="7.5" y1="-17.5" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="7.5" y1="17.5" x2="15" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="0" x2="30" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="20" y1="-30" x2="20" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-23" y2="0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="20" y1="30" x2="20" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<polygon points="15 15 20 17.5 15 20 15 15" fill="#1f3a93" stroke="#1f3a93" stroke-width="1.2"/>
+<text x="36" y="-18" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">M2</text>
+<text x="36" y="-7" font-size="7.5" text-anchor="start" fill="#222222">nfet_03v3</text>
+<text x="36" y="13" font-size="9" text-anchor="start" fill="#8e3b00">W=40u L=0.28u</text>
+<text x="36" y="24" font-size="9" text-anchor="start" fill="#8e3b00">nf=8 m=14</text>
+<text x="32" y="3" font-size="7" text-anchor="start" fill="#7d3c98">VSS</text>
+</g>
+<g transform="translate(1086.00,506.00)">
+<line x1="7.5" y1="-22.5" x2="7.5" y2="22.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="2.5" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="-30" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="17.5" x2="20" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="2.5" y1="-15" x2="2.5" y2="15" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="7.5" y1="-17.5" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="7.5" y1="17.5" x2="15" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="30" x2="20" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="28" y1="42" x2="12" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="25" y1="45" x2="15" y2="45" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="22" y1="48" x2="18" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="20" y1="0" x2="20" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="-30" x2="20" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-23" y2="0" stroke="#1e7b34" stroke-width="1.3"/>
+<polygon points="15 15 20 17.5 15 20 15 15" fill="#1f3a93" stroke="#1f3a93" stroke-width="1.2"/>
+<circle cx="20" cy="0" r="2" fill="#1f3a93"/>
+<text x="36" y="-18" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">MT1</text>
+<text x="36" y="-7" font-size="7.5" text-anchor="start" fill="#222222">nfet_03v3</text>
+<text x="36" y="13" font-size="9" text-anchor="start" fill="#8e3b00">W=40u L=2u</text>
+<text x="36" y="24" font-size="9" text-anchor="start" fill="#8e3b00">nf=4 m=14</text>
+</g>
+<g transform="translate(1388.00,506.00)">
+<line x1="7.5" y1="-22.5" x2="7.5" y2="22.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="2.5" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="-30" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="17.5" x2="20" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="2.5" y1="-15" x2="2.5" y2="15" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="7.5" y1="-17.5" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="7.5" y1="17.5" x2="15" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="30" x2="20" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="28" y1="42" x2="12" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="25" y1="45" x2="15" y2="45" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="22" y1="48" x2="18" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="20" y1="0" x2="20" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="-30" x2="20" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-23" y2="0" stroke="#1e7b34" stroke-width="1.3"/>
+<polygon points="15 15 20 17.5 15 20 15 15" fill="#1f3a93" stroke="#1f3a93" stroke-width="1.2"/>
+<circle cx="20" cy="0" r="2" fill="#1f3a93"/>
+<text x="36" y="-18" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">MT2</text>
+<text x="36" y="-7" font-size="7.5" text-anchor="start" fill="#222222">nfet_03v3</text>
+<text x="36" y="13" font-size="9" text-anchor="start" fill="#8e3b00">W=40u L=2u</text>
+<text x="36" y="24" font-size="9" text-anchor="start" fill="#8e3b00">nf=4 m=14</text>
+</g>
+<g transform="translate(81.00,100.00)">
+<line x1="0" y1="20" x2="0" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="20" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-8" y1="-42" x2="8" y2="-42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-32" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-32" y1="8" x2="-32" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-35" y1="5" x2="-35" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-38" y1="2" x2="-38" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="0" y1="30" x2="0" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<text x="16" y="-14" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">RL1A</text>
+<text x="16" y="-4" font-size="7.5" text-anchor="start" fill="#222222">ppolyf_u_1k</text>
+<text x="16" y="9" font-size="9" text-anchor="start" fill="#8e3b00">W=1u L=2u m=2</text>
+<text x="16" y="20" font-size="7.5" text-anchor="start" fill="#8e3b00">≈1 kΩ</text>
+<text x="0" y="-51" font-size="7" text-anchor="middle" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(81.00,224.00)">
+<line x1="0" y1="20" x2="0" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="20" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-32" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-32" y1="8" x2="-32" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-35" y1="5" x2="-35" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-38" y1="2" x2="-38" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="0" y1="30" x2="0" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<text x="16" y="-14" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">RL1B</text>
+<text x="16" y="-4" font-size="7.5" text-anchor="start" fill="#222222">ppolyf_u_1k</text>
+<text x="16" y="9" font-size="9" text-anchor="start" fill="#8e3b00">W=1u L=2u m=2</text>
+<text x="16" y="20" font-size="7.5" text-anchor="start" fill="#8e3b00">≈1 kΩ</text>
+</g>
+<g transform="translate(298.00,100.00)">
+<line x1="0" y1="20" x2="0" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="20" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-8" y1="-42" x2="8" y2="-42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-32" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-32" y1="8" x2="-32" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-35" y1="5" x2="-35" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-38" y1="2" x2="-38" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="0" y1="30" x2="0" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<text x="16" y="-14" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">RL2A</text>
+<text x="16" y="-4" font-size="7.5" text-anchor="start" fill="#222222">ppolyf_u_1k</text>
+<text x="16" y="9" font-size="9" text-anchor="start" fill="#8e3b00">W=1u L=2u m=2</text>
+<text x="16" y="20" font-size="7.5" text-anchor="start" fill="#8e3b00">≈1 kΩ</text>
+<text x="0" y="-51" font-size="7" text-anchor="middle" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(549.00,224.00)">
+<line x1="0" y1="20" x2="0" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="20" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-32" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-32" y1="8" x2="-32" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-35" y1="5" x2="-35" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-38" y1="2" x2="-38" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="0" y1="30" x2="0" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<text x="16" y="-14" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">RL2B</text>
+<text x="16" y="-4" font-size="7.5" text-anchor="start" fill="#222222">ppolyf_u_1k</text>
+<text x="16" y="9" font-size="9" text-anchor="start" fill="#8e3b00">W=1u L=2u m=2</text>
+<text x="16" y="20" font-size="7.5" text-anchor="start" fill="#8e3b00">≈1 kΩ</text>
+</g>
+<g transform="translate(677.00,506.00)">
+<line x1="0" y1="20" x2="0" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="20" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="12.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="7.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="2.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-2.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-7.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="7.5" y2="-12.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-7.5" y1="-17.5" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-32" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-32" y1="8" x2="-32" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-35" y1="5" x2="-35" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-38" y1="2" x2="-38" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="0" y1="30" x2="0" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="0" y1="-30" x2="0" y2="-33" stroke="#1e7b34" stroke-width="1.3"/>
+<text x="16" y="-14" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">RDF</text>
+<text x="16" y="-4" font-size="7.5" text-anchor="start" fill="#222222">ppolyf_u_1k</text>
+<text x="16" y="9" font-size="9" text-anchor="start" fill="#8e3b00">W=1u L=2u m=5</text>
+<text x="16" y="20" font-size="7.5" text-anchor="start" fill="#8e3b00">≈400 Ω</text>
+</g>
+<g transform="translate(129.00,383.00)">
+<line x1="7.5" y1="-22.5" x2="7.5" y2="22.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="-30" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="17.5" x2="20" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="2.5" y1="-15" x2="2.5" y2="15" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="7.5" y1="17.5" x2="20" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="12.5" y1="-17.5" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-7.5" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="-30" x2="20" y2="-42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="12" y1="-42" x2="28" y2="-42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="20" y1="0" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="30" x2="20" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-23" y2="0" stroke="#1e7b34" stroke-width="1.3"/>
+<polygon points="12.5 -20 7.5 -17.5 12.5 -15 12.5 -20" fill="#1f3a93" stroke="#1f3a93" stroke-width="1.2"/>
+<circle cx="-2.5" cy="0" r="5" fill="none" stroke="#1f3a93" stroke-width="1.3"/>
+<circle cx="20" cy="0" r="2" fill="#1f3a93"/>
+<text x="36" y="-18" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">MPC1</text>
+<text x="36" y="-7" font-size="7.5" text-anchor="start" fill="#222222">pfet_03v3</text>
+<text x="36" y="13" font-size="9" text-anchor="start" fill="#8e3b00">W=5u L=1.5u</text>
+<text x="36" y="24" font-size="9" text-anchor="start" fill="#8e3b00">m=16</text>
+<text x="20" y="-51" font-size="7" text-anchor="middle" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(438.00,383.00)">
+<line x1="7.5" y1="-22.5" x2="7.5" y2="22.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="-30" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="17.5" x2="20" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="2.5" y1="-15" x2="2.5" y2="15" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="7.5" y1="17.5" x2="20" y2="17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="12.5" y1="-17.5" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-7.5" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="-30" x2="20" y2="-42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="12" y1="-42" x2="28" y2="-42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="20" y1="0" x2="20" y2="-17.5" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="20" y1="30" x2="20" y2="33" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-20" y1="0" x2="-23" y2="0" stroke="#1e7b34" stroke-width="1.3"/>
+<polygon points="12.5 -20 7.5 -17.5 12.5 -15 12.5 -20" fill="#1f3a93" stroke="#1f3a93" stroke-width="1.2"/>
+<circle cx="-2.5" cy="0" r="5" fill="none" stroke="#1f3a93" stroke-width="1.3"/>
+<circle cx="20" cy="0" r="2" fill="#1f3a93"/>
+<text x="36" y="-18" font-size="9" text-anchor="start" fill="#222222" font-weight="bold">MPC2</text>
+<text x="36" y="-7" font-size="7.5" text-anchor="start" fill="#222222">pfet_03v3</text>
+<text x="36" y="13" font-size="9" text-anchor="start" fill="#8e3b00">W=5u L=1.5u</text>
+<text x="36" y="24" font-size="9" text-anchor="start" fill="#8e3b00">m=16</text>
+<text x="20" y="-51" font-size="7" text-anchor="middle" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(453.00,88.00)">
+<polygon points="-32 -7 -12 -7 0 0 -12 7 -32 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="-28" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">INP</text>
+</g>
+<g transform="translate(1165.00,88.00)">
+<polygon points="-32 -7 -12 -7 0 0 -12 7 -32 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="-28" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">INN</text>
+</g>
+<g transform="translate(1335.00,88.00)">
+<polygon points="-26 -7 -12 -7 0 0 -12 7 -26 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="-22" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">NB</text>
+</g>
+<g transform="translate(230.00,88.00)">
+<polygon points="-26 -7 -12 -7 0 0 -12 7 -26 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="-22" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">PC</text>
+</g>
+<g transform="translate(564.00,513.50)">
+<polygon points="0 0 12 -7 38 -7 38 7 12 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="15" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">OUTP</text>
+</g>
+<g transform="translate(96.00,513.50)">
+<polygon points="0 0 12 -7 38 -7 38 7 12 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="15" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">OUTN</text>
+</g>
+</svg>

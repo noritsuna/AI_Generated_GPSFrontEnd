@@ -1,0 +1,1489 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2958" height="2029" viewBox="0 -102 2958 2029" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="0" y="-102" width="2958" height="2029" fill="white"/>
+<text x="20" y="-72" font-size="22" font-weight="bold" fill="#000000">GNSS AFE chip_top: pad frame + digital core (SPI) + analog macro gnss_afe_analog</text>
+<text x="20" y="-52" font-size="11" fill="#444">Pads: gf180mcu_fd_io (wafer.space slot 0p5x0p5) + project pad block gf180mcu_gnss_io__afe_rf; pad order: doc/sch_wired/padframe.png. Tie-high / tie-low = logic 1 / 0 from the core.</text>
+<text x="20" y="-38" font-size="11" fill="#444">Chip pins are named &lt;function&gt; &lt;chip_top port&gt;. The analog macro is drawn in gnss_afe_analog.png and below it every cell.</text>
+<text x="20" y="-24" font-size="11" fill="#444">Devices: GF180MCU PDK (nfet_03v3 / pfet_03v3 / ppolyf_u_1k / cap_mim_2f0fF); W, L in metres (u = um); bulk drawn to source where tied, otherwise tagged.</text>
+<line x1="1300.0" y1="1045.0" x2="1303.0" y2="1045.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1303.0" y1="1045.0" x2="1343.0" y2="1045.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1343.0" y1="1045.0" x2="1346.0" y2="1045.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1590.0" y1="1045.0" x2="1593.0" y2="1045.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1593.0" y1="1045.0" x2="1650.0" y2="1045.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1650.0" y1="1045.0" x2="1650.0" y2="1065.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1650.0" y1="1065.0" x2="1671.0" y2="1065.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1671.0" y1="1065.0" x2="1674.0" y2="1065.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1300.0" y1="1461.0" x2="1303.0" y2="1461.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1303.0" y1="1461.0" x2="1343.0" y2="1461.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1343.0" y1="1461.0" x2="1346.0" y2="1461.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1590.0" y1="1461.0" x2="1593.0" y2="1461.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1593.0" y1="1461.0" x2="1623.0" y2="1461.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1623.0" y1="1461.0" x2="1623.0" y2="1125.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1623.0" y1="1125.0" x2="1671.0" y2="1125.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1671.0" y1="1125.0" x2="1674.0" y2="1125.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1300.0" y1="1253.0" x2="1303.0" y2="1253.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1303.0" y1="1253.0" x2="1343.0" y2="1253.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1343.0" y1="1253.0" x2="1346.0" y2="1253.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1590.0" y1="1253.0" x2="1593.0" y2="1253.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1593.0" y1="1253.0" x2="1605.0" y2="1253.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1605.0" y1="1253.0" x2="1605.0" y2="1085.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1605.0" y1="1085.0" x2="1671.0" y2="1085.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1671.0" y1="1085.0" x2="1674.0" y2="1085.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1300.0" y1="1669.0" x2="1303.0" y2="1669.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1303.0" y1="1669.0" x2="1343.0" y2="1669.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1343.0" y1="1669.0" x2="1346.0" y2="1669.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1590.0" y1="1669.0" x2="1593.0" y2="1669.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1593.0" y1="1669.0" x2="1614.0" y2="1669.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1614.0" y1="1669.0" x2="1614.0" y2="1774.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1614.0" y1="1774.0" x2="1731.0" y2="1774.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1731.0" y1="1774.0" x2="1734.0" y2="1774.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1590.0" y1="1669.0" x2="1593.0" y2="1669.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1593.0" y1="1669.0" x2="1614.0" y2="1669.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1614.0" y1="1669.0" x2="1614.0" y2="1105.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1614.0" y1="1105.0" x2="1671.0" y2="1105.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1671.0" y1="1105.0" x2="1674.0" y2="1105.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="1614.0" cy="1669.0" r="2.6" fill="#1e7b34"/>
+<line x1="2316.8" y1="1025.0" x2="2319.8" y2="1025.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1025.0" x2="2396.0" y2="1025.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2396.0" y1="1025.0" x2="2396.0" y2="85.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2396.0" y1="85.0" x2="2453.0" y2="85.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2453.0" y1="85.0" x2="2456.0" y2="85.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2734.0" y1="85.0" x2="2737.0" y2="85.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2737.0" y1="85.0" x2="2777.0" y2="85.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2777.0" y1="85.0" x2="2780.0" y2="85.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2316.8" y1="1045.0" x2="2319.8" y2="1045.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1045.0" x2="2405.0" y2="1045.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2405.0" y1="1045.0" x2="2405.0" y2="293.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2405.0" y1="293.0" x2="2453.0" y2="293.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2453.0" y1="293.0" x2="2456.0" y2="293.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2316.8" y1="1045.0" x2="2319.8" y2="1045.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1045.0" x2="2405.0" y2="1045.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2405.0" y1="1045.0" x2="2405.0" y2="968.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2405.0" y1="968.0" x2="1641.0" y2="968.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1641.0" y1="968.0" x2="1641.0" y2="1165.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1641.0" y1="1165.0" x2="1671.0" y2="1165.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1671.0" y1="1165.0" x2="1674.0" y2="1165.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="2405.0" cy="968.0" r="2.6" fill="#1e7b34"/>
+<line x1="2734.0" y1="293.0" x2="2737.0" y2="293.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2737.0" y1="293.0" x2="2777.0" y2="293.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2777.0" y1="293.0" x2="2780.0" y2="293.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2316.8" y1="1065.0" x2="2319.8" y2="1065.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1065.0" x2="2414.0" y2="1065.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2414.0" y1="1065.0" x2="2414.0" y2="501.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2414.0" y1="501.0" x2="2453.0" y2="501.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2453.0" y1="501.0" x2="2456.0" y2="501.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2734.0" y1="501.0" x2="2737.0" y2="501.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2737.0" y1="501.0" x2="2777.0" y2="501.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2777.0" y1="501.0" x2="2780.0" y2="501.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2316.8" y1="1085.0" x2="2319.8" y2="1085.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1085.0" x2="2423.0" y2="1085.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2423.0" y1="1085.0" x2="2423.0" y2="709.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2423.0" y1="709.0" x2="2453.0" y2="709.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2453.0" y1="709.0" x2="2456.0" y2="709.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2316.8" y1="1085.0" x2="2319.8" y2="1085.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1085.0" x2="2423.0" y2="1085.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2423.0" y1="1085.0" x2="2423.0" y2="1670.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2423.0" y1="1670.0" x2="1632.0" y2="1670.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1632.0" y1="1670.0" x2="1632.0" y2="1185.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1632.0" y1="1185.0" x2="1671.0" y2="1185.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1671.0" y1="1185.0" x2="1674.0" y2="1185.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="2423.0" cy="1085.0" r="2.6" fill="#1e7b34"/>
+<line x1="2734.0" y1="709.0" x2="2737.0" y2="709.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2737.0" y1="709.0" x2="2777.0" y2="709.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2777.0" y1="709.0" x2="2780.0" y2="709.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2316.8" y1="1105.0" x2="2319.8" y2="1105.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1105.0" x2="2432.0" y2="1105.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2432.0" y1="1105.0" x2="2432.0" y2="917.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2432.0" y1="917.0" x2="2453.0" y2="917.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2453.0" y1="917.0" x2="2456.0" y2="917.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2316.8" y1="1105.0" x2="2319.8" y2="1105.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1105.0" x2="2432.0" y2="1105.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2432.0" y1="1105.0" x2="2432.0" y2="959.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2432.0" y1="959.0" x2="1632.0" y2="959.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1632.0" y1="959.0" x2="1632.0" y2="1145.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1632.0" y1="1145.0" x2="1671.0" y2="1145.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1671.0" y1="1145.0" x2="1674.0" y2="1145.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="2432.0" cy="959.0" r="2.6" fill="#1e7b34"/>
+<line x1="2734.0" y1="917.0" x2="2737.0" y2="917.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2737.0" y1="917.0" x2="2777.0" y2="917.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2777.0" y1="917.0" x2="2780.0" y2="917.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1605.0" x2="2017.0" y2="1605.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1605.0" x2="2029.0" y2="1605.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2029.0" y1="1605.0" x2="2029.0" y2="1754.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2029.0" y1="1754.0" x2="2064.7" y2="1754.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2064.7" y1="1754.0" x2="2067.7" y2="1754.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1954.0" y1="1774.0" x2="1957.0" y2="1774.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1957.0" y1="1774.0" x2="2064.7" y2="1774.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2064.7" y1="1774.0" x2="2067.7" y2="1774.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2365.7" y1="1754.0" x2="2368.7" y2="1754.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2368.7" y1="1754.0" x2="2777.0" y2="1754.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2777.0" y1="1754.0" x2="2780.0" y2="1754.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1300.0" y1="987.0" x2="1303.0" y2="987.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1303.0" y1="987.0" x2="1315.0" y2="987.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1315.0" y1="987.0" x2="1315.0" y2="874.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1315.0" y1="874.0" x2="2057.0" y2="874.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2057.0" y1="874.0" x2="2060.0" y2="874.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1300.0" y1="987.0" x2="1303.0" y2="987.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1303.0" y1="987.0" x2="2029.0" y2="987.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2029.0" y1="987.0" x2="2029.0" y2="1045.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2029.0" y1="1045.0" x2="2069.8" y2="1045.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1045.0" x2="2072.8" y2="1045.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="1315.0" cy="987.0" r="2.6" fill="#1e7b34"/>
+<line x1="2316.8" y1="1125.0" x2="2319.8" y2="1125.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1125.0" x2="2453.0" y2="1125.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2453.0" y1="1125.0" x2="2456.0" y2="1125.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2316.8" y1="1125.0" x2="2319.8" y2="1125.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1125.0" x2="2441.0" y2="1125.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2441.0" y1="1125.0" x2="2441.0" y2="1210.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2441.0" y1="1210.0" x2="2749.0" y2="1210.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2749.0" y1="1210.0" x2="2749.0" y2="1170.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2749.0" y1="1170.0" x2="2777.0" y2="1170.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2777.0" y1="1170.0" x2="2780.0" y2="1170.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="2441.0" cy="1125.0" r="2.6" fill="#1e7b34"/>
+<line x1="2316.8" y1="1145.0" x2="2319.8" y2="1145.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1145.0" x2="2432.0" y2="1145.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2432.0" y1="1145.0" x2="2432.0" y2="1278.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2432.0" y1="1278.0" x2="2453.0" y2="1278.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2453.0" y1="1278.0" x2="2456.0" y2="1278.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2316.8" y1="1145.0" x2="2319.8" y2="1145.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1145.0" x2="2432.0" y2="1145.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2432.0" y1="1145.0" x2="2432.0" y2="1220.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2432.0" y1="1220.0" x2="2777.0" y2="1220.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2777.0" y1="1220.0" x2="2780.0" y2="1220.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="2432.0" cy="1220.0" r="2.6" fill="#1e7b34"/>
+<line x1="799.0" y1="85.0" x2="802.0" y2="85.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="802.0" y1="85.0" x2="842.0" y2="85.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="842.0" y1="85.0" x2="845.0" y2="85.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1300.0" y1="726.0" x2="1303.0" y2="726.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1303.0" y1="726.0" x2="2057.0" y2="726.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2057.0" y1="726.0" x2="2060.0" y2="726.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1300.0" y1="726.0" x2="1303.0" y2="726.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1303.0" y1="726.0" x2="1324.0" y2="726.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1324.0" y1="726.0" x2="1324.0" y2="977.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1324.0" y1="977.0" x2="2038.0" y2="977.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2038.0" y1="977.0" x2="2038.0" y2="1025.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2038.0" y1="1025.0" x2="2069.8" y2="1025.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1025.0" x2="2072.8" y2="1025.0" stroke="#1e7b34" stroke-width="1.3"/>
+<circle cx="1324.0" cy="726.0" r="2.6" fill="#1e7b34"/>
+<line x1="2316.8" y1="1165.0" x2="2319.8" y2="1165.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1165.0" x2="2396.0" y2="1165.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2396.0" y1="1165.0" x2="2396.0" y2="1679.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2396.0" y1="1679.0" x2="1641.0" y2="1679.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1641.0" y1="1679.0" x2="1641.0" y2="1205.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1641.0" y1="1205.0" x2="1671.0" y2="1205.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1671.0" y1="1205.0" x2="1674.0" y2="1205.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2316.8" y1="1185.0" x2="2319.8" y2="1185.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1185.0" x2="2405.0" y2="1185.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2405.0" y1="1185.0" x2="2405.0" y2="1688.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2405.0" y1="1688.0" x2="1650.0" y2="1688.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1650.0" y1="1688.0" x2="1650.0" y2="1225.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1650.0" y1="1225.0" x2="1671.0" y2="1225.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1671.0" y1="1225.0" x2="1674.0" y2="1225.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2316.8" y1="1205.0" x2="2319.8" y2="1205.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2319.8" y1="1205.0" x2="2414.0" y2="1205.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2414.0" y1="1205.0" x2="2414.0" y2="1697.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2414.0" y1="1697.0" x2="1659.0" y2="1697.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1659.0" y1="1697.0" x2="1659.0" y2="1245.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1659.0" y1="1245.0" x2="1671.0" y2="1245.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="1671.0" y1="1245.0" x2="1674.0" y2="1245.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1065.0" x2="2017.0" y2="1065.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1065.0" x2="2069.8" y2="1065.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1065.0" x2="2072.8" y2="1065.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1085.0" x2="2017.0" y2="1085.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1085.0" x2="2069.8" y2="1085.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1085.0" x2="2072.8" y2="1085.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1105.0" x2="2017.0" y2="1105.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1105.0" x2="2069.8" y2="1105.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1105.0" x2="2072.8" y2="1105.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1125.0" x2="2017.0" y2="1125.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1125.0" x2="2069.8" y2="1125.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1125.0" x2="2072.8" y2="1125.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1145.0" x2="2017.0" y2="1145.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1145.0" x2="2069.8" y2="1145.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1145.0" x2="2072.8" y2="1145.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1165.0" x2="2017.0" y2="1165.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1165.0" x2="2069.8" y2="1165.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1165.0" x2="2072.8" y2="1165.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1185.0" x2="2017.0" y2="1185.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1185.0" x2="2069.8" y2="1185.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1185.0" x2="2072.8" y2="1185.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1205.0" x2="2017.0" y2="1205.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1205.0" x2="2069.8" y2="1205.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1205.0" x2="2072.8" y2="1205.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1225.0" x2="2017.0" y2="1225.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1225.0" x2="2069.8" y2="1225.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1225.0" x2="2072.8" y2="1225.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1245.0" x2="2017.0" y2="1245.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1245.0" x2="2069.8" y2="1245.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1245.0" x2="2072.8" y2="1245.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1265.0" x2="2017.0" y2="1265.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1265.0" x2="2069.8" y2="1265.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1265.0" x2="2072.8" y2="1265.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1285.0" x2="2017.0" y2="1285.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1285.0" x2="2069.8" y2="1285.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1285.0" x2="2072.8" y2="1285.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1305.0" x2="2017.0" y2="1305.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1305.0" x2="2069.8" y2="1305.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1305.0" x2="2072.8" y2="1305.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1325.0" x2="2017.0" y2="1325.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1325.0" x2="2069.8" y2="1325.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1325.0" x2="2072.8" y2="1325.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1345.0" x2="2017.0" y2="1345.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1345.0" x2="2069.8" y2="1345.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1345.0" x2="2072.8" y2="1345.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1365.0" x2="2017.0" y2="1365.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1365.0" x2="2069.8" y2="1365.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1365.0" x2="2072.8" y2="1365.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1385.0" x2="2017.0" y2="1385.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1385.0" x2="2069.8" y2="1385.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1385.0" x2="2072.8" y2="1385.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1405.0" x2="2017.0" y2="1405.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1405.0" x2="2069.8" y2="1405.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1405.0" x2="2072.8" y2="1405.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1425.0" x2="2017.0" y2="1425.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1425.0" x2="2069.8" y2="1425.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1425.0" x2="2072.8" y2="1425.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1445.0" x2="2017.0" y2="1445.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1445.0" x2="2069.8" y2="1445.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1445.0" x2="2072.8" y2="1445.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1465.0" x2="2017.0" y2="1465.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1465.0" x2="2069.8" y2="1465.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1465.0" x2="2072.8" y2="1465.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1485.0" x2="2017.0" y2="1485.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1485.0" x2="2069.8" y2="1485.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1485.0" x2="2072.8" y2="1485.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1505.0" x2="2017.0" y2="1505.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1505.0" x2="2069.8" y2="1505.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1505.0" x2="2072.8" y2="1505.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1525.0" x2="2017.0" y2="1525.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1525.0" x2="2069.8" y2="1525.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1525.0" x2="2072.8" y2="1525.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1545.0" x2="2017.0" y2="1545.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1545.0" x2="2069.8" y2="1545.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1545.0" x2="2072.8" y2="1545.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1565.0" x2="2017.0" y2="1565.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1565.0" x2="2069.8" y2="1565.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1565.0" x2="2072.8" y2="1565.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2014.0" y1="1585.0" x2="2017.0" y2="1585.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2017.0" y1="1585.0" x2="2069.8" y2="1585.0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="2069.8" y1="1585.0" x2="2072.8" y2="1585.0" stroke="#1e7b34" stroke-width="1.3"/>
+<g transform="translate(1449.00,1105.00)">
+<line x1="-100" y1="-60" x2="-80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="60" x2="80" y2="60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="112" y2="-40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-48" x2="112" y2="-32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-45" x2="115" y2="-35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-42" x2="118" y2="-38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-28" x2="112" y2="-12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-25" x2="115" y2="-15" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-22" x2="118" y2="-18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-8" x2="112" y2="8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="12" x2="112" y2="28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="15" x2="115" y2="25" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="18" x2="118" y2="22" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="32" x2="112" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="60" x2="112" y2="60" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="52" x2="112" y2="68" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="55" x2="115" y2="65" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="58" x2="118" y2="62" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-60" x2="-103" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="141" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-80" y="-80" width="160" height="150" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-75" y="-58" font-size="8" text-anchor="start" fill="#222222">PAD</text>
+<text x="75" y="-58" font-size="8" text-anchor="end" fill="#222222">Y</text>
+<text x="75" y="-38" font-size="8" text-anchor="end" fill="#222222">PU</text>
+<text x="75" y="-18" font-size="8" text-anchor="end" fill="#222222">PD</text>
+<text x="75" y="2" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="75" y="22" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="75" y="42" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="75" y="62" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-32" y="-39.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__in_s</text>
+<text x="-24" y="-19.6" font-size="6.4" text-anchor="start" fill="#222222">(Schmitt input)</text>
+<text x="0" y="-94" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">clk_pad</text>
+<text x="0" y="-83" font-size="9" text-anchor="middle" fill="#8e3b00">pad_in_s</text>
+<text x="121" y="3" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="128" y="23" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="121" y="43" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(1449.00,1521.00)">
+<line x1="-100" y1="-60" x2="-80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="60" x2="80" y2="60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="112" y2="-40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-48" x2="112" y2="-32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-45" x2="115" y2="-35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-42" x2="118" y2="-38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-28" x2="112" y2="-12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-25" x2="115" y2="-15" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-22" x2="118" y2="-18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-8" x2="112" y2="8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="12" x2="112" y2="28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="15" x2="115" y2="25" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="18" x2="118" y2="22" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="32" x2="112" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="60" x2="112" y2="60" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="52" x2="112" y2="68" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="55" x2="115" y2="65" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="58" x2="118" y2="62" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-60" x2="-103" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="141" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-80" y="-80" width="160" height="150" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-75" y="-58" font-size="8" text-anchor="start" fill="#222222">PAD</text>
+<text x="75" y="-58" font-size="8" text-anchor="end" fill="#222222">Y</text>
+<text x="75" y="-38" font-size="8" text-anchor="end" fill="#222222">PU</text>
+<text x="75" y="-18" font-size="8" text-anchor="end" fill="#222222">PD</text>
+<text x="75" y="2" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="75" y="22" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="75" y="42" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="75" y="62" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-32" y="-39.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__in_c</text>
+<text x="-19.2" y="-19.6" font-size="6.4" text-anchor="start" fill="#222222">(CMOS input)</text>
+<text x="0" y="-94" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">rst_n_pad</text>
+<text x="0" y="-83" font-size="9" text-anchor="middle" fill="#8e3b00">pad_in_c</text>
+<text x="121" y="3" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="128" y="23" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="121" y="43" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(1449.00,1313.00)">
+<line x1="-100" y1="-60" x2="-80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="60" x2="80" y2="60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="112" y2="-40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-48" x2="112" y2="-32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-45" x2="115" y2="-35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-42" x2="118" y2="-38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-28" x2="112" y2="-12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-25" x2="115" y2="-15" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-22" x2="118" y2="-18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-8" x2="112" y2="8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="12" x2="112" y2="28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="15" x2="115" y2="25" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="18" x2="118" y2="22" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="32" x2="112" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="60" x2="112" y2="60" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="52" x2="112" y2="68" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="55" x2="115" y2="65" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="58" x2="118" y2="62" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-60" x2="-103" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="141" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-80" y="-80" width="160" height="150" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-75" y="-58" font-size="8" text-anchor="start" fill="#222222">PAD</text>
+<text x="75" y="-58" font-size="8" text-anchor="end" fill="#222222">Y</text>
+<text x="75" y="-38" font-size="8" text-anchor="end" fill="#222222">PU</text>
+<text x="75" y="-18" font-size="8" text-anchor="end" fill="#222222">PD</text>
+<text x="75" y="2" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="75" y="22" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="75" y="42" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="75" y="62" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-32" y="-39.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__in_c</text>
+<text x="-19.2" y="-19.6" font-size="6.4" text-anchor="start" fill="#222222">(CMOS input)</text>
+<text x="0" y="-94" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">inputs[0].pad</text>
+<text x="0" y="-83" font-size="9" text-anchor="middle" fill="#8e3b00">pad_in_c</text>
+<text x="121" y="3" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="128" y="23" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="121" y="43" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(1449.00,1729.00)">
+<line x1="-100" y1="-60" x2="-80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="60" x2="80" y2="60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="112" y2="-40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-48" x2="112" y2="-32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-28" x2="112" y2="-12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-25" x2="115" y2="-15" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-22" x2="118" y2="-18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-8" x2="112" y2="8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="12" x2="112" y2="28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="15" x2="115" y2="25" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="18" x2="118" y2="22" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="32" x2="112" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="60" x2="112" y2="60" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="52" x2="112" y2="68" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="55" x2="115" y2="65" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="58" x2="118" y2="62" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-60" x2="-103" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="141" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-80" y="-80" width="160" height="150" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-75" y="-58" font-size="8" text-anchor="start" fill="#222222">PAD</text>
+<text x="75" y="-58" font-size="8" text-anchor="end" fill="#222222">Y</text>
+<text x="75" y="-38" font-size="8" text-anchor="end" fill="#222222">PU</text>
+<text x="75" y="-18" font-size="8" text-anchor="end" fill="#222222">PD</text>
+<text x="75" y="2" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="75" y="22" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="75" y="42" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="75" y="62" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-32" y="-39.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__in_c</text>
+<text x="-19.2" y="-19.6" font-size="6.4" text-anchor="start" fill="#222222">(CMOS input)</text>
+<text x="0" y="-94" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">inputs[1].pad</text>
+<text x="0" y="-83" font-size="9" text-anchor="middle" fill="#8e3b00">pad_in_c</text>
+<text x="121" y="-37" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+<text x="121" y="3" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="128" y="23" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="121" y="43" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(2593.00,145.00)">
+<line x1="-100" y1="-60" x2="-80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-40" x2="-80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-20" x2="-80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="0" x2="-80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="20" x2="-80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="40" x2="-80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="60" x2="-80" y2="60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-40" x2="-112" y2="-40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="-32" x2="-112" y2="-48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-20" x2="-112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="-12" x2="-112" y2="-28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="0" x2="-112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="8" x2="-112" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="5" x2="-115" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="2" x2="-118" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="20" x2="-112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="28" x2="-112" y2="12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="25" x2="-115" y2="15" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="22" x2="-118" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="40" x2="-112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="48" x2="-112" y2="32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="45" x2="-115" y2="35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="42" x2="-118" y2="38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="60" x2="-112" y2="60" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="68" x2="-112" y2="52" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="65" x2="-115" y2="55" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="62" x2="-118" y2="58" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-28" x2="112" y2="-12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-8" x2="112" y2="8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-5" x2="115" y2="5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-2" x2="118" y2="2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="12" x2="112" y2="28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="32" x2="112" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="35" x2="115" y2="45" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="38" x2="118" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-60" x2="-137" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="141" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="141" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="141" y1="-40" x2="149" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-80" y="-80" width="160" height="150" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-75" y="-58" font-size="8" text-anchor="start" fill="#222222">A</text>
+<text x="-75" y="-38" font-size="8" text-anchor="start" fill="#222222">OE</text>
+<text x="-75" y="-18" font-size="8" text-anchor="start" fill="#222222">SL</text>
+<text x="-75" y="2" font-size="8" text-anchor="start" fill="#222222">CS</text>
+<text x="-75" y="22" font-size="8" text-anchor="start" fill="#222222">IE</text>
+<text x="-75" y="42" font-size="8" text-anchor="start" fill="#222222">PU</text>
+<text x="-75" y="62" font-size="8" text-anchor="start" fill="#222222">PD</text>
+<text x="75" y="-58" font-size="8" text-anchor="end" fill="#222222">PAD</text>
+<text x="75" y="-38" font-size="8" text-anchor="end" fill="#222222">Y</text>
+<text x="75" y="-18" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="75" y="2" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="75" y="22" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="75" y="42" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-35.2" y="-39.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__bi_24t</text>
+<text x="-25.6" y="-19.6" font-size="6.4" text-anchor="start" fill="#222222">(used as output)</text>
+<text x="0" y="-94" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">bidir[0].pad</text>
+<text x="0" y="-83" font-size="9" text-anchor="middle" fill="#8e3b00">pad_bi_out</text>
+<text x="-121" y="-37" font-size="7" text-anchor="end" fill="#7d3c98">VDD</text>
+<text x="-121" y="-17" font-size="7" text-anchor="end" fill="#7d3c98">VDD</text>
+<text x="121" y="-17" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="128" y="3" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="121" y="23" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+<text x="151" y="-37" font-size="7" text-anchor="start" fill="#1e7b34">bidir0_y (n.c.)</text>
+</g>
+<g transform="translate(2593.00,353.00)">
+<line x1="-100" y1="-60" x2="-80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-40" x2="-80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-20" x2="-80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="0" x2="-80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="20" x2="-80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="40" x2="-80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="60" x2="-80" y2="60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-40" x2="-112" y2="-40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="-32" x2="-112" y2="-48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-20" x2="-112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="-12" x2="-112" y2="-28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="0" x2="-112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="8" x2="-112" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="5" x2="-115" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="2" x2="-118" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="20" x2="-112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="28" x2="-112" y2="12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="25" x2="-115" y2="15" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="22" x2="-118" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="40" x2="-112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="48" x2="-112" y2="32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="45" x2="-115" y2="35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="42" x2="-118" y2="38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="60" x2="-112" y2="60" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="68" x2="-112" y2="52" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="65" x2="-115" y2="55" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="62" x2="-118" y2="58" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-28" x2="112" y2="-12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-8" x2="112" y2="8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-5" x2="115" y2="5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-2" x2="118" y2="2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="12" x2="112" y2="28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="32" x2="112" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="35" x2="115" y2="45" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="38" x2="118" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-60" x2="-137" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="141" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="141" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="141" y1="-40" x2="149" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-80" y="-80" width="160" height="150" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-75" y="-58" font-size="8" text-anchor="start" fill="#222222">A</text>
+<text x="-75" y="-38" font-size="8" text-anchor="start" fill="#222222">OE</text>
+<text x="-75" y="-18" font-size="8" text-anchor="start" fill="#222222">SL</text>
+<text x="-75" y="2" font-size="8" text-anchor="start" fill="#222222">CS</text>
+<text x="-75" y="22" font-size="8" text-anchor="start" fill="#222222">IE</text>
+<text x="-75" y="42" font-size="8" text-anchor="start" fill="#222222">PU</text>
+<text x="-75" y="62" font-size="8" text-anchor="start" fill="#222222">PD</text>
+<text x="75" y="-58" font-size="8" text-anchor="end" fill="#222222">PAD</text>
+<text x="75" y="-38" font-size="8" text-anchor="end" fill="#222222">Y</text>
+<text x="75" y="-18" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="75" y="2" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="75" y="22" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="75" y="42" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-35.2" y="-39.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__bi_24t</text>
+<text x="-25.6" y="-19.6" font-size="6.4" text-anchor="start" fill="#222222">(used as output)</text>
+<text x="0" y="-94" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">bidir[1].pad</text>
+<text x="0" y="-83" font-size="9" text-anchor="middle" fill="#8e3b00">pad_bi_out</text>
+<text x="-121" y="-37" font-size="7" text-anchor="end" fill="#7d3c98">VDD</text>
+<text x="-121" y="-17" font-size="7" text-anchor="end" fill="#7d3c98">VDD</text>
+<text x="121" y="-17" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="128" y="3" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="121" y="23" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+<text x="151" y="-37" font-size="7" text-anchor="start" fill="#1e7b34">bidir1_y (n.c.)</text>
+</g>
+<g transform="translate(2593.00,561.00)">
+<line x1="-100" y1="-60" x2="-80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-40" x2="-80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-20" x2="-80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="0" x2="-80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="20" x2="-80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="40" x2="-80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="60" x2="-80" y2="60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-40" x2="-112" y2="-40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="-32" x2="-112" y2="-48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-20" x2="-112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="-12" x2="-112" y2="-28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="0" x2="-112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="8" x2="-112" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="5" x2="-115" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="2" x2="-118" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="20" x2="-112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="28" x2="-112" y2="12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="25" x2="-115" y2="15" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="22" x2="-118" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="40" x2="-112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="48" x2="-112" y2="32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="45" x2="-115" y2="35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="42" x2="-118" y2="38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="60" x2="-112" y2="60" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="68" x2="-112" y2="52" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="65" x2="-115" y2="55" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="62" x2="-118" y2="58" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-28" x2="112" y2="-12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-8" x2="112" y2="8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-5" x2="115" y2="5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-2" x2="118" y2="2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="12" x2="112" y2="28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="32" x2="112" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="35" x2="115" y2="45" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="38" x2="118" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-60" x2="-137" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="141" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="141" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="141" y1="-40" x2="149" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-80" y="-80" width="160" height="150" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-75" y="-58" font-size="8" text-anchor="start" fill="#222222">A</text>
+<text x="-75" y="-38" font-size="8" text-anchor="start" fill="#222222">OE</text>
+<text x="-75" y="-18" font-size="8" text-anchor="start" fill="#222222">SL</text>
+<text x="-75" y="2" font-size="8" text-anchor="start" fill="#222222">CS</text>
+<text x="-75" y="22" font-size="8" text-anchor="start" fill="#222222">IE</text>
+<text x="-75" y="42" font-size="8" text-anchor="start" fill="#222222">PU</text>
+<text x="-75" y="62" font-size="8" text-anchor="start" fill="#222222">PD</text>
+<text x="75" y="-58" font-size="8" text-anchor="end" fill="#222222">PAD</text>
+<text x="75" y="-38" font-size="8" text-anchor="end" fill="#222222">Y</text>
+<text x="75" y="-18" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="75" y="2" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="75" y="22" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="75" y="42" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-35.2" y="-39.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__bi_24t</text>
+<text x="-25.6" y="-19.6" font-size="6.4" text-anchor="start" fill="#222222">(used as output)</text>
+<text x="0" y="-94" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">bidir[2].pad</text>
+<text x="0" y="-83" font-size="9" text-anchor="middle" fill="#8e3b00">pad_bi_out</text>
+<text x="-121" y="-37" font-size="7" text-anchor="end" fill="#7d3c98">VDD</text>
+<text x="-121" y="-17" font-size="7" text-anchor="end" fill="#7d3c98">VDD</text>
+<text x="121" y="-17" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="128" y="3" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="121" y="23" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+<text x="151" y="-37" font-size="7" text-anchor="start" fill="#1e7b34">bidir2_y (n.c.)</text>
+</g>
+<g transform="translate(2593.00,769.00)">
+<line x1="-100" y1="-60" x2="-80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-40" x2="-80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-20" x2="-80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="0" x2="-80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="20" x2="-80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="40" x2="-80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="60" x2="-80" y2="60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-40" x2="-112" y2="-40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="-32" x2="-112" y2="-48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-20" x2="-112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="-12" x2="-112" y2="-28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="0" x2="-112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="8" x2="-112" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="5" x2="-115" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="2" x2="-118" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="20" x2="-112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="28" x2="-112" y2="12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="25" x2="-115" y2="15" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="22" x2="-118" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="40" x2="-112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="48" x2="-112" y2="32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="45" x2="-115" y2="35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="42" x2="-118" y2="38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="60" x2="-112" y2="60" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="68" x2="-112" y2="52" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="65" x2="-115" y2="55" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="62" x2="-118" y2="58" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-28" x2="112" y2="-12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-8" x2="112" y2="8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-5" x2="115" y2="5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-2" x2="118" y2="2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="12" x2="112" y2="28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="32" x2="112" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="35" x2="115" y2="45" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="38" x2="118" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-60" x2="-137" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="141" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="141" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="141" y1="-40" x2="149" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-80" y="-80" width="160" height="150" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-75" y="-58" font-size="8" text-anchor="start" fill="#222222">A</text>
+<text x="-75" y="-38" font-size="8" text-anchor="start" fill="#222222">OE</text>
+<text x="-75" y="-18" font-size="8" text-anchor="start" fill="#222222">SL</text>
+<text x="-75" y="2" font-size="8" text-anchor="start" fill="#222222">CS</text>
+<text x="-75" y="22" font-size="8" text-anchor="start" fill="#222222">IE</text>
+<text x="-75" y="42" font-size="8" text-anchor="start" fill="#222222">PU</text>
+<text x="-75" y="62" font-size="8" text-anchor="start" fill="#222222">PD</text>
+<text x="75" y="-58" font-size="8" text-anchor="end" fill="#222222">PAD</text>
+<text x="75" y="-38" font-size="8" text-anchor="end" fill="#222222">Y</text>
+<text x="75" y="-18" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="75" y="2" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="75" y="22" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="75" y="42" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-35.2" y="-39.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__bi_24t</text>
+<text x="-25.6" y="-19.6" font-size="6.4" text-anchor="start" fill="#222222">(used as output)</text>
+<text x="0" y="-94" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">bidir[3].pad</text>
+<text x="0" y="-83" font-size="9" text-anchor="middle" fill="#8e3b00">pad_bi_out</text>
+<text x="-121" y="-37" font-size="7" text-anchor="end" fill="#7d3c98">VDD</text>
+<text x="-121" y="-17" font-size="7" text-anchor="end" fill="#7d3c98">VDD</text>
+<text x="121" y="-17" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="128" y="3" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="121" y="23" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+<text x="151" y="-37" font-size="7" text-anchor="start" fill="#1e7b34">bidir3_y (n.c.)</text>
+</g>
+<g transform="translate(2593.00,977.00)">
+<line x1="-100" y1="-60" x2="-80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-40" x2="-80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-20" x2="-80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="0" x2="-80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="20" x2="-80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="40" x2="-80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="60" x2="-80" y2="60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-40" x2="-112" y2="-40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="-32" x2="-112" y2="-48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-20" x2="-112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="-12" x2="-112" y2="-28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="0" x2="-112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="8" x2="-112" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="5" x2="-115" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="2" x2="-118" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="20" x2="-112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="28" x2="-112" y2="12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="25" x2="-115" y2="15" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="22" x2="-118" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="40" x2="-112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="48" x2="-112" y2="32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="45" x2="-115" y2="35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="42" x2="-118" y2="38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="60" x2="-112" y2="60" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-112" y1="68" x2="-112" y2="52" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-115" y1="65" x2="-115" y2="55" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-118" y1="62" x2="-118" y2="58" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-20" x2="112" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-28" x2="112" y2="-12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="0" x2="112" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-8" x2="112" y2="8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-5" x2="115" y2="5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-2" x2="118" y2="2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="20" x2="112" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="12" x2="112" y2="28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="40" x2="112" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="32" x2="112" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="35" x2="115" y2="45" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="38" x2="118" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-60" x2="-137" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="141" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="141" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="141" y1="-40" x2="149" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-80" y="-80" width="160" height="150" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-75" y="-58" font-size="8" text-anchor="start" fill="#222222">A</text>
+<text x="-75" y="-38" font-size="8" text-anchor="start" fill="#222222">OE</text>
+<text x="-75" y="-18" font-size="8" text-anchor="start" fill="#222222">SL</text>
+<text x="-75" y="2" font-size="8" text-anchor="start" fill="#222222">CS</text>
+<text x="-75" y="22" font-size="8" text-anchor="start" fill="#222222">IE</text>
+<text x="-75" y="42" font-size="8" text-anchor="start" fill="#222222">PU</text>
+<text x="-75" y="62" font-size="8" text-anchor="start" fill="#222222">PD</text>
+<text x="75" y="-58" font-size="8" text-anchor="end" fill="#222222">PAD</text>
+<text x="75" y="-38" font-size="8" text-anchor="end" fill="#222222">Y</text>
+<text x="75" y="-18" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="75" y="2" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="75" y="22" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="75" y="42" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-35.2" y="-39.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__bi_24t</text>
+<text x="-25.6" y="-19.6" font-size="6.4" text-anchor="start" fill="#222222">(used as output)</text>
+<text x="0" y="-94" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">bidir[4].pad</text>
+<text x="0" y="-83" font-size="9" text-anchor="middle" fill="#8e3b00">pad_bi_out</text>
+<text x="-121" y="-37" font-size="7" text-anchor="end" fill="#7d3c98">VDD</text>
+<text x="-121" y="-17" font-size="7" text-anchor="end" fill="#7d3c98">VDD</text>
+<text x="121" y="-17" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="128" y="3" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="121" y="23" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+<text x="151" y="-37" font-size="7" text-anchor="start" fill="#1e7b34">bidir4_y (n.c.)</text>
+</g>
+<g transform="translate(2214.67,1814.00)">
+<line x1="-110" y1="-60" x2="-90" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-110" y1="-40" x2="-90" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-110" y1="-20" x2="-90" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-110" y1="0" x2="-90" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-110" y1="20" x2="-90" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-110" y1="40" x2="-90" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-110" y1="60" x2="-90" y2="60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-60" x2="90" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-40" x2="90" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-20" x2="90" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="0" x2="90" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="20" x2="90" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="40" x2="90" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-110" y1="-20" x2="-122" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-122" y1="-12" x2="-122" y2="-28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-110" y1="0" x2="-122" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-122" y1="8" x2="-122" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-125" y1="5" x2="-125" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-128" y1="2" x2="-128" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-110" y1="20" x2="-122" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-122" y1="28" x2="-122" y2="12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-125" y1="25" x2="-125" y2="15" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-128" y1="22" x2="-128" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-110" y1="40" x2="-122" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-122" y1="48" x2="-122" y2="32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-125" y1="45" x2="-125" y2="35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-128" y1="42" x2="-128" y2="38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-110" y1="60" x2="-122" y2="60" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-122" y1="68" x2="-122" y2="52" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="-20" x2="122" y2="-20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="-28" x2="122" y2="-12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="0" x2="122" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="-8" x2="122" y2="8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="125" y1="-5" x2="125" y2="5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="128" y1="-2" x2="128" y2="2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="20" x2="122" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="12" x2="122" y2="28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="40" x2="122" y2="40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="32" x2="122" y2="48" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="125" y1="35" x2="125" y2="45" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="128" y1="38" x2="128" y2="42" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-110" y1="-60" x2="-147" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-110" y1="-40" x2="-147" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="110" y1="-60" x2="151" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="110" y1="-40" x2="151" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="151" y1="-40" x2="159" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-90" y="-80" width="180" height="150" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-85" y="-58" font-size="8" text-anchor="start" fill="#222222">A</text>
+<text x="-85" y="-38" font-size="8" text-anchor="start" fill="#222222">OE</text>
+<text x="-85" y="-18" font-size="8" text-anchor="start" fill="#222222">SL</text>
+<text x="-85" y="2" font-size="8" text-anchor="start" fill="#222222">CS</text>
+<text x="-85" y="22" font-size="8" text-anchor="start" fill="#222222">IE</text>
+<text x="-85" y="42" font-size="8" text-anchor="start" fill="#222222">PU</text>
+<text x="-85" y="62" font-size="8" text-anchor="start" fill="#222222">PD</text>
+<text x="85" y="-58" font-size="8" text-anchor="end" fill="#222222">PAD</text>
+<text x="85" y="-38" font-size="8" text-anchor="end" fill="#222222">Y</text>
+<text x="85" y="-18" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="85" y="2" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="85" y="22" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="85" y="42" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-35.2" y="-39.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__bi_24t</text>
+<text x="-44.8" y="-19.6" font-size="6.4" text-anchor="start" fill="#222222">bidir[5] = SDO: driven while</text>
+<text x="-43.2" y="0.4" font-size="6.4" text-anchor="start" fill="#222222">CS_N is low, else pull-down</text>
+<text x="0" y="-94" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">bidir[5].pad</text>
+<text x="0" y="-83" font-size="9" text-anchor="middle" fill="#8e3b00">pad_bi_sdo</text>
+<text x="-131" y="-17" font-size="7" text-anchor="end" fill="#7d3c98">VDD</text>
+<text x="-131" y="63" font-size="7" text-anchor="end" fill="#7d3c98">VDD</text>
+<text x="131" y="-17" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="138" y="3" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="131" y="23" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+<text x="161" y="-37" font-size="7" text-anchor="start" fill="#1e7b34">bidir5_y (n.c.)</text>
+</g>
+<g transform="translate(1827.00,1794.00)">
+<line x1="-90" y1="-20" x2="-70" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="90" y1="-20" x2="70" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="90" y1="0" x2="70" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="90" y1="20" x2="70" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="90" y1="0" x2="102" y2="0" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="102" y1="-8" x2="102" y2="8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="90" y1="20" x2="102" y2="20" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="102" y1="12" x2="102" y2="28" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="105" y1="15" x2="105" y2="25" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="108" y1="18" x2="108" y2="22" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-90" y1="-20" x2="-93" y2="-20" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="90" y1="-20" x2="127" y2="-20" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-70" y="-40" width="140" height="70" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-65" y="-18" font-size="8" text-anchor="start" fill="#222222">A</text>
+<text x="65" y="-18" font-size="8" text-anchor="end" fill="#222222">Y</text>
+<text x="65" y="2" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="65" y="22" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-19.2" y="0.4" font-size="6.4" text-anchor="start" fill="#222222">std-cell INV</text>
+<text x="-25.6" y="20.4" font-size="6.4" text-anchor="start" fill="#222222">(sdo_oe = ~cs_n)</text>
+<text x="0" y="-54" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">i_oeinv</text>
+<text x="0" y="-43" font-size="9" text-anchor="middle" fill="#8e3b00">inv_std2</text>
+<text x="111" y="3" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(2173.00,904.00)">
+<line x1="-110" y1="-30" x2="-90" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-30" x2="90" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-10" x2="90" y2="-10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="10" x2="90" y2="10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="30" x2="90" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-30" x2="122" y2="-30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="-38" x2="122" y2="-22" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="-10" x2="122" y2="-10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="-18" x2="122" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="125" y1="-15" x2="125" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="128" y1="-12" x2="128" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="10" x2="122" y2="10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="2" x2="122" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="30" x2="122" y2="30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="22" x2="122" y2="38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="125" y1="25" x2="125" y2="35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="128" y1="28" x2="128" y2="32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-110" y1="-30" x2="-113" y2="-30" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-90" y="-50" width="180" height="90" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-85" y="-28" font-size="8" text-anchor="start" fill="#222222">ASIG5V</text>
+<text x="85" y="-28" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="85" y="-8" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="85" y="12" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="85" y="32" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-38.4" y="-9.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__asig_5p0</text>
+<text x="-28.8" y="10.4" font-size="6.4" text-anchor="start" fill="#222222">(analog, ESD only)</text>
+<text x="0" y="-64" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">analog[0].pad</text>
+<text x="0" y="-53" font-size="9" text-anchor="middle" fill="#8e3b00">pad_asig</text>
+<text x="131" y="-27" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="138" y="-7" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="131" y="13" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(2569.00,1155.00)">
+<line x1="-110" y1="-30" x2="-90" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-30" x2="90" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-10" x2="90" y2="-10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="10" x2="90" y2="10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="30" x2="90" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-30" x2="122" y2="-30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="-38" x2="122" y2="-22" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="-10" x2="122" y2="-10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="-18" x2="122" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="125" y1="-15" x2="125" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="128" y1="-12" x2="128" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="10" x2="122" y2="10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="2" x2="122" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="30" x2="122" y2="30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="22" x2="122" y2="38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="125" y1="25" x2="125" y2="35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="128" y1="28" x2="128" y2="32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-110" y1="-30" x2="-113" y2="-30" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-90" y="-50" width="180" height="90" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-85" y="-28" font-size="8" text-anchor="start" fill="#222222">ASIG5V</text>
+<text x="85" y="-28" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="85" y="-8" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="85" y="12" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="85" y="32" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-38.4" y="-9.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__asig_5p0</text>
+<text x="-28.8" y="10.4" font-size="6.4" text-anchor="start" fill="#222222">(analog, ESD only)</text>
+<text x="0" y="-64" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">analog[1].pad</text>
+<text x="0" y="-53" font-size="9" text-anchor="middle" fill="#8e3b00">pad_asig</text>
+<text x="131" y="-27" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="138" y="-7" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="131" y="13" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(2569.00,1308.00)">
+<line x1="-110" y1="-30" x2="-90" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-30" x2="90" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-10" x2="90" y2="-10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="10" x2="90" y2="10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="30" x2="90" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-30" x2="122" y2="-30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="-38" x2="122" y2="-22" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="-10" x2="122" y2="-10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="-18" x2="122" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="125" y1="-15" x2="125" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="128" y1="-12" x2="128" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="10" x2="122" y2="10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="2" x2="122" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="30" x2="122" y2="30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="22" x2="122" y2="38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="125" y1="25" x2="125" y2="35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="128" y1="28" x2="128" y2="32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-110" y1="-30" x2="-113" y2="-30" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-90" y="-50" width="180" height="90" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-85" y="-28" font-size="8" text-anchor="start" fill="#222222">ASIG5V</text>
+<text x="85" y="-28" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="85" y="-8" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="85" y="12" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="85" y="32" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-38.4" y="-9.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__asig_5p0</text>
+<text x="-28.8" y="10.4" font-size="6.4" text-anchor="start" fill="#222222">(analog, ESD only)</text>
+<text x="0" y="-64" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">analog[2].pad</text>
+<text x="0" y="-53" font-size="9" text-anchor="middle" fill="#8e3b00">pad_asig</text>
+<text x="131" y="-27" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="138" y="-7" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="131" y="13" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(958.00,115.00)">
+<line x1="-110" y1="-30" x2="-90" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-30" x2="90" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-10" x2="90" y2="-10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="10" x2="90" y2="10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="30" x2="90" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="110" y1="-30" x2="122" y2="-30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="-38" x2="122" y2="-22" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="-10" x2="122" y2="-10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="-18" x2="122" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="125" y1="-15" x2="125" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="128" y1="-12" x2="128" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="10" x2="122" y2="10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="2" x2="122" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="110" y1="30" x2="122" y2="30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="122" y1="22" x2="122" y2="38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="125" y1="25" x2="125" y2="35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="128" y1="28" x2="128" y2="32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-110" y1="-30" x2="-113" y2="-30" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-90" y="-50" width="180" height="90" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-85" y="-28" font-size="8" text-anchor="start" fill="#222222">ASIG5V</text>
+<text x="85" y="-28" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="85" y="-8" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="85" y="12" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="85" y="32" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-38.4" y="-9.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__asig_5p0</text>
+<text x="-28.8" y="10.4" font-size="6.4" text-anchor="start" fill="#222222">(analog, ESD only)</text>
+<text x="0" y="-64" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">nc[28:0].pad</text>
+<text x="0" y="-53" font-size="9" text-anchor="middle" fill="#8e3b00">pad_asig</text>
+<text x="131" y="-27" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="138" y="-7" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="131" y="13" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(2203.00,756.00)">
+<line x1="-140" y1="-30" x2="-120" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="140" y1="-30" x2="120" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="140" y1="-10" x2="120" y2="-10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="140" y1="10" x2="120" y2="10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="140" y1="-30" x2="152" y2="-30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="152" y1="-38" x2="152" y2="-22" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="140" y1="-10" x2="152" y2="-10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="152" y1="-18" x2="152" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="140" y1="10" x2="152" y2="10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="152" y1="2" x2="152" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="155" y1="5" x2="155" y2="15" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="158" y1="8" x2="158" y2="12" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-140" y1="-30" x2="-143" y2="-30" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-120" y="-50" width="240" height="90" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-115" y="-28" font-size="8" text-anchor="start" fill="#222222">RF</text>
+<text x="115" y="-28" font-size="8" text-anchor="end" fill="#222222">VDDA</text>
+<text x="115" y="-8" font-size="8" text-anchor="end" fill="#222222">VDDV</text>
+<text x="115" y="12" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-70.4" y="-9.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_gnss_io__afe_rf (project pad block)</text>
+<text x="-48" y="10.4" font-size="6.4" text-anchor="start" fill="#222222">VSS VDDA VSS RF VSS | VDDV VSS</text>
+<text x="-46.4" y="30.4" font-size="6.4" text-anchor="start" fill="#222222">VDDA, VDDV: own ring sections</text>
+<text x="0" y="-64" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">afe_rf_pad</text>
+<text x="0" y="-53" font-size="9" text-anchor="middle" fill="#8e3b00">pad_afe_rf</text>
+<text x="161" y="-27" font-size="7" text-anchor="start" fill="#7d3c98">VDDA</text>
+<text x="161" y="-7" font-size="7" text-anchor="start" fill="#7d3c98">VDDV</text>
+</g>
+<g transform="translate(123.00,115.00)">
+<line x1="100" y1="-30" x2="80" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-10" x2="80" y2="-10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="10" x2="80" y2="10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="30" x2="80" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-30" x2="112" y2="-30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-38" x2="112" y2="-22" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-10" x2="112" y2="-10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-18" x2="112" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-15" x2="115" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-12" x2="118" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="10" x2="112" y2="10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="2" x2="112" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="30" x2="112" y2="30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="22" x2="112" y2="38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="25" x2="115" y2="35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="28" x2="118" y2="32" stroke="#7d3c98" stroke-width="1.3"/>
+<rect x="-80" y="-50" width="160" height="90" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="75" y="-28" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="75" y="-8" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="75" y="12" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="75" y="32" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-36.8" y="-9.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__dvdd x4</text>
+<text x="-35.2" y="10.4" font-size="6.4" text-anchor="start" fill="#222222">I/O + core supply pads</text>
+<text x="-19.2" y="30.4" font-size="6.4" text-anchor="start" fill="#222222">(VDD = DVDD)</text>
+<text x="0" y="-64" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">dvdd_pads[2:0]+vdd_pads[0]</text>
+<text x="0" y="-53" font-size="9" text-anchor="middle" fill="#8e3b00">pad_dvdd</text>
+<text x="121" y="-27" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="128" y="-7" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="121" y="13" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(407.00,115.00)">
+<line x1="100" y1="-30" x2="80" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-10" x2="80" y2="-10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="10" x2="80" y2="10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="30" x2="80" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-30" x2="112" y2="-30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-38" x2="112" y2="-22" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-10" x2="112" y2="-10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-18" x2="112" y2="-2" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-15" x2="115" y2="-5" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-12" x2="118" y2="-8" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="10" x2="112" y2="10" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="2" x2="112" y2="18" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="30" x2="112" y2="30" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="22" x2="112" y2="38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="25" x2="115" y2="35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="28" x2="118" y2="32" stroke="#7d3c98" stroke-width="1.3"/>
+<rect x="-80" y="-50" width="160" height="90" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="75" y="-28" font-size="8" text-anchor="end" fill="#222222">DVDD</text>
+<text x="75" y="-8" font-size="8" text-anchor="end" fill="#222222">DVSS</text>
+<text x="75" y="12" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="75" y="32" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-36.8" y="-9.6" font-size="6.4" text-anchor="start" fill="#222222">gf180mcu_fd_io__dvss x4</text>
+<text x="-35.2" y="10.4" font-size="6.4" text-anchor="start" fill="#222222">I/O + core ground pads</text>
+<text x="-19.2" y="30.4" font-size="6.4" text-anchor="start" fill="#222222">(VSS = DVSS)</text>
+<text x="0" y="-64" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">dvss_pads[2:0]+vss_pads[0]</text>
+<text x="0" y="-53" font-size="9" text-anchor="middle" fill="#8e3b00">pad_dvss</text>
+<text x="121" y="-27" font-size="7" text-anchor="start" fill="#7d3c98">DVDD</text>
+<text x="128" y="-7" font-size="7" text-anchor="middle" fill="#7d3c98">DVSS</text>
+<text x="121" y="13" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(1827.00,1355.00)">
+<line x1="-150" y1="-290" x2="-130" y2="-290" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-150" y1="-270" x2="-130" y2="-270" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-150" y1="-250" x2="-130" y2="-250" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-150" y1="-230" x2="-130" y2="-230" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-150" y1="-210" x2="-130" y2="-210" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-150" y1="-190" x2="-130" y2="-190" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-150" y1="-170" x2="-130" y2="-170" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-150" y1="-150" x2="-130" y2="-150" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-150" y1="-130" x2="-130" y2="-130" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-150" y1="-110" x2="-130" y2="-110" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-290" x2="130" y2="-290" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-270" x2="130" y2="-270" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-250" x2="130" y2="-250" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-230" x2="130" y2="-230" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-210" x2="130" y2="-210" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-190" x2="130" y2="-190" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-170" x2="130" y2="-170" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-150" x2="130" y2="-150" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-130" x2="130" y2="-130" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-110" x2="130" y2="-110" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-90" x2="130" y2="-90" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-70" x2="130" y2="-70" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-50" x2="130" y2="-50" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-30" x2="130" y2="-30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="-10" x2="130" y2="-10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="10" x2="130" y2="10" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="30" x2="130" y2="30" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="50" x2="130" y2="50" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="70" x2="130" y2="70" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="90" x2="130" y2="90" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="110" x2="130" y2="110" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="130" x2="130" y2="130" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="150" x2="130" y2="150" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="170" x2="130" y2="170" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="190" x2="130" y2="190" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="210" x2="130" y2="210" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="230" x2="130" y2="230" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="250" x2="130" y2="250" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="270" x2="130" y2="270" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="290" x2="130" y2="290" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="150" y1="270" x2="162" y2="270" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="162" y1="262" x2="162" y2="278" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="150" y1="290" x2="162" y2="290" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="162" y1="282" x2="162" y2="298" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="165" y1="285" x2="165" y2="295" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="168" y1="288" x2="168" y2="292" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-150" y1="-290" x2="-153" y2="-290" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-150" y1="-270" x2="-153" y2="-270" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-150" y1="-250" x2="-153" y2="-250" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-150" y1="-230" x2="-153" y2="-230" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-150" y1="-210" x2="-153" y2="-210" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-150" y1="-190" x2="-153" y2="-190" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-150" y1="-170" x2="-153" y2="-170" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-150" y1="-150" x2="-153" y2="-150" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-150" y1="-130" x2="-153" y2="-130" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-150" y1="-110" x2="-153" y2="-110" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-290" x2="187" y2="-290" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-270" x2="187" y2="-270" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-250" x2="187" y2="-250" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-230" x2="187" y2="-230" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-210" x2="187" y2="-210" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-190" x2="187" y2="-190" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-170" x2="187" y2="-170" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-150" x2="187" y2="-150" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-130" x2="187" y2="-130" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-110" x2="187" y2="-110" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-90" x2="187" y2="-90" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-70" x2="187" y2="-70" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-50" x2="187" y2="-50" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-30" x2="187" y2="-30" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="-10" x2="187" y2="-10" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="10" x2="187" y2="10" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="30" x2="187" y2="30" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="50" x2="187" y2="50" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="70" x2="187" y2="70" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="90" x2="187" y2="90" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="110" x2="187" y2="110" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="130" x2="187" y2="130" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="150" x2="187" y2="150" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="170" x2="187" y2="170" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="190" x2="187" y2="190" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="210" x2="187" y2="210" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="230" x2="187" y2="230" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="150" y1="250" x2="187" y2="250" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-130" y="-310" width="260" height="610" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-125" y="-288" font-size="8" text-anchor="start" fill="#222222">SCLK</text>
+<text x="-125" y="-268" font-size="8" text-anchor="start" fill="#222222">SDI</text>
+<text x="-125" y="-248" font-size="8" text-anchor="start" fill="#222222">CS_N</text>
+<text x="-125" y="-228" font-size="8" text-anchor="start" fill="#222222">RST_N</text>
+<text x="-125" y="-208" font-size="8" text-anchor="start" fill="#222222">FS</text>
+<text x="-125" y="-188" font-size="8" text-anchor="start" fill="#222222">I_MAG</text>
+<text x="-125" y="-168" font-size="8" text-anchor="start" fill="#222222">Q_MAG</text>
+<text x="-125" y="-148" font-size="8" text-anchor="start" fill="#222222">CAL_OUT</text>
+<text x="-125" y="-128" font-size="8" text-anchor="start" fill="#222222">VC_HI</text>
+<text x="-125" y="-108" font-size="8" text-anchor="start" fill="#222222">VC_LO</text>
+<text x="125" y="-288" font-size="8" text-anchor="end" fill="#222222">IG1A</text>
+<text x="125" y="-268" font-size="8" text-anchor="end" fill="#222222">IG1B</text>
+<text x="125" y="-248" font-size="8" text-anchor="end" fill="#222222">IG2A</text>
+<text x="125" y="-228" font-size="8" text-anchor="end" fill="#222222">IG2B</text>
+<text x="125" y="-208" font-size="8" text-anchor="end" fill="#222222">IG3A</text>
+<text x="125" y="-188" font-size="8" text-anchor="end" fill="#222222">IG3B</text>
+<text x="125" y="-168" font-size="8" text-anchor="end" fill="#222222">B0</text>
+<text x="125" y="-148" font-size="8" text-anchor="end" fill="#222222">B1</text>
+<text x="125" y="-128" font-size="8" text-anchor="end" fill="#222222">AFC0</text>
+<text x="125" y="-108" font-size="8" text-anchor="end" fill="#222222">AFC1</text>
+<text x="125" y="-88" font-size="8" text-anchor="end" fill="#222222">AFC2</text>
+<text x="125" y="-68" font-size="8" text-anchor="end" fill="#222222">AFC3</text>
+<text x="125" y="-48" font-size="8" text-anchor="end" fill="#222222">AFC4</text>
+<text x="125" y="-28" font-size="8" text-anchor="end" fill="#222222">AFC5</text>
+<text x="125" y="-8" font-size="8" text-anchor="end" fill="#222222">AFC6</text>
+<text x="125" y="12" font-size="8" text-anchor="end" fill="#222222">AFC7</text>
+<text x="125" y="32" font-size="8" text-anchor="end" fill="#222222">ICP2</text>
+<text x="125" y="52" font-size="8" text-anchor="end" fill="#222222">RCT0</text>
+<text x="125" y="72" font-size="8" text-anchor="end" fill="#222222">RCT1</text>
+<text x="125" y="92" font-size="8" text-anchor="end" fill="#222222">RCT2</text>
+<text x="125" y="112" font-size="8" text-anchor="end" fill="#222222">RCT3</text>
+<text x="125" y="132" font-size="8" text-anchor="end" fill="#222222">CAL_EN</text>
+<text x="125" y="152" font-size="8" text-anchor="end" fill="#222222">CAL_CK</text>
+<text x="125" y="172" font-size="8" text-anchor="end" fill="#222222">CALT0</text>
+<text x="125" y="192" font-size="8" text-anchor="end" fill="#222222">CALT1</text>
+<text x="125" y="212" font-size="8" text-anchor="end" fill="#222222">CALT2</text>
+<text x="125" y="232" font-size="8" text-anchor="end" fill="#222222">CALT3</text>
+<text x="125" y="252" font-size="8" text-anchor="end" fill="#222222">SDO</text>
+<text x="125" y="272" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="125" y="292" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="-65.6" y="-269.6" font-size="6.4" text-anchor="start" fill="#222222">chip_core.sv: SPI + automatic adjustments</text>
+<text x="-36.8" y="-249.6" font-size="6.4" text-anchor="start" fill="#222222">(synthesized std cells)</text>
+<text x="-62.4" y="-229.6" font-size="6.4" text-anchor="start" fill="#222222">24-bit word, mode 0, latch on CS_N rise</text>
+<text x="-64" y="-209.6" font-size="6.4" text-anchor="start" fill="#222222">bits 21/22/23 = 1: RC / AGC / VCO manual</text>
+<text x="-46.4" y="-189.6" font-size="6.4" text-anchor="start" fill="#222222">reset 0x008000: all automatic</text>
+<text x="-59.2" y="-169.6" font-size="6.4" text-anchor="start" fill="#222222">AGC, VCO band / ICP2, RC calibration:</text>
+<text x="-48" y="-149.6" font-size="6.4" text-anchor="start" fill="#222222">one step per tick (16383 x FS)</text>
+<text x="-62.4" y="-129.6" font-size="6.4" text-anchor="start" fill="#222222">readback on SDO: values in use + status</text>
+<text x="0" y="-324" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">i_spi</text>
+<text x="0" y="-313" font-size="9" text-anchor="middle" fill="#8e3b00">spi_rtl</text>
+<text x="171" y="273" font-size="7" text-anchor="start" fill="#7d3c98">VDD</text>
+</g>
+<g transform="translate(2175.83,1305.00)">
+<line x1="-100" y1="-280" x2="-80" y2="-280" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-260" x2="-80" y2="-260" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-240" x2="-80" y2="-240" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-220" x2="-80" y2="-220" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-200" x2="-80" y2="-200" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-180" x2="-80" y2="-180" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-160" x2="-80" y2="-160" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-140" x2="-80" y2="-140" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-120" x2="-80" y2="-120" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-100" x2="-80" y2="-100" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-80" x2="-80" y2="-80" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-60" x2="-80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-40" x2="-80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="-20" x2="-80" y2="-20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="0" x2="-80" y2="0" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="20" x2="-80" y2="20" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="40" x2="-80" y2="40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="60" x2="-80" y2="60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="80" x2="-80" y2="80" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="100" x2="-80" y2="100" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="120" x2="-80" y2="120" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="140" x2="-80" y2="140" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="160" x2="-80" y2="160" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="180" x2="-80" y2="180" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="200" x2="-80" y2="200" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="220" x2="-80" y2="220" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="240" x2="-80" y2="240" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="260" x2="-80" y2="260" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="-100" y1="280" x2="-80" y2="280" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-280" x2="80" y2="-280" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-260" x2="80" y2="-260" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-240" x2="80" y2="-240" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-220" x2="80" y2="-220" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-200" x2="80" y2="-200" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-180" x2="80" y2="-180" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-160" x2="80" y2="-160" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-140" x2="80" y2="-140" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-120" x2="80" y2="-120" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-100" x2="80" y2="-100" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-80" x2="80" y2="-80" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="80" y2="-60" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="80" y2="-40" stroke="#1f3a93" stroke-width="1.3"/>
+<line x1="100" y1="-80" x2="112" y2="-80" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-88" x2="112" y2="-72" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-60" x2="112" y2="-60" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-68" x2="112" y2="-52" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="100" y1="-40" x2="112" y2="-40" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="112" y1="-48" x2="112" y2="-32" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="115" y1="-45" x2="115" y2="-35" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="118" y1="-42" x2="118" y2="-38" stroke="#7d3c98" stroke-width="1.3"/>
+<line x1="-100" y1="-280" x2="-103" y2="-280" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-260" x2="-103" y2="-260" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-240" x2="-103" y2="-240" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-220" x2="-103" y2="-220" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-200" x2="-103" y2="-200" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-180" x2="-103" y2="-180" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-160" x2="-103" y2="-160" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-140" x2="-103" y2="-140" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-120" x2="-103" y2="-120" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-100" x2="-103" y2="-100" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-80" x2="-103" y2="-80" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-60" x2="-103" y2="-60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-40" x2="-103" y2="-40" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="-20" x2="-103" y2="-20" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="0" x2="-103" y2="0" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="20" x2="-103" y2="20" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="40" x2="-103" y2="40" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="60" x2="-103" y2="60" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="80" x2="-103" y2="80" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="100" x2="-103" y2="100" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="120" x2="-103" y2="120" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="140" x2="-103" y2="140" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="160" x2="-103" y2="160" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="180" x2="-103" y2="180" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="200" x2="-103" y2="200" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="220" x2="-103" y2="220" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="240" x2="-103" y2="240" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="260" x2="-103" y2="260" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="-100" y1="280" x2="-103" y2="280" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-280" x2="141" y2="-280" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-260" x2="141" y2="-260" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-240" x2="141" y2="-240" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-220" x2="141" y2="-220" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-200" x2="141" y2="-200" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-180" x2="141" y2="-180" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-160" x2="141" y2="-160" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-140" x2="141" y2="-140" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-120" x2="141" y2="-120" stroke="#1e7b34" stroke-width="1.3"/>
+<line x1="100" y1="-100" x2="141" y2="-100" stroke="#1e7b34" stroke-width="1.3"/>
+<rect x="-80" y="-300" width="160" height="600" fill="#f4f7fc" stroke="#1f3a93" stroke-width="1.5"/>
+<text x="-75" y="-278" font-size="8" text-anchor="start" fill="#222222">RFIN</text>
+<text x="-75" y="-258" font-size="8" text-anchor="start" fill="#222222">REFIN</text>
+<text x="-75" y="-238" font-size="8" text-anchor="start" fill="#222222">IG1A</text>
+<text x="-75" y="-218" font-size="8" text-anchor="start" fill="#222222">IG1B</text>
+<text x="-75" y="-198" font-size="8" text-anchor="start" fill="#222222">IG2A</text>
+<text x="-75" y="-178" font-size="8" text-anchor="start" fill="#222222">IG2B</text>
+<text x="-75" y="-158" font-size="8" text-anchor="start" fill="#222222">IG3A</text>
+<text x="-75" y="-138" font-size="8" text-anchor="start" fill="#222222">IG3B</text>
+<text x="-75" y="-118" font-size="8" text-anchor="start" fill="#222222">B0</text>
+<text x="-75" y="-98" font-size="8" text-anchor="start" fill="#222222">B1</text>
+<text x="-75" y="-78" font-size="8" text-anchor="start" fill="#222222">AFC0</text>
+<text x="-75" y="-58" font-size="8" text-anchor="start" fill="#222222">AFC1</text>
+<text x="-75" y="-38" font-size="8" text-anchor="start" fill="#222222">AFC2</text>
+<text x="-75" y="-18" font-size="8" text-anchor="start" fill="#222222">AFC3</text>
+<text x="-75" y="2" font-size="8" text-anchor="start" fill="#222222">AFC4</text>
+<text x="-75" y="22" font-size="8" text-anchor="start" fill="#222222">AFC5</text>
+<text x="-75" y="42" font-size="8" text-anchor="start" fill="#222222">AFC6</text>
+<text x="-75" y="62" font-size="8" text-anchor="start" fill="#222222">AFC7</text>
+<text x="-75" y="82" font-size="8" text-anchor="start" fill="#222222">ICP2</text>
+<text x="-75" y="102" font-size="8" text-anchor="start" fill="#222222">RCT0</text>
+<text x="-75" y="122" font-size="8" text-anchor="start" fill="#222222">RCT1</text>
+<text x="-75" y="142" font-size="8" text-anchor="start" fill="#222222">RCT2</text>
+<text x="-75" y="162" font-size="8" text-anchor="start" fill="#222222">RCT3</text>
+<text x="-75" y="182" font-size="8" text-anchor="start" fill="#222222">CAL_EN</text>
+<text x="-75" y="202" font-size="8" text-anchor="start" fill="#222222">CAL_CK</text>
+<text x="-75" y="222" font-size="8" text-anchor="start" fill="#222222">CALT0</text>
+<text x="-75" y="242" font-size="8" text-anchor="start" fill="#222222">CALT1</text>
+<text x="-75" y="262" font-size="8" text-anchor="start" fill="#222222">CALT2</text>
+<text x="-75" y="282" font-size="8" text-anchor="start" fill="#222222">CALT3</text>
+<text x="75" y="-278" font-size="8" text-anchor="end" fill="#222222">I_SIGN</text>
+<text x="75" y="-258" font-size="8" text-anchor="end" fill="#222222">I_MAG</text>
+<text x="75" y="-238" font-size="8" text-anchor="end" fill="#222222">Q_SIGN</text>
+<text x="75" y="-218" font-size="8" text-anchor="end" fill="#222222">Q_MAG</text>
+<text x="75" y="-198" font-size="8" text-anchor="end" fill="#222222">CLKOUT</text>
+<text x="75" y="-178" font-size="8" text-anchor="end" fill="#222222">AFCOUT</text>
+<text x="75" y="-158" font-size="8" text-anchor="end" fill="#222222">VCTRL</text>
+<text x="75" y="-138" font-size="8" text-anchor="end" fill="#222222">CAL_OUT</text>
+<text x="75" y="-118" font-size="8" text-anchor="end" fill="#222222">VC_HI</text>
+<text x="75" y="-98" font-size="8" text-anchor="end" fill="#222222">VC_LO</text>
+<text x="75" y="-78" font-size="8" text-anchor="end" fill="#222222">VDDV</text>
+<text x="75" y="-58" font-size="8" text-anchor="end" fill="#222222">VDD</text>
+<text x="75" y="-38" font-size="8" text-anchor="end" fill="#222222">VSS</text>
+<text x="0" y="-314" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold">i_afe</text>
+<text x="0" y="-303" font-size="9" text-anchor="middle" fill="#8e3b00">gnss_afe_analog</text>
+<text x="121" y="-77" font-size="7" text-anchor="start" fill="#7d3c98">VDDV</text>
+<text x="121" y="-57" font-size="7" text-anchor="start" fill="#7d3c98">VDDA</text>
+</g>
+<g transform="translate(1300.00,1045.00)">
+<polygon points="-86 -7 -12 -7 0 0 -12 7 -86 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="-82" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">SCLK clk_PAD</text>
+</g>
+<g transform="translate(1300.00,1461.00)">
+<polygon points="-104 -7 -12 -7 0 0 -12 7 -104 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="-100" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">RST_N rst_n_PAD</text>
+</g>
+<g transform="translate(1300.00,1253.00)">
+<polygon points="-110 -7 -12 -7 0 0 -12 7 -110 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="-106" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">SDI input_PAD[0]</text>
+</g>
+<g transform="translate(1300.00,1669.00)">
+<polygon points="-116 -7 -12 -7 0 0 -12 7 -116 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="-112" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">CS_N input_PAD[1]</text>
+</g>
+<g transform="translate(2780.00,85.00)">
+<polygon points="0 0 12 -7 128 -7 128 7 12 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="15" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">I_SIGN bidir_PAD[0]</text>
+</g>
+<g transform="translate(2780.00,293.00)">
+<polygon points="0 0 12 -7 122 -7 122 7 12 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="15" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">I_MAG bidir_PAD[1]</text>
+</g>
+<g transform="translate(2780.00,501.00)">
+<polygon points="0 0 12 -7 128 -7 128 7 12 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="15" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">Q_SIGN bidir_PAD[2]</text>
+</g>
+<g transform="translate(2780.00,709.00)">
+<polygon points="0 0 12 -7 122 -7 122 7 12 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="15" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">Q_MAG bidir_PAD[3]</text>
+</g>
+<g transform="translate(2780.00,917.00)">
+<polygon points="0 0 12 -7 128 -7 128 7 12 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="15" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">CLKOUT bidir_PAD[4]</text>
+</g>
+<g transform="translate(2780.00,1754.00)">
+<polygon points="0 0 12 -7 110 -7 110 7 12 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="15" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">SDO bidir_PAD[5]</text>
+</g>
+<g transform="translate(1300.00,987.00)">
+<polygon points="-128 -7 -12 -7 0 0 -12 7 -128 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="-124" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">REFIN analog_PAD[0]</text>
+</g>
+<g transform="translate(2780.00,1170.00)">
+<polygon points="0 0 12 -7 134 -7 134 7 12 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="15" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">AFCOUT analog_PAD[1]</text>
+</g>
+<g transform="translate(2780.00,1220.00)">
+<polygon points="0 0 12 -7 128 -7 128 7 12 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="15" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">VCTRL analog_PAD[2]</text>
+</g>
+<g transform="translate(799.00,85.00)">
+<polygon points="-188 -7 -12 -7 0 0 -12 7 -188 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="-184" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">NC nc_PAD[28:0] (unused pads)</text>
+</g>
+<g transform="translate(1300.00,726.00)">
+<polygon points="-80 -7 -12 -7 0 0 -12 7 -80 7" fill="white" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="-76" y="3.5" font-size="10" text-anchor="start" fill="#b03a2e" font-weight="bold">RFIN rf_PAD</text>
+</g>
+</svg>

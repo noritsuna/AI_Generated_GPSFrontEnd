@@ -1,0 +1,35 @@
+.subckt pmix_iq RFP RFN P0 P1 P2 P3 P4 P5 P6 P7 IFIP IFIN IFQP IFQN VDD VSS
+XMS_IP_PA0 m_IP_p0 P0 RFP VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IP_PB0 IFIP P5 m_IP_p0 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IP_NA0 m_IP_n0 P0 RFN VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IP_NB0 IFIN P5 m_IP_n0 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IP_PA1 m_IP_p1 P4 RFP VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IP_PB1 IFIP P1 m_IP_p1 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IP_NA1 m_IP_n1 P4 RFN VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IP_NB1 IFIN P1 m_IP_n1 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QN_PA0 m_QN_p0 P1 RFP VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QN_PB0 IFQN P6 m_QN_p0 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QN_NA0 m_QN_n0 P1 RFN VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QN_NB0 IFQP P6 m_QN_n0 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QN_PA1 m_QN_p1 P5 RFP VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QN_PB1 IFQN P2 m_QN_p1 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QN_NA1 m_QN_n1 P5 RFN VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QN_NB1 IFQP P2 m_QN_n1 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IN_PA0 m_IN_p0 P2 RFP VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IN_PB0 IFIN P7 m_IN_p0 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IN_NA0 m_IN_n0 P2 RFN VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IN_NB0 IFIP P7 m_IN_n0 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IN_PA1 m_IN_p1 P6 RFP VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IN_PB1 IFIN P3 m_IN_p1 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IN_NA1 m_IN_n1 P6 RFN VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_IN_NB1 IFIP P3 m_IN_n1 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QP_PA0 m_QP_p0 P3 RFP VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QP_PB0 IFQP P0 m_QP_p0 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QP_NA0 m_QP_n0 P3 RFN VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QP_NB0 IFQN P0 m_QP_n0 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QP_PA1 m_QP_p1 P7 RFP VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QP_PB1 IFQP P4 m_QP_p1 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QP_NA1 m_QP_n1 P7 RFN VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XMS_QP_NB1 IFQN P4 m_QP_n1 VSS nfet_03v3 L=0.28u W=12u nf=4   m=1
+XM_DNW_CAP VDD VSS VDD VDD pfet_03v3 L=2u W=2u nf=1   m=1
+.ends

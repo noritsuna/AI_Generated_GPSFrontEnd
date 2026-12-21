@@ -1,0 +1,80 @@
+A) differential pairs: ground capacitance and one-sided couplings (|difference| >= 0.3 fF)
+  lna_p/lna_n: to ground 1.1 / 1.2 fF, wire R 0 / 0 ohm, between the two 0.0 fF
+  gm_p/gm_n: to ground 3.0 / 4.8 fF, wire R 0 / 0 ohm, between the two 0.0 fF
+  mix_ip/mix_in: to ground 2.7 / 4.8 fF, wire R 16 / 30 ohm, between the two 0.0 fF
+  mix_qp/mix_qn: to ground 17.3 / 18.6 fF, wire R 107 / 112 ohm, between the two 0.0 fF
+  tia_ip/tia_in: to ground 126.8 / 119.6 fF, wire R 949 / 955 ohm, between the two 38.7 fF
+       i_vm          0.08 /   16.41 fF
+       ig3a_c        0.00 /    9.26 fF
+       B0            7.38 /    0.04 fF
+       vcm_bg        0.09 /    4.30 fF
+       i_cbpf        0.03 /    0.86 fF
+       tia_qp        0.60 /    0.18 fF
+  tia_qp/tia_qn: to ground 120.3 / 140.6 fF, wire R 1027 / 1037 ohm, between the two 39.4 fF
+       i_rb         47.38 /    0.04 fF
+       bwn_c         0.05 /   14.21 fF
+       i_tiai       13.37 /    0.04 fF
+       vclo_v        0.05 /    7.36 fF
+       i_tiaq        0.05 /    5.47 fF
+       i_cbpf        4.08 /    0.04 fF
+       tia_ip        0.60 /    0.00 fF
+       i_gm          0.44 /    0.04 fF
+       I_SIGN        0.34 /    0.00 fF
+  aip/ain: to ground 45.7 / 33.6 fF, wire R 314 / 329 ohm, between the two 9.2 fF
+       vcm_bg        0.04 /   19.41 fF
+       bwk_c         9.52 /    0.05 fF
+       i_cbpf        0.00 /    7.67 fF
+       i_ai          0.05 /    6.63 fF
+       i_gm          0.04 /    2.98 fF
+       vtn           0.10 /    1.97 fF
+       i_tiai        0.04 /    1.75 fF
+       ig2a_c        0.04 /    1.43 fF
+       ig3a_c        0.15 /    0.52 fF
+       ig3b_c        0.04 /    0.37 fF
+  aqp/aqn: to ground 53.1 / 57.5 fF, wire R 346 / 365 ohm, between the two 1.9 fF
+       i_cbpf        5.71 /    0.00 fF
+       i_aq          0.95 /    5.79 fF
+  pp_ip/pp_in: to ground 23.6 / 6.3 fF, wire R 164 / 59 ohm, between the two 1.9 fF
+       pp_qp         3.24 /    0.29 fF
+       ig3b_c        0.03 /    1.39 fF
+  pp_qp/pp_qn: to ground 2.4 / 16.7 fF, wire R 35 / 140 ohm, between the two 0.1 fF
+       AMUX          5.84 /    1.60 fF
+       pp_in         0.29 /    4.09 fF
+       ig3a_c        1.39 /    0.03 fF
+       pp_ip         3.24 /    3.80 fF
+B) shared bias / reference nets: couplings >= 0.2 fF to digital, LO or signal nets
+  vcm_bg   to ground  135.7 fF, R   944 ohm: ain 19.41, tia_in 4.30
+  vcm_gm   to ground   98.2 fF, R   841 ohm: fs 0.87
+  vtn      to ground  100.3 fF, R   662 ohm: ain 1.97, I_SIGN 0.28
+  vbp      to ground   47.9 fF, R   332 ohm: ck_div 0.51
+  VCTRL    to ground  171.1 fF, R  1180 ohm: none
+  vmon     to ground  181.8 fF, R  1347 ohm: none
+  vbg_mon  to ground   14.7 fF, R   228 ohm: none
+  VBGT     to ground   43.9 fF, R   517 ohm: none
+  IBIAS    to ground   76.4 fF, R   673 ohm: none
+  pb_aux   to ground    2.0 fF, R    11 ohm: none
+  pb_tia   to ground    1.8 fF, R    10 ohm: none
+  i_lna    to ground  103.5 fF, R   694 ohm: none
+  i_gm     to ground   98.1 fF, R   667 ohm: ain 2.98, tia_qp 0.44
+  i_tia    to ground   15.5 fF, R   201 ohm: none
+  i_tiai   to ground  135.4 fF, R  1003 ohm: tia_qp 13.37, ain 1.75
+  i_tiaq   to ground  140.6 fF, R  1052 ohm: tia_qn 5.47
+  i_cbpf   to ground   75.8 fF, R   637 ohm: ain 7.67, aqp 5.71, tia_qp 4.08, tia_in 0.86
+  i_vga    to ground   25.4 fF, R   195 ohm: none
+  i_vco    to ground   76.3 fF, R   551 ohm: tia_in 0.25
+  i_cp     to ground   50.7 fF, R   489 ohm: none
+  i_aux    to ground   24.7 fF, R   285 ohm: ain 0.33
+  i_rb     to ground  122.0 fF, R   959 ohm: tia_qp 47.38, REFIN 2.50
+  i_vm     to ground  111.2 fF, R  1025 ohm: tia_in 16.41, fb 0.47, pp_ip 0.22
+  i_win    to ground   93.0 fF, R   695 ohm: ck_div 16.08, refck 10.48
+  i_ai     to ground   28.7 fF, R   260 ohm: ain 6.63
+  i_aq     to ground   50.2 fF, R   377 ohm: aqn 5.79, aqp 0.95, fs 0.23
+  i_ts     to ground   60.3 fF, R   445 ohm: none
+  i_am     to ground   62.4 fF, R   461 ohm: none
+C) digital / LO nets onto signal nets and RFIN (>= 0.1 fF)
+  I_SIGN  : tia_qp 0.34
+  fb      : tia_qn 0.13
+D) I to Q and stage to stage (>= 0.1 fF)
+  I-Q: tia_ip-tia_qp 0.60, tia_in-tia_qp 0.18, pp_ip-pp_qp 3.24, pp_ip-pp_qn 3.80, pp_in-pp_qp 0.29, pp_in-pp_qn 4.09
+  ADC input to earlier stages: aip-tia_qp 0.089, aip-tia_qn 0.044, ain-tia_in 0.071, ain-tia_qp 0.091, ain-tia_qn 0.037, aqp-tia_qp 0.067, aqp-tia_qn 0.088, aqn-tia_qp 0.079, aqn-tia_qn 0.088
+  TIA output to RF nets: tia_in-mix_qp 0.044

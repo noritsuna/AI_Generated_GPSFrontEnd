@@ -1,0 +1,33 @@
+s20_ttc_ac: loop gain at 1 kHz 76.0 dB, phase -1.7 deg
+  phase lag 180 deg at 19.95 MHz, |T| 13.0 dB
+  |T| = 1 at 38.02 MHz, phase lag 213.1 deg, margin -33.1 deg
+s20_tt_ac: loop gain at 1 kHz 74.7 dB, phase -1.9 deg
+  phase lag 180 deg at 19.95 MHz, |T| 11.2 dB
+  |T| = 1 at 34.67 MHz, phase lag 209.8 deg, margin -29.8 deg
+s20_tt30h_ac: loop gain at 1 kHz 72.2 dB, phase -1.9 deg
+  phase lag 180 deg at 19.95 MHz, |T| 8.6 dB
+  |T| = 1 at 30.20 MHz, phase lag 203.0 deg, margin -23.0 deg
+s20_ss_ac: loop gain at 1 kHz 73.1 dB, phase -2.2 deg
+  phase lag 180 deg at 15.85 MHz, |T| 10.4 dB
+  |T| = 1 at 26.30 MHz, phase lag 205.5 deg, margin -25.5 deg
+s20_ssc_ac: loop gain at 1 kHz 75.6 dB, phase -1.9 deg
+  phase lag 180 deg at 15.85 MHz, |T| 13.6 dB
+  |T| = 1 at 31.62 MHz, phase lag 212.8 deg, margin -32.8 deg
+s20_ss30c_ac: loop gain at 1 kHz 75.2 dB, phase -1.9 deg
+  phase lag 180 deg at 16.60 MHz, |T| 12.6 dB
+  |T| = 1 at 30.20 MHz, phase lag 210.2 deg, margin -30.2 deg
+s20_ff_ac: loop gain at 1 kHz 75.7 dB, phase -1.5 deg
+  phase lag 180 deg at 25.12 MHz, |T| 12.2 dB
+  |T| = 1 at 45.71 MHz, phase lag 212.3 deg, margin -32.3 deg
+s20_ffc_ac: loop gain at 1 kHz 76.1 dB, phase -1.5 deg
+  phase lag 180 deg at 25.12 MHz, |T| 12.8 dB
+  |T| = 1 at 47.86 MHz, phase lag 214.2 deg, margin -34.2 deg
+ttc, XCC_CM side 50 um:
+  phase lag 180 deg at 13.18 MHz, |T| 10.3 dB
+  |T| = 1 at 21.88 MHz, phase lag 200.0 deg, margin -20.0 deg
+ttc, XCC_CM side 80 um:
+  phase lag 180 deg at 12.59 MHz, |T| 3.4 dB
+  |T| = 1 at 15.14 MHz, phase lag 187.1 deg, margin -7.1 deg
+ttc, XCC_CM side 120 um:
+  |T| = 1 at 10.00 MHz, phase lag 168.9 deg, margin 11.1 deg
+  phase lag 180 deg at 13.18 MHz, |T| -4.4 dB

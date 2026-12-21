@@ -1,0 +1,35 @@
+.subckt inv_dig A Y VDD VSS
+XMN Y A VSS VSS nfet_03v3 L=0.28u W=1u nf=1  m=1
+XMP Y A VDD VDD pfet_03v3 L=0.28u W=2u nf=1  m=1
+.ends
+.subckt vc_win IN NB HI LO VDD VSS
+XR1 th VDD VSS ppolyf_u_1k r_width=1u r_length=28.8u
+XR2 tl th VSS ppolyf_u_1k r_width=1u r_length=44.2u
+XR3 ha tl VSS ppolyf_u_1k r_width=1u r_length=22.3u
+XRHA hb ha VSS ppolyf_u_1k r_width=1u r_length=4.7u
+XRHB VSS hb VSS ppolyf_u_1k r_width=1u r_length=1.9u
+XMHA ha HI hb VSS nfet_03v3 L=0.5u W=8u nf=2  m=1
+XMHB hb lob VSS VSS nfet_03v3 L=0.5u W=8u nf=2  m=1
+XCTH th VSS cap_mim_2f0_m4m5_noshield c_width=15e-6 c_length=15e-6 m=1
+XCTL tl VSS cap_mim_2f0_m4m5_noshield c_width=15e-6 c_length=15e-6 m=1
+XMT1 t1 NB VSS VSS nfet_03v3 L=2u W=16u nf=2  m=1
+XM1A x1 th t1 VSS nfet_03v3 L=1u W=16u nf=2  m=1
+XM1B y1 IN t1 VSS nfet_03v3 L=1u W=16u nf=2  m=1
+XMP1A x1 x1 VDD VDD pfet_03v3 L=2u W=8u nf=2  m=1
+XMP1B y1 x1 VDD VDD pfet_03v3 L=2u W=8u nf=2  m=1
+XMP1C z1 y1 VDD VDD pfet_03v3 L=0.5u W=16u nf=2  m=1
+XMT1C z1 NB VSS VSS nfet_03v3 L=2u W=4u nf=1  m=1
+XH1 z1 hib VDD VSS inv_dig
+XH2 hib HI VDD VSS inv_dig
+XMTM pbl NB VSS VSS nfet_03v3 L=2u W=16u nf=2  m=1
+XMPM pbl pbl VDD VDD pfet_03v3 L=2u W=16u nf=2  m=1
+XMT2 t2 pbl VDD VDD pfet_03v3 L=2u W=16u nf=2  m=1
+XM2A x2 IN t2 t2 pfet_03v3 L=1u W=16u nf=2  m=1
+XM2B y2 tl t2 t2 pfet_03v3 L=1u W=16u nf=2  m=1
+XMN2A x2 x2 VSS VSS nfet_03v3 L=2u W=8u nf=2  m=1
+XMN2B y2 x2 VSS VSS nfet_03v3 L=2u W=8u nf=2  m=1
+XMN2C z2 y2 VSS VSS nfet_03v3 L=0.5u W=8u nf=2  m=1
+XMT2C z2 pbl VDD VDD pfet_03v3 L=2u W=4u nf=1  m=1
+XL1 z2 lob VDD VSS inv_dig
+XL2 lob LO VDD VSS inv_dig
+.ends

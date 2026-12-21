@@ -1,0 +1,8 @@
+tt band 0 gain min, RF 50 uV: I(VDD) 44.2 mA, I(VDDV) 26.1 mA; VBG 1.199 V, VCM_BG 0.786, VCM_GM 1.812, VTN 0.9789 V, IBIAS 46.6 uA, VC_HI/VC_LO 0.0/0.0 V
+   VBP at 1u 1.883 2u 1.258 3u 1.300 4u 1.306 5u 1.305 6u 1.306 7u 1.304 8u 1.305 9u 1.306 10u 1.305 V; f_VCO 785.669 MHz (+0.001 %), f_IF 4.081 MHz
+   fs: 16.3679 MHz
+   fb: 16.3679 MHz
+   refck: 16.3679 MHz
+   TIA output: gain from the RF input +36.75 dB, I 3.43 mV / Q 3.45 mV peak (Q/I +0.07 dB, phase -89.6 deg), image 45.6 dB, offset I -3.0 / Q +13.4 mV, common mode 0.786 V, residual rms (after removing the tone) I 3.04 mV
+   ADC input: gain from the RF input +72.08 dB, I 200.12 mV / Q 201.58 mV peak (Q/I +0.06 dB, phase -89.6 deg), image 45.9 dB, offset I +19.6 / Q +19.7 mV, common mode 2.213 V, residual rms (after removing the tone) I 5.14 mV
+   ADC codes (23 samples): I mean -0.04 |I|=3 0 %, Q mean -0.04 |Q|=3 0 %; tone in the codes: wanted 1.41, image 0.06 (code units)

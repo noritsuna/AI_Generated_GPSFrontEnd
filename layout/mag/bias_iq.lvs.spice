@@ -1,0 +1,410 @@
+* NGSPICE file created from bias_iq.ext - technology: gf180mcuD
+
+.subckt bias_iq_BIF_MOT_BIF_MPP BIF_ot PBIF PB VDD
+X0 VDD PBIF PBIF VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X1 BIF_ot PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X2 PBIF PBIF VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 BIF_ot PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X4 PBIF PBIF VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X5 VDD PB BIF_ot VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X6 VDD PB BIF_ot VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X7 VDD PBIF PBIF VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt bias_iq_BV_MA2 BV_a BV_a2 VSS
+X0 BV_a BV_a2 BV_a2 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X1 BV_a2 BV_a2 BV_a VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X2 BV_a2 BV_a2 BV_a VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X3 BV_a2 BV_a2 BV_a VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X4 BV_a BV_a2 BV_a2 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X5 BV_a2 BV_a2 BV_a VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X6 BV_a BV_a2 BV_a2 VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X7 BV_a BV_a2 BV_a2 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+.ends
+
+.subckt bias_iq_BV_MRC BV_ro PCM VDD
+X0 VDD PCM BV_ro VDD pfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=1.5u
+X1 VDD PCM BV_ro VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X2 BV_ro PCM VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=1.5u
+X3 VDD PCM BV_ro VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X4 BV_ro PCM VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X5 BV_ro PCM VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X6 VDD PCM BV_ro VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X7 BV_ro PCM VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+.ends
+
+.subckt bias_iq_BIF_MI1_BIF_MI2 BIF_ot BIF_o1 BIF_og BIF_vdiv BIF_x VDD
+X0 BIF_ot BIF_vdiv BIF_o1 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X1 BIF_o1 BIF_vdiv BIF_ot VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=1u
+X2 BIF_og BIF_x BIF_ot VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X3 BIF_ot BIF_x BIF_og VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=1u
+.ends
+
+.subckt bias_iq_BV_MI1_BV_MI2 BV_ot BV_o1 PCM BV_ro BV_vref VSS
+X0 BV_ot BV_ro BV_o1 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X1 BV_o1 BV_ro BV_ot VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=1u
+X2 PCM BV_vref BV_ot VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X3 BV_ot BV_vref PCM VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=1u
+.ends
+
+.subckt bias_iq_BIF_CC BIF_og VSS
+X0 BIF_og VSS cap_mim_2f0_m4m5_noshield c_width=20u c_length=20u
+.ends
+
+.subckt bias_iq_BV_MPA_BV_MPB_BV_MPN BV_a2 BV_pg NBV VDD
+X0 BV_pg BV_pg VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X1 NBV BV_pg VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X2 VDD BV_pg BV_pg VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 VDD BV_pg NBV VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X4 VDD BV_pg BV_a2 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X5 BV_a2 BV_pg VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X6 BV_a2 BV_pg VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X7 NBV BV_pg VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X8 VDD BV_pg NBV VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X9 VDD BV_pg BV_pg VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X10 BV_pg BV_pg VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X11 BV_pg BV_pg VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X12 VDD BV_pg BV_pg VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X13 BV_a2 BV_pg VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X14 VDD BV_pg BV_a2 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X15 BV_pg BV_pg VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X16 BV_a2 BV_pg VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X17 VDD BV_pg BV_a2 VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X18 VDD BV_pg BV_pg VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X19 VDD BV_pg BV_a2 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt bias_iq_BV_MSN BV_st NBV VSS
+X0 BV_st NBV VSS VSS nfet_03v3 ad=3.56p pd=16.89u as=3.56p ps=16.89u w=8u l=2u
+.ends
+
+.subckt bias_iq_R1u_0 BIF_vdiv VDD VSS BIF_r1 BIF_x BIF_r2 BIF_r3 BIF_r4 BIF_r5 BIF_r6
++ BIF_r7 BIF_r8 BV_r BV_rl1 BV_ro
+X0 a_740_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X1 BIF_x BIF_r1 VSS ppolyf_u_1k r_width=1u r_length=2u
+X2 BIF_r7 BIF_r8 VSS ppolyf_u_1k r_width=1u r_length=2u
+X3 a_2840_1973# a_3260_n36# VSS ppolyf_u_1k r_width=1u r_length=9.435u
+X4 BIF_r5 BIF_r6 VSS ppolyf_u_1k r_width=1u r_length=2u
+X5 VDD a_2000_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X6 VDD BV_rl1 VSS ppolyf_u_1k r_width=1u r_length=2u
+X7 BIF_r3 BIF_r4 VSS ppolyf_u_1k r_width=1u r_length=2u
+X8 BV_r VSS VSS ppolyf_u_1k r_width=1u r_length=2u
+X9 a_1580_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X10 BIF_r1 BIF_r2 VSS ppolyf_u_1k r_width=1u r_length=2u
+X11 a_n100_2086# a_320_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X12 BIF_r8 VSS VSS ppolyf_u_1k r_width=1u r_length=2u
+X13 BIF_vdiv a_3260_n36# VSS ppolyf_u_1k r_width=1u r_length=9.435u
+X14 BIF_r6 BIF_r7 VSS ppolyf_u_1k r_width=1u r_length=2u
+X15 a_2840_1973# VSS VSS ppolyf_u_1k r_width=1u r_length=9.435u
+X16 BV_rl1 BV_ro VSS ppolyf_u_1k r_width=1u r_length=2u
+X17 BIF_r4 BIF_r5 VSS ppolyf_u_1k r_width=1u r_length=2u
+X18 BV_r VSS VSS ppolyf_u_1k r_width=1u r_length=2u
+X19 BIF_r2 BIF_r3 VSS ppolyf_u_1k r_width=1u r_length=2u
+X20 a_740_2086# a_320_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X21 BV_r VSS VSS ppolyf_u_1k r_width=1u r_length=2u
+X22 a_1580_2086# a_2000_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X23 a_n100_2086# BIF_vdiv VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt bias_iq_R1u_1 BV_vcm VDD VSS BV_vref
+X0 a_740_1786# VDD VSS ppolyf_u_1k r_width=1u r_length=8.5u
+X1 a_3680_1915# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=9.145u
+X2 a_6620_1886# BV_vref VSS ppolyf_u_1k r_width=1u r_length=9u
+X3 a_2840_1915# a_3260_n36# VSS ppolyf_u_1k r_width=1u r_length=9.145u
+X4 a_5780_1886# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=9u
+X5 BV_vcm a_2000_n36# VSS ppolyf_u_1k r_width=1u r_length=8.335u
+X6 VDD a_4940_n36# VSS ppolyf_u_1k r_width=1u r_length=9.145u
+X7 a_1580_1753# VSS VSS ppolyf_u_1k r_width=1u r_length=8.335u
+X8 a_4520_1915# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=9.145u
+X9 a_n100_1786# a_320_n36# VSS ppolyf_u_1k r_width=1u r_length=8.5u
+X10 a_3680_1915# a_3260_n36# VSS ppolyf_u_1k r_width=1u r_length=9.145u
+X11 a_6620_1886# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=9u
+X12 a_2840_1915# BV_vref VSS ppolyf_u_1k r_width=1u r_length=9.145u
+X13 a_5780_1886# VSS VSS ppolyf_u_1k r_width=1u r_length=9u
+X14 a_4520_1915# a_4940_n36# VSS ppolyf_u_1k r_width=1u r_length=9.145u
+X15 a_740_1786# a_320_n36# VSS ppolyf_u_1k r_width=1u r_length=8.5u
+X16 a_1580_1753# a_2000_n36# VSS ppolyf_u_1k r_width=1u r_length=8.335u
+X17 a_n100_1786# BV_vcm VSS ppolyf_u_1k r_width=1u r_length=8.5u
+.ends
+
+.subckt bias_iq_BV_MSP BV_st VSS VDD
+X0 BV_st VSS VDD VDD pfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=20u
+.ends
+
+.subckt bias_iq_BIF_MV BIF_x BIF_dp BIF_og VSS
+X0 BIF_dp BIF_og BIF_x VSS nfet_03v3 ad=2.65p pd=10.53u as=4.45p ps=20.89u w=10u l=1u
+X1 BIF_x BIF_og BIF_dp VSS nfet_03v3 ad=4.45p pd=20.89u as=2.65p ps=10.53u w=10u l=1u
+.ends
+
+.subckt bias_iq_BV_MRP BV_rs BV_ro BV_vcm VSS
+X0 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X1 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X2 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X3 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X4 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X5 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X6 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X7 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X8 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X9 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X10 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X11 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X12 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X13 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X14 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X15 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X16 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X17 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X18 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X19 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X20 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X21 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X22 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X23 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X24 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X25 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X26 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X27 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X28 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X29 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X30 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X31 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X32 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X33 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X34 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X35 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X36 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X37 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X38 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X39 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X40 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X41 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X42 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X43 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X44 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X45 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X46 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X47 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X48 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X49 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X50 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X51 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X52 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X53 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X54 BV_rs BV_vcm BV_ro VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X55 BV_ro BV_vcm BV_rs VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+.ends
+
+.subckt bias_iq_BIF_MND_BIF_MNP NBIF PBIF VSS
+X0 NBIF NBIF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X1 VSS NBIF PBIF VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X2 PBIF NBIF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 VSS NBIF NBIF VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt bias_iq_BV_MCB BV_b BV_pg BV_a2 VSS
+X0 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X1 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X2 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X3 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X4 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X5 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X6 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X7 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X8 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X9 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X10 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X11 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X12 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X13 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X14 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X15 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X16 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X17 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X18 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X19 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X20 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X21 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X22 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X23 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X24 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X25 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X26 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X27 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X28 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X29 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X30 BV_b BV_a2 BV_pg VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X31 BV_pg BV_a2 BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+.ends
+
+.subckt bias_iq_BV_MSU BV_pg BV_st VSS
+X0 BV_pg BV_st VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=1u
+.ends
+
+.subckt bias_iq_BV_CPC VDD PCM
+X0 VDD PCM cap_mim_2f0_m4m5_noshield c_width=30u c_length=30u
+.ends
+
+.subckt bias_iq_BV_CNB NBV VSS
+X0 NBV VSS cap_mim_2f0_m4m5_noshield c_width=20u c_length=20u
+.ends
+
+.subckt bias_iq_BV_MOT BV_ot NB VSS
+X0 BV_ot NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X1 VSS NB BV_ot VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt bias_iq_BV_CPG VDD BV_pg
+X0 VDD BV_pg cap_mim_2f0_m4m5_noshield c_width=20u c_length=20u
+.ends
+
+.subckt bias_iq_BIF_MPD_BIF_MPM BIF_dp NBIF VDD
+X0 VDD BIF_dp NBIF VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X1 BIF_dp BIF_dp VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X2 VDD BIF_dp NBIF VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 BIF_dp BIF_dp VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X4 VDD BIF_dp BIF_dp VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X5 NBIF BIF_dp VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X6 NBIF BIF_dp VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X7 VDD BIF_dp BIF_dp VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt bias_iq_BV_ML1 BV_o1 VDD
+X0 BV_o1 BV_o1 VDD VDD pfet_03v3 ad=3.56p pd=16.89u as=3.56p ps=16.89u w=8u l=2u
+.ends
+
+.subckt bias_iq_BIF_CPB VDD PBIF
+X0 VDD PBIF cap_mim_2f0_m4m5_noshield c_width=20u c_length=20u
+.ends
+
+.subckt bias_iq_BV_MA BV_a VSS
+X0 VSS BV_a BV_a VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X1 BV_a BV_a VSS VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X2 BV_a BV_a VSS VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X3 BV_a BV_a VSS VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X4 VSS BV_a BV_a VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X5 BV_a BV_a VSS VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X6 VSS BV_a BV_a VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X7 VSS BV_a BV_a VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+.ends
+
+.subckt bias_iq_BV_ML2 PCM BV_o1 VDD
+X0 PCM BV_o1 VDD VDD pfet_03v3 ad=3.56p pd=16.89u as=3.56p ps=16.89u w=8u l=2u
+.ends
+
+.subckt bias_iq_BIF_CNB NBIF VSS
+X0 NBIF VSS cap_mim_2f0_m4m5_noshield c_width=20u c_length=20u
+.ends
+
+.subckt bias_iq_BV_MB BV_r BV_b BV_a VSS
+X0 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X1 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X2 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X3 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X4 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X5 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X6 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X7 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X8 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X9 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X10 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X11 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X12 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X13 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X14 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X15 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X16 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X17 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X18 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X19 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X20 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X21 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X22 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X23 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X24 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X25 BV_r BV_a BV_b VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X26 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X27 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X28 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X29 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X30 BV_r BV_a BV_b VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X31 BV_b BV_a BV_r VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+.ends
+
+.subckt bias_iq_BV_MND_BV_MRT BV_rs NBV VSS
+X0 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X1 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X2 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X3 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X4 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=4.45p ps=20.89u w=10u l=2u
+X5 NBV NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X6 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X7 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X8 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X9 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X10 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X11 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X12 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X13 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X14 VSS NBV BV_rs VSS nfet_03v3 ad=4.45p pd=20.89u as=2.65p ps=10.53u w=10u l=2u
+X15 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X16 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X17 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X18 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X19 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X20 VSS NBV NBV VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X21 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X22 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X23 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X24 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X25 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X26 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X27 VSS NBV BV_rs VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X28 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X29 BV_rs NBV VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+.ends
+
+.subckt bias_iq_BIF_ML1 BIF_o1 VSS
+X0 BIF_o1 BIF_o1 VSS VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=2u
+.ends
+
+.subckt bias_iq_BIF_ML2 BIF_og BIF_o1 VSS
+X0 BIF_og BIF_o1 VSS VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=2u
+.ends
+
+.subckt bias_iq VSS VDD PB NB NBIF PBIF NBV PCM
+XXBIF_MOT_BIF_MPP XBIF_MOT_BIF_MPP/BIF_ot PBIF PB VDD bias_iq_BIF_MOT_BIF_MPP
+XXBV_MA2 XBV_MB/BV_a XBV_MCB/BV_a2 VSS bias_iq_BV_MA2
+XXBV_MRC XR1u_0/BV_ro PCM VDD bias_iq_BV_MRC
+XXBIF_MI1_BIF_MI2 XBIF_MOT_BIF_MPP/BIF_ot XBIF_ML2/BIF_o1 XBIF_MV/BIF_og XR1u_0/BIF_vdiv
++ XR1u_0/BIF_x VDD bias_iq_BIF_MI1_BIF_MI2
+XXBV_MI1_BV_MI2 XBV_MOT/BV_ot XBV_ML2/BV_o1 PCM XR1u_0/BV_ro XR1u_1/BV_vref VSS bias_iq_BV_MI1_BV_MI2
+XXBIF_CC XBIF_MV/BIF_og VSS bias_iq_BIF_CC
+XXBV_MPA_BV_MPB_BV_MPN XBV_MCB/BV_a2 XBV_MSU/BV_pg NBV VDD bias_iq_BV_MPA_BV_MPB_BV_MPN
+XXBV_MSN XBV_MSU/BV_st NBV VSS bias_iq_BV_MSN
+XXR1u_0 XR1u_0/BIF_vdiv VDD VSS XR1u_0/BIF_r1 XR1u_0/BIF_x XR1u_0/BIF_r2 XR1u_0/BIF_r3
++ XR1u_0/BIF_r4 XR1u_0/BIF_r5 XR1u_0/BIF_r6 XR1u_0/BIF_r7 XR1u_0/BIF_r8 XR1u_0/BV_r
++ XR1u_0/BV_rl1 XR1u_0/BV_ro bias_iq_R1u_0
+XXR1u_1 XR1u_1/BV_vcm VDD VSS XR1u_1/BV_vref bias_iq_R1u_1
+XXBV_MSP XBV_MSU/BV_st VSS VDD bias_iq_BV_MSP
+XXBIF_MV XR1u_0/BIF_x XBIF_MV/BIF_dp XBIF_MV/BIF_og VSS bias_iq_BIF_MV
+XXBV_MRP XBV_MRP/BV_rs XR1u_0/BV_ro XR1u_1/BV_vcm VSS bias_iq_BV_MRP
+XXBIF_MND_BIF_MNP NBIF PBIF VSS bias_iq_BIF_MND_BIF_MNP
+XXBV_MCB XBV_MB/BV_b XBV_MSU/BV_pg XBV_MCB/BV_a2 VSS bias_iq_BV_MCB
+XXBV_MSU XBV_MSU/BV_pg XBV_MSU/BV_st VSS bias_iq_BV_MSU
+XXBV_CPC VDD PCM bias_iq_BV_CPC
+XXBV_CNB NBV VSS bias_iq_BV_CNB
+XXBV_MOT XBV_MOT/BV_ot NB VSS bias_iq_BV_MOT
+XXBV_CPG VDD XBV_MSU/BV_pg bias_iq_BV_CPG
+XXBIF_MPD_BIF_MPM XBIF_MV/BIF_dp NBIF VDD bias_iq_BIF_MPD_BIF_MPM
+XXBV_ML1 XBV_ML2/BV_o1 VDD bias_iq_BV_ML1
+XXBIF_CPB VDD PBIF bias_iq_BIF_CPB
+XXBV_MA XBV_MB/BV_a VSS bias_iq_BV_MA
+XXBV_ML2 PCM XBV_ML2/BV_o1 VDD bias_iq_BV_ML2
+XXBIF_CNB NBIF VSS bias_iq_BIF_CNB
+XXBV_MB XR1u_0/BV_r XBV_MB/BV_b XBV_MB/BV_a VSS bias_iq_BV_MB
+XXBV_MND_BV_MRT XBV_MRP/BV_rs NBV VSS bias_iq_BV_MND_BV_MRT
+XXBIF_ML1 XBIF_ML2/BIF_o1 VSS bias_iq_BIF_ML1
+XXBIF_ML2 XBIF_MV/BIF_og XBIF_ML2/BIF_o1 VSS bias_iq_BIF_ML2
+.ends
+

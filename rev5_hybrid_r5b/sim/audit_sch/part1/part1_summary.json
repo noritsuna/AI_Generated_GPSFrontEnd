@@ -1,0 +1,2190 @@
+{
+  "tt_27": {
+    "nodes": {
+      "v(vbg_mon)": 1.221626,
+      "v(vcm_bg)": 0.8017348,
+      "v(vcm_gm)": 1.812585,
+      "v(rfin)": 0.928876,
+      "v(lna_p)": 2.065766,
+      "v(lna_n)": 1.939567,
+      "v(xlna.d2r)": 2.384035,
+      "v(xlna.on_i)": 2.384035,
+      "v(gm_p)": 1.648168,
+      "v(gm_n)": 1.648168,
+      "v(tia_ip)": 0.8025691,
+      "v(pre_p)": 2.181628,
+      "v(b1ip)": 1.807164,
+      "v(b2ip)": 1.80678,
+      "v(vo_min_p)": 2.173304,
+      "v(vo_max_p)": 2.181623,
+      "v(vbn_rep)": 0.9996156,
+      "v(r2r_vbp_o)": 1.301137,
+      "v(r2r_vcm_o)": 0.8043329,
+      "i(vdd)": -0.0421757
+    },
+    "n_fets": 770,
+    "stress": [],
+    "triode": [
+      {
+        "dev": "m.xcp.xmpd.m0",
+        "id_uA": 92.49,
+        "vds": 0.2858,
+        "vdsat": 0.4811,
+        "mgn_mV": -195.3,
+        "vov_mV": 474.2,
+        "av0": 1.3
+      },
+      {
+        "dev": "m.xwin.xmn1c.m0",
+        "id_uA": 24.29,
+        "vds": 0.0055,
+        "vdsat": 1.1445,
+        "mgn_mV": -1139.0,
+        "vov_mV": 1826.7,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xmha.m0",
+        "id_uA": 28.59,
+        "vds": 0.0085,
+        "vdsat": 1.4772,
+        "mgn_mV": -1468.7,
+        "vov_mV": 2491.7,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xcp.xmnd.m0",
+        "id_uA": 92.46,
+        "vds": 0.0775,
+        "vdsat": 0.7495,
+        "mgn_mV": -672.0,
+        "vov_mV": 1226.7,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xvco_rep.xmn_on.m0",
+        "id_uA": 2437.01,
+        "vds": 0.194,
+        "vdsat": 0.8031,
+        "mgn_mV": -609.1,
+        "vov_mV": 1361.2,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xr2r_vcm.xmnt.m0",
+        "id_uA": 31.77,
+        "vds": 0.0493,
+        "vdsat": 0.2535,
+        "mgn_mV": -204.2,
+        "vov_mV": 279.8,
+        "av0": 0.2
+      },
+      {
+        "dev": "m.xbgr.xmsn_su.m0",
+        "id_uA": 3.36,
+        "vds": 0.0204,
+        "vdsat": 0.4571,
+        "mgn_mV": -436.7,
+        "vov_mV": 553.2,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xm1b.m0",
+        "id_uA": 24.07,
+        "vds": 0.0577,
+        "vdsat": 0.4739,
+        "mgn_mV": -416.2,
+        "vov_mV": 541.8,
+        "av0": 0.1
+      }
+    ],
+    "low_mgn": []
+  },
+  "tt_m40": {
+    "nodes": {
+      "v(vbg_mon)": 1.22027,
+      "v(vcm_bg)": 0.8075437,
+      "v(vcm_gm)": 1.812224,
+      "v(rfin)": 0.9521907,
+      "v(lna_p)": 2.050232,
+      "v(lna_n)": 1.926597,
+      "v(xlna.d2r)": 2.364427,
+      "v(xlna.on_i)": 2.364427,
+      "v(gm_p)": 1.648677,
+      "v(gm_n)": 1.648677,
+      "v(tia_ip)": 0.811294,
+      "v(pre_p)": 2.162894,
+      "v(b1ip)": 1.807639,
+      "v(b2ip)": 1.807419,
+      "v(vo_min_p)": 2.154297,
+      "v(vo_max_p)": 2.16289,
+      "v(vbn_rep)": 1.034049,
+      "v(r2r_vbp_o)": 1.30111,
+      "v(r2r_vcm_o)": 0.8098663,
+      "i(vdd)": -0.0401816
+    },
+    "n_fets": 770,
+    "stress": [],
+    "triode": [
+      {
+        "dev": "m.xcp.xmpd.m0",
+        "id_uA": 85.89,
+        "vds": 0.2726,
+        "vdsat": 0.3917,
+        "mgn_mV": -119.2,
+        "vov_mV": 389.5,
+        "av0": 1.9
+      },
+      {
+        "dev": "m.xwin.xmn1c.m0",
+        "id_uA": 22.7,
+        "vds": 0.004,
+        "vdsat": 1.0304,
+        "mgn_mV": -1026.5,
+        "vov_mV": 1795.2,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xmha.m0",
+        "id_uA": 27.49,
+        "vds": 0.0065,
+        "vdsat": 1.3237,
+        "mgn_mV": -1317.2,
+        "vov_mV": 2417.4,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xcp.xmnd.m0",
+        "id_uA": 85.86,
+        "vds": 0.0567,
+        "vdsat": 0.639,
+        "mgn_mV": -582.3,
+        "vov_mV": 1138.3,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xvco_rep.xmn_on.m0",
+        "id_uA": 2680.54,
+        "vds": 0.1706,
+        "vdsat": 0.6871,
+        "mgn_mV": -516.4,
+        "vov_mV": 1269.1,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xr2r_vcm.xmnt.m0",
+        "id_uA": 20.97,
+        "vds": 0.0264,
+        "vdsat": 0.1957,
+        "mgn_mV": -169.3,
+        "vov_mV": 219.8,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xbgr.xmsn_su.m0",
+        "id_uA": 4.05,
+        "vds": 0.0187,
+        "vdsat": 0.3843,
+        "mgn_mV": -365.5,
+        "vov_mV": 479.5,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xm1b.m0",
+        "id_uA": 22.52,
+        "vds": 0.0437,
+        "vdsat": 0.4323,
+        "mgn_mV": -388.5,
+        "vov_mV": 506.2,
+        "av0": 0.1
+      }
+    ],
+    "low_mgn": []
+  },
+  "ss_85": {
+    "nodes": {
+      "v(vbg_mon)": 1.227066,
+      "v(vcm_bg)": 0.7980982,
+      "v(vcm_gm)": 1.722183,
+      "v(rfin)": 0.9015545,
+      "v(lna_p)": 1.958246,
+      "v(lna_n)": 1.827015,
+      "v(xlna.d2r)": 2.232727,
+      "v(xlna.on_i)": 2.232727,
+      "v(gm_p)": 1.565421,
+      "v(gm_n)": 1.565421,
+      "v(tia_ip)": 0.7956386,
+      "v(pre_p)": 1.936468,
+      "v(b1ip)": 1.714676,
+      "v(b2ip)": 1.713659,
+      "v(vo_min_p)": 1.927412,
+      "v(vo_max_p)": 1.936458,
+      "v(vbn_rep)": 1.157894,
+      "v(r2r_vbp_o)": 0.7022665,
+      "v(r2r_vcm_o)": 0.800344,
+      "i(vdd)": -0.0375156
+    },
+    "n_fets": 770,
+    "stress": [],
+    "triode": [
+      {
+        "dev": "m.xcp.xmnd.m0",
+        "id_uA": 81.17,
+        "vds": 0.0727,
+        "vdsat": 0.965,
+        "mgn_mV": -892.3,
+        "vov_mV": 1686.5,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xvco_rep.xmn_on.m0",
+        "id_uA": 2867.34,
+        "vds": 0.2465,
+        "vdsat": 1.0407,
+        "mgn_mV": -794.1,
+        "vov_mV": 1895.5,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xcp.xbuf.xmnt.m0",
+        "id_uA": 5.51,
+        "vds": 0.0101,
+        "vdsat": 0.2871,
+        "mgn_mV": -277.1,
+        "vov_mV": 314.0,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xmn1b.m0",
+        "id_uA": 3.9,
+        "vds": 0.0211,
+        "vdsat": 0.3811,
+        "mgn_mV": -360.0,
+        "vov_mV": 442.0,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xr2r_vcm.xmnt.m0",
+        "id_uA": 16.91,
+        "vds": 0.0323,
+        "vdsat": 0.2858,
+        "mgn_mV": -253.5,
+        "vov_mV": 312.3,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xr2r_vbp.xmnt.m0",
+        "id_uA": 5.5,
+        "vds": 0.0101,
+        "vdsat": 0.2858,
+        "mgn_mV": -275.8,
+        "vov_mV": 312.3,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xbgr.xmsn_su.m0",
+        "id_uA": 2.2,
+        "vds": 0.0205,
+        "vdsat": 0.4351,
+        "mgn_mV": -414.6,
+        "vov_mV": 513.5,
+        "av0": 0.0
+      }
+    ],
+    "low_mgn": [
+      {
+        "dev": "m.xcp.xmncc.m0",
+        "id_uA": 81.17,
+        "vds": 0.2691,
+        "vdsat": 0.2277,
+        "mgn_mV": 41.4,
+        "vov_mV": 197.9,
+        "av0": 28.0
+      },
+      {
+        "dev": "m.xbf2.xmbt.m0",
+        "id_uA": 94.52,
+        "vds": 0.4427,
+        "vdsat": 0.3848,
+        "mgn_mV": 57.9,
+        "vov_mV": 445.6,
+        "av0": 38.8
+      },
+      {
+        "dev": "m.xbf2.xs2_iq_1.xmt2.",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xs2_iq_1.xmt1.",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xs2_qi_1.xmt2.",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xs2_qi_1.xmt1.",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xs2_iq_0.xmt2.",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xs2_iq_0.xmt1.",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xs2_qi_0.xmt2.",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xs2_qi_0.xmt1.",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xss1_iq_0.xmt2",
+        "id_uA": 23.61,
+        "vds": 0.4362,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.4,
+        "vov_mV": 445.6,
+        "av0": 34.8
+      },
+      {
+        "dev": "m.xbf2.xss1_iq_0.xmt1",
+        "id_uA": 23.61,
+        "vds": 0.4362,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.4,
+        "vov_mV": 445.6,
+        "av0": 34.8
+      },
+      {
+        "dev": "m.xbf2.xss1_qi_0.xmt2",
+        "id_uA": 23.61,
+        "vds": 0.4362,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.4,
+        "vov_mV": 445.6,
+        "av0": 34.8
+      },
+      {
+        "dev": "m.xbf2.xss1_qi_0.xmt1",
+        "id_uA": 23.61,
+        "vds": 0.4362,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.4,
+        "vov_mV": 445.6,
+        "av0": 34.8
+      },
+      {
+        "dev": "m.xbf2.xs1_iq_0.xmt2.",
+        "id_uA": 94.47,
+        "vds": 0.4381,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.3,
+        "vov_mV": 445.6,
+        "av0": 36.0
+      },
+      {
+        "dev": "m.xbf2.xs1_iq_0.xmt1.",
+        "id_uA": 94.47,
+        "vds": 0.4381,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.3,
+        "vov_mV": 445.6,
+        "av0": 36.0
+      },
+      {
+        "dev": "m.xbf2.xs1_qi_0.xmt2.",
+        "id_uA": 94.47,
+        "vds": 0.4381,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.3,
+        "vov_mV": 445.6,
+        "av0": 36.0
+      },
+      {
+        "dev": "m.xbf2.xs1_qi_0.xmt1.",
+        "id_uA": 94.47,
+        "vds": 0.4381,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.3,
+        "vov_mV": 445.6,
+        "av0": 36.0
+      },
+      {
+        "dev": "m.xbf2.xg4_q.xmt2.m0",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xg4_q.xmt1.m0",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xg3_q.xmt2.m0",
+        "id_uA": 94.47,
+        "vds": 0.4381,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.3,
+        "vov_mV": 445.6,
+        "av0": 36.0
+      },
+      {
+        "dev": "m.xbf2.xg3_q.xmt1.m0",
+        "id_uA": 94.47,
+        "vds": 0.4381,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.3,
+        "vov_mV": 445.6,
+        "av0": 36.0
+      },
+      {
+        "dev": "m.xbf2.xg2_q.xmt2.m0",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xg2_q.xmt1.m0",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xg1_q.xmt2.m0",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf2.xg1_q.xmt1.m0",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf2.xg4_i.xmt2.m0",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xg4_i.xmt1.m0",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xg3_i.xmt2.m0",
+        "id_uA": 94.47,
+        "vds": 0.4381,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.3,
+        "vov_mV": 445.6,
+        "av0": 36.0
+      },
+      {
+        "dev": "m.xbf2.xg3_i.xmt1.m0",
+        "id_uA": 94.47,
+        "vds": 0.4381,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.3,
+        "vov_mV": 445.6,
+        "av0": 36.0
+      },
+      {
+        "dev": "m.xbf2.xg2_i.xmt2.m0",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xg2_i.xmt1.m0",
+        "id_uA": 94.47,
+        "vds": 0.4376,
+        "vdsat": 0.3848,
+        "mgn_mV": 52.8,
+        "vov_mV": 445.6,
+        "av0": 35.7
+      },
+      {
+        "dev": "m.xbf2.xg1_i.xmt2.m0",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf2.xg1_i.xmt1.m0",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xmbt.m0",
+        "id_uA": 94.52,
+        "vds": 0.4427,
+        "vdsat": 0.3848,
+        "mgn_mV": 57.9,
+        "vov_mV": 445.6,
+        "av0": 38.8
+      },
+      {
+        "dev": "m.xbf1.xs2_iq_0.xmt2.",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xs2_iq_0.xmt1.",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xs2_qi_0.xmt2.",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xs2_qi_0.xmt1.",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xs1_iq_2.xmt2.",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xs1_iq_2.xmt1.",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xs1_qi_2.xmt2.",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xs1_qi_2.xmt1.",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xs1_iq_1.xmt2.",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xs1_iq_1.xmt1.",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xs1_qi_1.xmt2.",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xs1_qi_1.xmt1.",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xs1_iq_0.xmt2.",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xs1_iq_0.xmt1.",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xs1_qi_0.xmt2.",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xs1_qi_0.xmt1.",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xg4_q.xmt2.m0",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xg4_q.xmt1.m0",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xg3_q.xmt2.m0",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xg3_q.xmt1.m0",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xg2_q.xmt2.m0",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xg2_q.xmt1.m0",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xg1_q.xmt2.m0",
+        "id_uA": 94.53,
+        "vds": 0.4439,
+        "vdsat": 0.3848,
+        "mgn_mV": 59.1,
+        "vov_mV": 445.6,
+        "av0": 39.6
+      },
+      {
+        "dev": "m.xbf1.xg1_q.xmt1.m0",
+        "id_uA": 94.53,
+        "vds": 0.4439,
+        "vdsat": 0.3848,
+        "mgn_mV": 59.1,
+        "vov_mV": 445.6,
+        "av0": 39.6
+      },
+      {
+        "dev": "m.xbf1.xg4_i.xmt2.m0",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xg4_i.xmt1.m0",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xg3_i.xmt2.m0",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xg3_i.xmt1.m0",
+        "id_uA": 94.46,
+        "vds": 0.4367,
+        "vdsat": 0.3848,
+        "mgn_mV": 51.9,
+        "vov_mV": 445.6,
+        "av0": 35.2
+      },
+      {
+        "dev": "m.xbf1.xg2_i.xmt2.m0",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xg2_i.xmt1.m0",
+        "id_uA": 94.47,
+        "vds": 0.4383,
+        "vdsat": 0.3848,
+        "mgn_mV": 53.5,
+        "vov_mV": 445.6,
+        "av0": 36.1
+      },
+      {
+        "dev": "m.xbf1.xg1_i.xmt2.m0",
+        "id_uA": 94.53,
+        "vds": 0.4439,
+        "vdsat": 0.3848,
+        "mgn_mV": 59.1,
+        "vov_mV": 445.6,
+        "av0": 39.6
+      },
+      {
+        "dev": "m.xbf1.xg1_i.xmt1.m0",
+        "id_uA": 94.53,
+        "vds": 0.4439,
+        "vdsat": 0.3848,
+        "mgn_mV": 59.1,
+        "vov_mV": 445.6,
+        "av0": 39.6
+      },
+      {
+        "dev": "m.xrfgm.xmcmt.m0",
+        "id_uA": 9.7,
+        "vds": 0.2845,
+        "vdsat": 0.2837,
+        "mgn_mV": 0.8,
+        "vov_mV": 311.8,
+        "av0": 12.1
+      }
+    ]
+  },
+  "ss_85_3v0": {
+    "nodes": {
+      "v(vbg_mon)": 1.227111,
+      "v(vcm_bg)": 0.7897969,
+      "v(vcm_gm)": 1.648022,
+      "v(rfin)": 0.8953589,
+      "v(lna_p)": 1.862242,
+      "v(lna_n)": 1.730081,
+      "v(xlna.d2r)": 2.09986,
+      "v(xlna.on_i)": 2.09986,
+      "v(gm_p)": 1.497908,
+      "v(gm_n)": 1.497908,
+      "v(tia_ip)": 0.7832853,
+      "v(pre_p)": 1.802626,
+      "v(b1ip)": 1.642079,
+      "v(b2ip)": 1.641037,
+      "v(vo_min_p)": 1.793266,
+      "v(vo_max_p)": 1.802612,
+      "v(vbn_rep)": 1.139958,
+      "v(r2r_vbp_o)": 0.6522861,
+      "v(r2r_vcm_o)": 0.7919053,
+      "i(vdd)": -0.0370645
+    },
+    "n_fets": 770,
+    "stress": [],
+    "triode": [
+      {
+        "dev": "m.xcp.xmncc.m0",
+        "id_uA": 81.15,
+        "vds": 0.22,
+        "vdsat": 0.2304,
+        "mgn_mV": -10.4,
+        "vov_mV": 201.3,
+        "av0": 7.9
+      },
+      {
+        "dev": "m.xcp.xmnd.m0",
+        "id_uA": 81.15,
+        "vds": 0.0748,
+        "vdsat": 0.9334,
+        "mgn_mV": -858.6,
+        "vov_mV": 1612.1,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xvco_rep.xmn_on.m0",
+        "id_uA": 2640.19,
+        "vds": 0.2324,
+        "vdsat": 1.0028,
+        "mgn_mV": -770.4,
+        "vov_mV": 1802.5,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xcp.xbuf.xmnt.m0",
+        "id_uA": 2.5,
+        "vds": 0.0045,
+        "vdsat": 0.287,
+        "mgn_mV": -282.5,
+        "vov_mV": 313.9,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xmn1b.m0",
+        "id_uA": 3.56,
+        "vds": 0.0192,
+        "vdsat": 0.3818,
+        "mgn_mV": -362.6,
+        "vov_mV": 442.9,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xr2r_vcm.xmnt.m0",
+        "id_uA": 15.65,
+        "vds": 0.0298,
+        "vdsat": 0.2855,
+        "mgn_mV": -255.7,
+        "vov_mV": 311.9,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xr2r_vbp.xmnt.m0",
+        "id_uA": 2.49,
+        "vds": 0.0045,
+        "vdsat": 0.2855,
+        "mgn_mV": -281.0,
+        "vov_mV": 311.9,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xbf2.xss1_iq_0.xmt2",
+        "id_uA": 23.37,
+        "vds": 0.3834,
+        "vdsat": 0.3848,
+        "mgn_mV": -1.4,
+        "vov_mV": 445.6,
+        "av0": 11.9
+      },
+      {
+        "dev": "m.xbf2.xss1_iq_0.xmt1",
+        "id_uA": 23.37,
+        "vds": 0.3834,
+        "vdsat": 0.3848,
+        "mgn_mV": -1.4,
+        "vov_mV": 445.6,
+        "av0": 11.9
+      },
+      {
+        "dev": "m.xbf2.xss1_qi_0.xmt2",
+        "id_uA": 23.37,
+        "vds": 0.3834,
+        "vdsat": 0.3848,
+        "mgn_mV": -1.4,
+        "vov_mV": 445.6,
+        "av0": 11.9
+      },
+      {
+        "dev": "m.xbf2.xss1_qi_0.xmt1",
+        "id_uA": 23.37,
+        "vds": 0.3834,
+        "vdsat": 0.3848,
+        "mgn_mV": -1.4,
+        "vov_mV": 445.6,
+        "av0": 11.9
+      },
+      {
+        "dev": "m.xbf1.xs1_iq_2.xmt2.",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xs1_iq_2.xmt1.",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xs1_qi_2.xmt2.",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xs1_qi_2.xmt1.",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xs1_iq_1.xmt2.",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xs1_iq_1.xmt1.",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xs1_qi_1.xmt2.",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xs1_qi_1.xmt1.",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xs1_iq_0.xmt2.",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xs1_iq_0.xmt1.",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xs1_qi_0.xmt2.",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xs1_qi_0.xmt1.",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xg3_q.xmt2.m0",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xg3_q.xmt1.m0",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xg3_i.xmt2.m0",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xbf1.xg3_i.xmt1.m0",
+        "id_uA": 93.48,
+        "vds": 0.3839,
+        "vdsat": 0.3848,
+        "mgn_mV": -0.9,
+        "vov_mV": 445.6,
+        "av0": 12.1
+      },
+      {
+        "dev": "m.xrfgm.xmcmt.m0",
+        "id_uA": 9.38,
+        "vds": 0.2411,
+        "vdsat": 0.2837,
+        "mgn_mV": -42.6,
+        "vov_mV": 311.8,
+        "av0": 4.1
+      },
+      {
+        "dev": "m.xbgr.xmsn_su.m0",
+        "id_uA": 1.96,
+        "vds": 0.0182,
+        "vdsat": 0.4352,
+        "mgn_mV": -417.0,
+        "vov_mV": 513.6,
+        "av0": 0.0
+      }
+    ],
+    "low_mgn": [
+      {
+        "dev": "m.xvco_rep.xmtail.m0",
+        "id_uA": 2640.19,
+        "vds": 0.4186,
+        "vdsat": 0.3641,
+        "mgn_mV": 54.5,
+        "vov_mV": 384.1,
+        "av0": 14.0
+      },
+      {
+        "dev": "m.xbf2.xmbt.m0",
+        "id_uA": 93.61,
+        "vds": 0.3884,
+        "vdsat": 0.3848,
+        "mgn_mV": 3.6,
+        "vov_mV": 445.6,
+        "av0": 13.3
+      },
+      {
+        "dev": "m.xbf2.xs2_iq_1.xmt2.",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xs2_iq_1.xmt1.",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xs2_qi_1.xmt2.",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xs2_qi_1.xmt1.",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xs2_iq_0.xmt2.",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xs2_iq_0.xmt1.",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xs2_qi_0.xmt2.",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xs2_qi_0.xmt1.",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xs1_iq_0.xmt2.",
+        "id_uA": 93.52,
+        "vds": 0.3853,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.5,
+        "vov_mV": 445.6,
+        "av0": 12.4
+      },
+      {
+        "dev": "m.xbf2.xs1_iq_0.xmt1.",
+        "id_uA": 93.52,
+        "vds": 0.3853,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.5,
+        "vov_mV": 445.6,
+        "av0": 12.4
+      },
+      {
+        "dev": "m.xbf2.xs1_qi_0.xmt2.",
+        "id_uA": 93.52,
+        "vds": 0.3853,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.5,
+        "vov_mV": 445.6,
+        "av0": 12.4
+      },
+      {
+        "dev": "m.xbf2.xs1_qi_0.xmt1.",
+        "id_uA": 93.52,
+        "vds": 0.3853,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.5,
+        "vov_mV": 445.6,
+        "av0": 12.4
+      },
+      {
+        "dev": "m.xbf2.xg4_q.xmt2.m0",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xg4_q.xmt1.m0",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xg3_q.xmct2.m0",
+        "id_uA": 47.19,
+        "vds": 0.4296,
+        "vdsat": 0.3848,
+        "mgn_mV": 44.8,
+        "vov_mV": 445.6,
+        "av0": 31.0
+      },
+      {
+        "dev": "m.xbf2.xg3_q.xmct1.m0",
+        "id_uA": 47.19,
+        "vds": 0.4296,
+        "vdsat": 0.3848,
+        "mgn_mV": 44.8,
+        "vov_mV": 445.6,
+        "av0": 31.0
+      },
+      {
+        "dev": "m.xbf2.xg3_q.xmt2.m0",
+        "id_uA": 93.52,
+        "vds": 0.3853,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.5,
+        "vov_mV": 445.6,
+        "av0": 12.4
+      },
+      {
+        "dev": "m.xbf2.xg3_q.xmt1.m0",
+        "id_uA": 93.52,
+        "vds": 0.3853,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.5,
+        "vov_mV": 445.6,
+        "av0": 12.4
+      },
+      {
+        "dev": "m.xbf2.xg2_q.xmt2.m0",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xg2_q.xmt1.m0",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xg1_q.xmct2.m0",
+        "id_uA": 47.19,
+        "vds": 0.4299,
+        "vdsat": 0.3848,
+        "mgn_mV": 45.1,
+        "vov_mV": 445.6,
+        "av0": 31.1
+      },
+      {
+        "dev": "m.xbf2.xg1_q.xmct1.m0",
+        "id_uA": 47.19,
+        "vds": 0.4299,
+        "vdsat": 0.3848,
+        "mgn_mV": 45.1,
+        "vov_mV": 445.6,
+        "av0": 31.1
+      },
+      {
+        "dev": "m.xbf2.xg1_q.xmt2.m0",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf2.xg1_q.xmt1.m0",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf2.xg4_i.xmt2.m0",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xg4_i.xmt1.m0",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xg3_i.xmct2.m0",
+        "id_uA": 47.19,
+        "vds": 0.4296,
+        "vdsat": 0.3848,
+        "mgn_mV": 44.8,
+        "vov_mV": 445.6,
+        "av0": 31.0
+      },
+      {
+        "dev": "m.xbf2.xg3_i.xmct1.m0",
+        "id_uA": 47.19,
+        "vds": 0.4296,
+        "vdsat": 0.3848,
+        "mgn_mV": 44.8,
+        "vov_mV": 445.6,
+        "av0": 31.0
+      },
+      {
+        "dev": "m.xbf2.xg3_i.xmt2.m0",
+        "id_uA": 93.52,
+        "vds": 0.3853,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.5,
+        "vov_mV": 445.6,
+        "av0": 12.4
+      },
+      {
+        "dev": "m.xbf2.xg3_i.xmt1.m0",
+        "id_uA": 93.52,
+        "vds": 0.3853,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.5,
+        "vov_mV": 445.6,
+        "av0": 12.4
+      },
+      {
+        "dev": "m.xbf2.xg2_i.xmt2.m0",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xg2_i.xmt1.m0",
+        "id_uA": 93.5,
+        "vds": 0.3848,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.0,
+        "vov_mV": 445.6,
+        "av0": 12.3
+      },
+      {
+        "dev": "m.xbf2.xg1_i.xmct2.m0",
+        "id_uA": 47.19,
+        "vds": 0.4299,
+        "vdsat": 0.3848,
+        "mgn_mV": 45.1,
+        "vov_mV": 445.6,
+        "av0": 31.1
+      },
+      {
+        "dev": "m.xbf2.xg1_i.xmct1.m0",
+        "id_uA": 47.19,
+        "vds": 0.4299,
+        "vdsat": 0.3848,
+        "mgn_mV": 45.1,
+        "vov_mV": 445.6,
+        "av0": 31.1
+      },
+      {
+        "dev": "m.xbf2.xg1_i.xmt2.m0",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf2.xg1_i.xmt1.m0",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xmbt.m0",
+        "id_uA": 93.61,
+        "vds": 0.3884,
+        "vdsat": 0.3848,
+        "mgn_mV": 3.6,
+        "vov_mV": 445.6,
+        "av0": 13.3
+      },
+      {
+        "dev": "m.xbf1.xs2_iq_0.xmt2.",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xs2_iq_0.xmt1.",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xs2_qi_0.xmt2.",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xs2_qi_0.xmt1.",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xg4_q.xmt2.m0",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xg4_q.xmt1.m0",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xg3_q.xmct2.m0",
+        "id_uA": 47.19,
+        "vds": 0.43,
+        "vdsat": 0.3848,
+        "mgn_mV": 45.2,
+        "vov_mV": 445.6,
+        "av0": 31.2
+      },
+      {
+        "dev": "m.xbf1.xg3_q.xmct1.m0",
+        "id_uA": 47.19,
+        "vds": 0.43,
+        "vdsat": 0.3848,
+        "mgn_mV": 45.2,
+        "vov_mV": 445.6,
+        "av0": 31.2
+      },
+      {
+        "dev": "m.xbf1.xg2_q.xmt2.m0",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xg2_q.xmt1.m0",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xg1_q.xmct2.m0",
+        "id_uA": 47.18,
+        "vds": 0.4291,
+        "vdsat": 0.3848,
+        "mgn_mV": 44.3,
+        "vov_mV": 445.6,
+        "av0": 30.7
+      },
+      {
+        "dev": "m.xbf1.xg1_q.xmct1.m0",
+        "id_uA": 47.18,
+        "vds": 0.4291,
+        "vdsat": 0.3848,
+        "mgn_mV": 44.3,
+        "vov_mV": 445.6,
+        "av0": 30.7
+      },
+      {
+        "dev": "m.xbf1.xg1_q.xmt2.m0",
+        "id_uA": 93.64,
+        "vds": 0.3898,
+        "vdsat": 0.3848,
+        "mgn_mV": 5.0,
+        "vov_mV": 445.6,
+        "av0": 13.7
+      },
+      {
+        "dev": "m.xbf1.xg1_q.xmt1.m0",
+        "id_uA": 93.64,
+        "vds": 0.3898,
+        "vdsat": 0.3848,
+        "mgn_mV": 5.0,
+        "vov_mV": 445.6,
+        "av0": 13.7
+      },
+      {
+        "dev": "m.xbf1.xg4_i.xmt2.m0",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xg4_i.xmt1.m0",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xg3_i.xmct2.m0",
+        "id_uA": 47.19,
+        "vds": 0.43,
+        "vdsat": 0.3848,
+        "mgn_mV": 45.2,
+        "vov_mV": 445.6,
+        "av0": 31.2
+      },
+      {
+        "dev": "m.xbf1.xg3_i.xmct1.m0",
+        "id_uA": 47.19,
+        "vds": 0.43,
+        "vdsat": 0.3848,
+        "mgn_mV": 45.2,
+        "vov_mV": 445.6,
+        "av0": 31.2
+      },
+      {
+        "dev": "m.xbf1.xg2_i.xmt2.m0",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xg2_i.xmt1.m0",
+        "id_uA": 93.53,
+        "vds": 0.3855,
+        "vdsat": 0.3848,
+        "mgn_mV": 0.7,
+        "vov_mV": 445.6,
+        "av0": 12.5
+      },
+      {
+        "dev": "m.xbf1.xg1_i.xmct2.m0",
+        "id_uA": 47.18,
+        "vds": 0.4291,
+        "vdsat": 0.3848,
+        "mgn_mV": 44.3,
+        "vov_mV": 445.6,
+        "av0": 30.7
+      },
+      {
+        "dev": "m.xbf1.xg1_i.xmct1.m0",
+        "id_uA": 47.18,
+        "vds": 0.4291,
+        "vdsat": 0.3848,
+        "mgn_mV": 44.3,
+        "vov_mV": 445.6,
+        "av0": 30.7
+      },
+      {
+        "dev": "m.xbf1.xg1_i.xmt2.m0",
+        "id_uA": 93.64,
+        "vds": 0.3898,
+        "vdsat": 0.3848,
+        "mgn_mV": 5.0,
+        "vov_mV": 445.6,
+        "av0": 13.7
+      },
+      {
+        "dev": "m.xbf1.xg1_i.xmt1.m0",
+        "id_uA": 93.64,
+        "vds": 0.3898,
+        "vdsat": 0.3848,
+        "mgn_mV": 5.0,
+        "vov_mV": 445.6,
+        "av0": 13.7
+      }
+    ]
+  },
+  "ff_m40": {
+    "nodes": {
+      "v(vbg_mon)": 1.21736,
+      "v(vcm_bg)": 0.8033488,
+      "v(vcm_gm)": 1.902584,
+      "v(rfin)": 0.9824621,
+      "v(lna_p)": 2.162104,
+      "v(lna_n)": 2.044326,
+      "v(xlna.d2r)": 2.515332,
+      "v(xlna.on_i)": 2.515332,
+      "v(gm_p)": 1.730943,
+      "v(gm_n)": 1.730943,
+      "v(tia_ip)": 0.8059895,
+      "v(pre_p)": 2.426091,
+      "v(b1ip)": 1.901414,
+      "v(b2ip)": 1.901927,
+      "v(vo_min_p)": 2.417472,
+      "v(vo_max_p)": 2.426087,
+      "v(vbn_rep)": 0.8695517,
+      "v(r2r_vbp_o)": 1.849144,
+      "v(r2r_vcm_o)": 0.8064693,
+      "i(vdd)": -0.04452
+    },
+    "n_fets": 770,
+    "stress": [],
+    "triode": [
+      {
+        "dev": "m.xcp.xmpd.m0",
+        "id_uA": 106.99,
+        "vds": 0.0976,
+        "vdsat": 0.8137,
+        "mgn_mV": -716.1,
+        "vov_mV": 937.5,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xwin.xmn1c.m0",
+        "id_uA": 28.69,
+        "vds": 0.0043,
+        "vdsat": 1.2838,
+        "mgn_mV": -1279.5,
+        "vov_mV": 2282.1,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xmha.m0",
+        "id_uA": 35.63,
+        "vds": 0.0077,
+        "vdsat": 1.486,
+        "mgn_mV": -1478.2,
+        "vov_mV": 2683.8,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xcp.xmnd.m0",
+        "id_uA": 106.94,
+        "vds": 0.0811,
+        "vdsat": 0.5257,
+        "mgn_mV": -444.6,
+        "vov_mV": 842.0,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xvco_rep.xmn_on.m0",
+        "id_uA": 2012.31,
+        "vds": 0.1438,
+        "vdsat": 0.5535,
+        "mgn_mV": -409.8,
+        "vov_mV": 911.3,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xr2r_vcm.xmnt.m0",
+        "id_uA": 54.95,
+        "vds": 0.0659,
+        "vdsat": 0.2121,
+        "mgn_mV": -146.2,
+        "vov_mV": 239.3,
+        "av0": 0.4
+      },
+      {
+        "dev": "m.xbgr.xmsn_su.m0",
+        "id_uA": 5.33,
+        "vds": 0.0191,
+        "vdsat": 0.4654,
+        "mgn_mV": -446.3,
+        "vov_mV": 584.4,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xm1b.m0",
+        "id_uA": 28.46,
+        "vds": 0.0257,
+        "vdsat": 0.8268,
+        "mgn_mV": -801.0,
+        "vov_mV": 1016.6,
+        "av0": 0.0
+      }
+    ],
+    "low_mgn": []
+  },
+  "ff_125": {
+    "nodes": {
+      "v(vbg_mon)": 1.218565,
+      "v(vcm_bg)": 0.79118,
+      "v(vcm_gm)": 1.903301,
+      "v(rfin)": 0.9354834,
+      "v(lna_p)": 2.199081,
+      "v(lna_n)": 2.076088,
+      "v(xlna.d2r)": 2.553817,
+      "v(xlna.on_i)": 2.553817,
+      "v(gm_p)": 1.729309,
+      "v(gm_n)": 1.729309,
+      "v(tia_ip)": 0.7869819,
+      "v(pre_p)": 2.472662,
+      "v(b1ip)": 1.901867,
+      "v(b2ip)": 1.902453,
+      "v(vo_min_p)": 2.46471,
+      "v(vo_max_p)": 2.472656,
+      "v(vbn_rep)": 0.8020635,
+      "v(r2r_vbp_o)": 1.749407,
+      "v(r2r_vcm_o)": 0.794718,
+      "i(vdd)": -0.050805
+    },
+    "n_fets": 770,
+    "stress": [],
+    "triode": [
+      {
+        "dev": "m.xcp.xmpd.m0",
+        "id_uA": 123.67,
+        "vds": 0.1646,
+        "vdsat": 0.9913,
+        "mgn_mV": -826.7,
+        "vov_mV": 1072.8,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xwin.xmn1c.m0",
+        "id_uA": 32.65,
+        "vds": 0.0084,
+        "vdsat": 1.5274,
+        "mgn_mV": -1519.0,
+        "vov_mV": 2293.9,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xmha.m0",
+        "id_uA": 37.64,
+        "vds": 0.0131,
+        "vdsat": 1.8366,
+        "mgn_mV": -1823.5,
+        "vov_mV": 2864.9,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xcp.xmnd.m0",
+        "id_uA": 123.64,
+        "vds": 0.1432,
+        "vdsat": 0.8274,
+        "mgn_mV": -684.2,
+        "vov_mV": 1174.4,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xvco_rep.xmn_on.m0",
+        "id_uA": 2032.67,
+        "vds": 0.2194,
+        "vdsat": 0.8674,
+        "mgn_mV": -647.9,
+        "vov_mV": 1260.1,
+        "av0": 0.2
+      },
+      {
+        "dev": "m.xr2r_vcm.xmnt.m0",
+        "id_uA": 73.4,
+        "vds": 0.1342,
+        "vdsat": 0.366,
+        "mgn_mV": -231.8,
+        "vov_mV": 398.6,
+        "av0": 0.5
+      },
+      {
+        "dev": "m.xbgr.xmsn_su.m0",
+        "id_uA": 3.63,
+        "vds": 0.0243,
+        "vdsat": 0.6503,
+        "mgn_mV": -626.0,
+        "vov_mV": 763.7,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xm1b.m0",
+        "id_uA": 32.26,
+        "vds": 0.0525,
+        "vdsat": 0.8677,
+        "mgn_mV": -815.2,
+        "vov_mV": 1004.3,
+        "av0": 0.0
+      }
+    ],
+    "low_mgn": []
+  },
+  "fs_27": {
+    "nodes": {
+      "v(vbg_mon)": 1.221667,
+      "v(vcm_bg)": 0.7857253,
+      "v(vcm_gm)": 1.812585,
+      "v(rfin)": 0.934105,
+      "v(lna_p)": 2.006538,
+      "v(lna_n)": 1.881145,
+      "v(xlna.d2r)": 2.382245,
+      "v(xlna.on_i)": 2.382245,
+      "v(gm_p)": 1.648168,
+      "v(gm_n)": 1.648168,
+      "v(tia_ip)": 0.7781807,
+      "v(pre_p)": 2.081732,
+      "v(b1ip)": 1.805957,
+      "v(b2ip)": 1.805321,
+      "v(vo_min_p)": 2.073713,
+      "v(vo_max_p)": 2.081726,
+      "v(vbn_rep)": 0.8798948,
+      "v(r2r_vbp_o)": 1.300719,
+      "v(r2r_vcm_o)": 0.7883172,
+      "i(vdd)": -0.0418005
+    },
+    "n_fets": 770,
+    "stress": [],
+    "triode": [
+      {
+        "dev": "m.xcp.xmpd.m0",
+        "id_uA": 92.49,
+        "vds": 0.363,
+        "vdsat": 0.467,
+        "mgn_mV": -104.0,
+        "vov_mV": 460.4,
+        "av0": 2.6
+      },
+      {
+        "dev": "m.xwin.xmn1c.m0",
+        "id_uA": 24.27,
+        "vds": 0.005,
+        "vdsat": 1.2321,
+        "mgn_mV": -1227.0,
+        "vov_mV": 1978.1,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xmha.m0",
+        "id_uA": 28.78,
+        "vds": 0.0081,
+        "vdsat": 1.5349,
+        "mgn_mV": -1526.8,
+        "vov_mV": 2570.9,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xcp.xmnd.m0",
+        "id_uA": 92.47,
+        "vds": 0.0702,
+        "vdsat": 0.7868,
+        "mgn_mV": -716.7,
+        "vov_mV": 1297.4,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xvco_rep.xmn_on.m0",
+        "id_uA": 2020.9,
+        "vds": 0.1449,
+        "vdsat": 0.8206,
+        "mgn_mV": -675.7,
+        "vov_mV": 1383.7,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xr2r_vcm.xmnt.m0",
+        "id_uA": 47.32,
+        "vds": 0.0774,
+        "vdsat": 0.2499,
+        "mgn_mV": -172.5,
+        "vov_mV": 273.2,
+        "av0": 0.4
+      },
+      {
+        "dev": "m.xbgr.xmsn_su.m0",
+        "id_uA": 3.0,
+        "vds": 0.0154,
+        "vdsat": 0.5194,
+        "mgn_mV": -504.0,
+        "vov_mV": 632.1,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xm1b.m0",
+        "id_uA": 24.05,
+        "vds": 0.0596,
+        "vdsat": 0.4731,
+        "mgn_mV": -413.4,
+        "vov_mV": 549.2,
+        "av0": 0.1
+      }
+    ],
+    "low_mgn": []
+  },
+  "sf_27": {
+    "nodes": {
+      "v(vbg_mon)": 1.221707,
+      "v(vcm_bg)": 0.8154534,
+      "v(vcm_gm)": 1.812585,
+      "v(rfin)": 0.9244308,
+      "v(lna_p)": 2.125046,
+      "v(lna_n)": 1.99824,
+      "v(xlna.d2r)": 2.385728,
+      "v(xlna.on_i)": 2.385728,
+      "v(gm_p)": 1.648138,
+      "v(gm_n)": 1.648138,
+      "v(tia_ip)": 0.823428,
+      "v(pre_p)": 2.281196,
+      "v(b1ip)": 1.808967,
+      "v(b2ip)": 1.808983,
+      "v(vo_min_p)": 2.272567,
+      "v(vo_max_p)": 2.281191,
+      "v(vbn_rep)": 1.123323,
+      "v(r2r_vbp_o)": 1.301556,
+      "v(r2r_vcm_o)": 0.8179409,
+      "i(vdd)": -0.0419336
+    },
+    "n_fets": 770,
+    "stress": [],
+    "triode": [
+      {
+        "dev": "m.xcp.xmpd.m0",
+        "id_uA": 92.5,
+        "vds": 0.2238,
+        "vdsat": 0.5093,
+        "mgn_mV": -285.5,
+        "vov_mV": 507.3,
+        "av0": 0.7
+      },
+      {
+        "dev": "m.xwin.xmn1c.m0",
+        "id_uA": 24.32,
+        "vds": 0.0061,
+        "vdsat": 1.0498,
+        "mgn_mV": -1043.8,
+        "vov_mV": 1673.9,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xwin.xmha.m0",
+        "id_uA": 28.39,
+        "vds": 0.009,
+        "vdsat": 1.4083,
+        "mgn_mV": -1399.4,
+        "vov_mV": 2412.6,
+        "av0": 0.0
+      },
+      {
+        "dev": "m.xcp.xmnd.m0",
+        "id_uA": 92.46,
+        "vds": 0.0862,
+        "vdsat": 0.7073,
+        "mgn_mV": -621.1,
+        "vov_mV": 1157.5,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xvco_rep.xmn_on.m0",
+        "id_uA": 2898.19,
+        "vds": 0.2579,
+        "vdsat": 0.7854,
+        "mgn_mV": -527.5,
+        "vov_mV": 1355.9,
+        "av0": 0.2
+      },
+      {
+        "dev": "m.xr2r_vcm.xmnt.m0",
+        "id_uA": 17.69,
+        "vds": 0.0265,
+        "vdsat": 0.2571,
+        "mgn_mV": -230.6,
+        "vov_mV": 286.7,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xbgr.xmsn_su.m0",
+        "id_uA": 3.75,
+        "vds": 0.0278,
+        "vdsat": 0.3951,
+        "mgn_mV": -367.4,
+        "vov_mV": 474.5,
+        "av0": 0.1
+      },
+      {
+        "dev": "m.xwin.xm1b.m0",
+        "id_uA": 24.09,
+        "vds": 0.0558,
+        "vdsat": 0.4741,
+        "mgn_mV": -418.3,
+        "vov_mV": 534.5,
+        "av0": 0.1
+      }
+    ],
+    "low_mgn": [
+      {
+        "dev": "m.xcp.xbuf.xmnt.m0",
+        "id_uA": 92.87,
+        "vds": 0.2917,
+        "vdsat": 0.2577,
+        "mgn_mV": 34.0,
+        "vov_mV": 287.5,
+        "av0": 28.5
+      },
+      {
+        "dev": "m.xr2r_vbp.xmnt.m0",
+        "id_uA": 92.41,
+        "vds": 0.292,
+        "vdsat": 0.2571,
+        "mgn_mV": 34.9,
+        "vov_mV": 286.7,
+        "av0": 29.2
+      }
+    ]
+  }
+}

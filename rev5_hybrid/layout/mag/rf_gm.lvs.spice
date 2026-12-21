@@ -1,0 +1,222 @@
+* NGSPICE file created from rf_gm.ext - technology: gf180mcuD
+
+.subckt rf_gm_MN_NR vbn_gm VSS
+X0 vbn_gm vbn_gm VSS VSS nfet_03v3 ad=1.335p pd=6.89u as=1.335p ps=6.89u w=3u l=0.35u
+.ends
+
+.subckt rf_gm_MP_P_MP_N on_i op_i gpp gpn VDD
+X0 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X1 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X2 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X3 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X4 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X5 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X6 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X7 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X8 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X9 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X10 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X11 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X12 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X13 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X14 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X15 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X16 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X17 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X18 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X19 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X20 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X21 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X22 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X23 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X24 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X25 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X26 VDD gpp on_i VDD pfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.35u
+X27 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X28 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X29 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X30 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X31 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X32 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X33 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.35u
+X34 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X35 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X36 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X37 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X38 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X39 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X40 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X41 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X42 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X43 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X44 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X45 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X46 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X47 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X48 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X49 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X50 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X51 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X52 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X53 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X54 on_i gpp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X55 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X56 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X57 VDD gpn op_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X58 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X59 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X60 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X61 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X62 op_i gpn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X63 VDD gpp on_i VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+.ends
+
+.subckt rf_gm_MPCM1_MPCM2 cmoa vbp_gm VDD
+X0 cmoa cmoa VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=1u
+X1 VDD cmoa cmoa VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X2 vbp_gm cmoa VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X3 VDD cmoa vbp_gm VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X4 VDD cmoa cmoa VDD pfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=1u
+X5 VDD cmoa vbp_gm VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X6 vbp_gm cmoa VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X7 cmoa cmoa VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+.ends
+
+.subckt rf_gm_R1u_0 vbn_gm gnp gnn vbp_gm gpp gpn vcm_o op_i on_i vcm_ref VDD VSS
+X0 a_320_2086# gnn VSS ppolyf_u_1k r_width=1u r_length=10u
+X1 a_3260_2086# op_i VSS ppolyf_u_1k r_width=1u r_length=10u
+X2 a_7040_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X3 a_3260_2086# vcm_o VSS ppolyf_u_1k r_width=1u r_length=10u
+X4 a_5360_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X5 a_1580_2086# gpp VSS ppolyf_u_1k r_width=1u r_length=10u
+X6 a_5360_2086# VSS VSS ppolyf_u_1k r_width=1u r_length=10u
+X7 VDD a_7460_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X8 a_1580_2086# vbp_gm VSS ppolyf_u_1k r_width=1u r_length=10u
+X9 a_3680_2086# on_i VSS ppolyf_u_1k r_width=1u r_length=10u
+X10 a_320_2086# vbn_gm VSS ppolyf_u_1k r_width=1u r_length=10u
+X11 a_6620_2086# a_7460_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X12 a_3680_2086# vcm_o VSS ppolyf_u_1k r_width=1u r_length=10u
+X13 a_6620_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X14 a_2000_2086# gpn VSS ppolyf_u_1k r_width=1u r_length=10u
+X15 a_4940_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X16 vcm_ref a_7880_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X17 a_4940_2086# vcm_ref VSS ppolyf_u_1k r_width=1u r_length=10u
+X18 a_n100_2086# gnp VSS ppolyf_u_1k r_width=1u r_length=10u
+X19 a_7040_2086# a_7880_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X20 a_2000_2086# vbp_gm VSS ppolyf_u_1k r_width=1u r_length=10u
+X21 a_n100_2086# vbn_gm VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt rf_gm_CMIXN OUTN on_i
+X0 OUTN on_i cap_mim_2f0_m4m5_noshield c_width=32.01u c_length=32.01u
+.ends
+
+.subckt rf_gm_MN_LOC_MN_R1_MCMT IREF pbr cmt VSS
+X0 VSS IREF cmt VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X1 IREF IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X2 VSS IREF pbr VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 cmt IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X4 pbr IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X5 VSS IREF IREF VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt rf_gm_CMIXP OUTP op_i
+X0 OUTP op_i cap_mim_2f0_m4m5_noshield c_width=32.01u c_length=32.01u
+.ends
+
+.subckt rf_gm_MP_R1_MP_NR vbn_gm pbr VDD
+X0 vbn_gm pbr VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X1 VDD pbr vbn_gm VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X2 VDD pbr pbr VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 vbn_gm pbr VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X4 pbr pbr VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X5 VDD pbr pbr VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X6 VDD pbr vbn_gm VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X7 vbn_gm pbr VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X8 vbn_gm pbr VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X9 VDD pbr vbn_gm VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X10 pbr pbr VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X11 vbn_gm pbr VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X12 VDD pbr vbn_gm VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X13 VDD pbr vbn_gm VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt rf_gm_CC_CM vbp_gm VDD
+X0 vbp_gm VDD cap_mim_2f0_m4m5_noshield c_width=25u c_length=25u
+.ends
+
+.subckt rf_gm_CP_N gpn INN
+X0 gpn INN cap_mim_2f0_m4m5_noshield c_width=25u c_length=25u
+.ends
+
+.subckt rf_gm_CBN vbn_gm VSS
+X0 vbn_gm VSS cap_mim_2f0_m4m5_noshield c_width=25u c_length=25u
+.ends
+
+.subckt rf_gm_CP_P gpp INP
+X0 gpp INP cap_mim_2f0_m4m5_noshield c_width=25u c_length=25u
+.ends
+
+.subckt rf_gm_CN_N gnn INN
+X0 gnn INN cap_mim_2f0_m4m5_noshield c_width=25u c_length=25u
+.ends
+
+.subckt rf_gm_MCM1_MCM2 cmt cmoa vbp_gm vcm_o vcm_ref VSS
+X0 cmt vcm_o cmoa VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X1 cmoa vcm_o cmt VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=1u
+X2 vbp_gm vcm_ref cmt VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X3 cmt vcm_ref vbp_gm VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=1u
+.ends
+
+.subckt rf_gm_CN_P gnp INP
+X0 gnp INP cap_mim_2f0_m4m5_noshield c_width=25u c_length=25u
+.ends
+
+.subckt rf_gm_MN_P_MN_N on_i op_i gnp gnn VSS
+X0 on_i gnp VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X1 VSS gnp on_i VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.35u
+X2 on_i gnp VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X3 op_i gnn VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X4 VSS gnn op_i VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X5 VSS gnp on_i VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X6 on_i gnp VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X7 VSS gnp on_i VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X8 VSS gnn op_i VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X9 on_i gnp VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.35u
+X10 op_i gnn VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X11 on_i gnp VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X12 VSS gnp on_i VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X13 op_i gnn VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X14 on_i gnp VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X15 VSS gnp on_i VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X16 VSS gnn op_i VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X17 VSS gnn op_i VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X18 op_i gnn VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X19 VSS gnp on_i VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X20 VSS gnn op_i VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X21 VSS gnn op_i VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X22 op_i gnn VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X23 op_i gnn VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+.ends
+
+.subckt rf_gm VSS VDD INP INN IREF OUTP OUTN
+XXMN_NR XCBN/vbn_gm VSS rf_gm_MN_NR
+XXMP_P_MP_N XR1u_0/on_i XR1u_0/op_i XCP_P/gpp XCP_N/gpn VDD rf_gm_MP_P_MP_N
+XXMPCM1_MPCM2 XMCM1_MCM2/cmoa XR1u_0/vbp_gm VDD rf_gm_MPCM1_MPCM2
+XXR1u_0 XCBN/vbn_gm XCN_P/gnp XCN_N/gnn XR1u_0/vbp_gm XCP_P/gpp XCP_N/gpn XR1u_0/vcm_o
++ XR1u_0/op_i XR1u_0/on_i XR1u_0/vcm_ref VDD VSS rf_gm_R1u_0
+XXCMIXN OUTN XR1u_0/on_i rf_gm_CMIXN
+XXMN_LOC_MN_R1_MCMT IREF XMP_R1_MP_NR/pbr XMCM1_MCM2/cmt VSS rf_gm_MN_LOC_MN_R1_MCMT
+XXCMIXP OUTP XR1u_0/op_i rf_gm_CMIXP
+XXMP_R1_MP_NR XCBN/vbn_gm XMP_R1_MP_NR/pbr VDD rf_gm_MP_R1_MP_NR
+XXCC_CM XR1u_0/vbp_gm VDD rf_gm_CC_CM
+XXCP_N XCP_N/gpn INN rf_gm_CP_N
+XXCBN XCBN/vbn_gm VSS rf_gm_CBN
+XXCP_P XCP_P/gpp INP rf_gm_CP_P
+XXCN_N XCN_N/gnn INN rf_gm_CN_N
+XXMCM1_MCM2 XMCM1_MCM2/cmt XMCM1_MCM2/cmoa XR1u_0/vbp_gm XR1u_0/vcm_o XR1u_0/vcm_ref
++ VSS rf_gm_MCM1_MCM2
+XXCN_P XCN_P/gnp INP rf_gm_CN_P
+XXMN_P_MN_N XR1u_0/on_i XR1u_0/op_i XCN_P/gnp XCN_N/gnn VSS rf_gm_MN_P_MN_N
+.ends
+

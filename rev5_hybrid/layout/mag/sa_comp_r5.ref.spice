@@ -1,0 +1,28 @@
+.subckt nand2 A B Y VDD VSS
+XMN1 Y A n1 VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMN2 n1 B VSS VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMP1 Y A VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XMP2 Y B VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+.ends
+.subckt sa_comp_r5 INP INN REFP REFN CLK NB Q QB VDD VSS
+XMPT pt NB VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMP1 pn INP pt VSS nfet_03v3 L=0.5u W=8u nf=2   m=1
+XMP2 pp INN pt VSS nfet_03v3 L=0.5u W=8u nf=2   m=1
+XMP3 pp REFP pt VSS nfet_03v3 L=0.5u W=8u nf=2   m=1
+XMP4 pn REFN pt VSS nfet_03v3 L=0.5u W=8u nf=2   m=1
+XRPL1 pn VDD VSS ppolyf_u_1k r_width=1u r_length=20u
+XRPL2 pp VDD VSS ppolyf_u_1k r_width=1u r_length=20u
+XMT t CLK VSS VSS nfet_03v3 L=0.28u W=8u nf=2   m=1
+XM1 x1 pp t VSS nfet_03v3 L=0.28u W=4u nf=1   m=1
+XM2 x2 pn t VSS nfet_03v3 L=0.28u W=4u nf=1   m=1
+XM5 on op x1 VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XM6 op on x2 VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XM7 on op VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XM8 op on VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XM9 on CLK VDD VDD pfet_03v3 L=0.28u W=1u nf=1   m=1
+XM10 op CLK VDD VDD pfet_03v3 L=0.28u W=1u nf=1   m=1
+XM11 x1 CLK VDD VDD pfet_03v3 L=0.28u W=1u nf=1   m=1
+XM12 x2 CLK VDD VDD pfet_03v3 L=0.28u W=1u nf=1   m=1
+XS1 on QB Q VDD VSS nand2
+XS2 op Q QB VDD VSS nand2
+.ends

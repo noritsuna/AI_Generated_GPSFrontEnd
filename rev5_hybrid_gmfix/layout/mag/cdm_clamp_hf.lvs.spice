@@ -1,0 +1,20 @@
+* NGSPICE file created from cdm_clamp_hf.ext - technology: gf180mcuD
+
+.subckt cdm_clamp_hf_DN OUT VSS
+D0 VSS OUT diode_nd2ps_03v3 pj=6u area=2p
+.ends
+
+.subckt cdm_clamp_hf_DP OUT VDD
+D0 OUT VDD diode_pd2nw_03v3 pj=6u area=2p
+.ends
+
+.subckt cdm_clamp_hf_R10u_0 OUT IN VSS
+X0 IN OUT VSS ppolyf_u_1k r_width=10u r_length=1u
+.ends
+
+.subckt cdm_clamp_hf VSS VDD IN OUT
+XXDN OUT VSS cdm_clamp_hf_DN
+XXDP OUT VDD cdm_clamp_hf_DP
+XXR10u_0 OUT IN VSS cdm_clamp_hf_R10u_0
+.ends
+

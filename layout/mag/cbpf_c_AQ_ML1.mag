@@ -1,0 +1,79 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 0
+<< pwell >>
+rect -348 -188 1038 2059
+<< ndiff >>
+rect 0 60 690 1660
+<< psubdiff >>
+rect -324 -164 1014 -60
+rect -324 1931 1014 2035
+rect -324 -60 -220 1931
+rect 910 -60 1014 1931
+<< nmos >>
+rect 89 60 189 1660
+rect 295 60 395 1660
+rect 501 60 601 1660
+<< polysilicon >>
+rect 89 1660 189 1769
+rect 295 1660 395 1769
+rect 501 1660 601 1769
+rect 69 1769 621 1871
+rect 89 0 189 60
+rect 295 0 395 60
+rect 501 0 601 60
+rect -160 0 -60 1720
+rect 750 0 850 1720
+<< ndiffc >>
+rect 13 73 59 1647
+rect 219 73 265 1647
+rect 425 73 471 1647
+rect 631 73 677 1647
+<< psubdiffcont >>
+rect -311 -140 -233 2011
+rect 923 -140 1001 2011
+rect -173 1944 863 2022
+rect -173 -151 863 -73
+<< polycontact >>
+rect 82 1782 608 1858
+<< metal1 >>
+rect 13 62 59 1658
+rect 219 62 265 1658
+rect 425 62 471 1658
+rect 631 62 677 1658
+rect -2 588 74 812
+rect 410 588 486 812
+rect 204 868 280 1092
+rect 616 868 692 1092
+rect 71 1782 619 1858
+rect -311 -151 1001 -73
+rect -311 1944 1001 2022
+rect -311 -151 -233 2022
+rect 923 -151 1001 2022
+rect -311 -151 1001 -73
+rect -311 1944 1001 2022
+<< metal2 >>
+rect 204 868 692 1092
+rect 82 1782 608 1858
+rect -311 -151 1001 -73
+rect -311 1944 1001 2022
+rect -311 588 1001 812
+<< via1 >>
+rect 10 600 62 800
+rect 422 600 474 800
+rect 216 880 268 1080
+rect 628 880 680 1080
+rect 94 1794 596 1846
+rect -299 -139 989 -85
+rect -299 1956 989 2010
+rect -298 600 -246 800
+rect 936 600 988 800
+<< labels >>
+flabel metal2 s 204 868 692 1092 0 FreeSans 80 0 0 0 AQ_x1
+port 1 nsew signal bidirectional
+flabel metal2 s 82 1782 608 1858 0 FreeSans 80 0 0 0 AQ_ncm
+port 2 nsew signal bidirectional
+flabel metal2 s -311 -151 1001 -73 0 FreeSans 80 0 0 0 VSS
+port 3 nsew signal bidirectional
+<< end >>

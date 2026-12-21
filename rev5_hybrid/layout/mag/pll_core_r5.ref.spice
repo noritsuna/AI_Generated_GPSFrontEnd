@@ -1,0 +1,171 @@
+.subckt cdm_clamp IN OUT VDD VSS
+XRSER OUT IN VSS ppolyf_u_1k r_width=2u r_length=1u
+DN VSS OUT diode_nd2ps_03v3 area=8.000000e-12 pj=1.200000e-05
+DP OUT VDD diode_pd2nw_03v3 area=8.000000e-12 pj=1.200000e-05
+.ends
+.subckt cdm_clamp_hf IN OUT VDD VSS
+XRSER OUT IN VSS ppolyf_u_1k r_width=10u r_length=1u
+DN VSS OUT diode_nd2ps_03v3 area=2.000000e-12 pj=6.000000e-06
+DP OUT VDD diode_pd2nw_03v3 area=2.000000e-12 pj=6.000000e-06
+.ends
+.subckt nor2 A B Y VDD VSS
+XMN1 Y A VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMN2 Y B VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMP1 n1 A VDD VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XMP2 Y B n1 VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+.ends
+.subckt div3_r5 CK Q VDD VSS
+XF1 d1 CK Q q1b VDD VSS dff_st_r5
+XF2 Q CK q2 q2b VDD VSS dff_st_r5
+XN Q q2 d1 VDD VSS nor2
+.ends
+.subckt inv_ck A Y VDD VSS
+XMN Y A VSS VSS nfet_03v3 L=0.28u W=4u nf=1   m=1
+XMP Y A VDD VDD pfet_03v3 L=0.28u W=8u nf=1   m=1
+.ends
+.subckt dff_st_r5 D CK Q QB VDD VSS
+XCK1 CK ckb VDD VSS inv_ck
+XCK2 ckb cki VDD VSS inv_ck
+XT1N D ckb m VSS nfet_03v3 L=0.28u W=3.0u nf=1   m=1
+XT1P D cki m VDD pfet_03v3 L=0.28u W=4.0u nf=1   m=1
+XM1 m mb VDD VSS inv_ck
+XM2 mb mf VDD VSS inv_dig
+XT2N mf cki m VSS nfet_03v3 L=0.28u W=0.7u nf=1   m=1
+XT2P mf ckb m VDD pfet_03v3 L=0.28u W=1.0u nf=1   m=1
+XT3N mb cki sl VSS nfet_03v3 L=0.28u W=3.0u nf=1   m=1
+XT3P mb ckb sl VDD pfet_03v3 L=0.28u W=4.0u nf=1   m=1
+XS1 sl Q VDD VSS inv_ck
+XS2 Q QB VDD VSS inv_ck
+XT4N QB ckb sl VSS nfet_03v3 L=0.28u W=0.7u nf=1   m=1
+XT4P QB cki sl VDD pfet_03v3 L=0.28u W=1.0u nf=1   m=1
+.ends
+.subckt div2_r5 CK Q QB VDD VSS
+XF QB CK Q QB VDD VSS dff_st_r5
+.ends
+.subckt inv_lo1 A Y VDD VSS
+XMN Y A VSS VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMP Y A VDD VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+.ends
+.subckt inv_lo2 A Y VDD VSS
+XMN Y A VSS VSS nfet_03v3 L=0.28u W=6u nf=2   m=1
+XMP Y A VDD VDD pfet_03v3 L=0.28u W=12u nf=4   m=1
+.ends
+.subckt div48_r5 CK FS FB VDD VSS
+XD1 CK c2 c2b VDD VSS div2_r5
+XD2 c2 c4 c4b VDD VSS div2_r5
+XD3 c4 c8 c8b VDD VSS div2_r5
+XD5 c8 c24 VDD VSS div3_r5
+XD6 c24 FB c48b VDD VSS div2_r5
+XFB1 FB fbi VDD VSS inv_lo1
+XFB2 fbi FS VDD VSS inv_lo2
+.ends
+.subckt nand3 A B C Y VDD VSS
+XMN1 Y A n1 VSS nfet_03v3 L=0.28u W=3u nf=1   m=1
+XMN2 n1 B n2 VSS nfet_03v3 L=0.28u W=3u nf=1   m=1
+XMN3 n2 C VSS VSS nfet_03v3 L=0.28u W=3u nf=1   m=1
+XMP1 Y A VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XMP2 Y B VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XMP3 Y C VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+.ends
+.subckt dff_r CK RB Q VDD VSS
+X1 n4 n2 n1 VDD VSS nand2
+X2 n1 CK RB n2 VDD VSS nand3
+X3 n2 CK n4 n3 VDD VSS nand3
+X4 n3 RB n4 VDD VSS nand2
+X5 n2 qb Q VDD VSS nand2
+X6 Q n3 RB qb VDD VSS nand3
+.ends
+.subckt nand2 A B Y VDD VSS
+XMN1 Y A n1 VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMN2 n1 B VSS VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMP1 Y A VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XMP2 Y B VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+.ends
+.subckt pfd_r5 REF FB UP UPB DN DNB VDD VSS
+XU REF rb UP VDD VSS dff_r
+XD FB rb DN VDD VSS dff_r
+XR UP DN r0 VDD VSS nand2
+XD1 r0 r1 VDD VSS inv_dig
+XD2 r1 r2 VDD VSS inv_dig
+XD3 r2 r3 VDD VSS inv_dig
+XD4 r3 rb VDD VSS inv_dig
+XO1 UP UPB VDD VSS inv_dig
+XO2 DN DNB VDD VSS inv_dig
+.ends
+.subckt r2r_buf IN IREF OUT VDD VSS
+XMN_LOC IREF IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMN_P1 pb IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMP_LOC pb pb VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPT pt pb VDD VDD pfet_03v3 L=2u W=64u nf=8   m=1
+XMP1 n1 IN pt VDD pfet_03v3 L=1u W=48u nf=8   m=1
+XMP2 OUT OUT pt VDD pfet_03v3 L=1u W=48u nf=8   m=1
+XMNL1 n1 n1 VSS VSS nfet_03v3 L=1u W=16u nf=4   m=1
+XMNL2 OUT n1 VSS VSS nfet_03v3 L=1u W=16u nf=4   m=1
+XMNT nt IREF VSS VSS nfet_03v3 L=2u W=32u nf=4   m=1
+XMN1 p1 IN nt VSS nfet_03v3 L=1u W=24u nf=4   m=1
+XMN2 OUT OUT nt VSS nfet_03v3 L=1u W=24u nf=4   m=1
+XMPL1 p1 p1 VDD VDD pfet_03v3 L=1u W=32u nf=8   m=1
+XMPL2 OUT p1 VDD VDD pfet_03v3 L=1u W=32u nf=8   m=1
+XCOUT OUT VSS cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6 m=1
+.ends
+.subckt inv_dig A Y VDD VSS
+XMN Y A VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMP Y A VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+.ends
+.subckt cp_r5 UPB DN DNB IREF HI OUT VDD VSS
+XMN_LOCC IREF nbc nl0 VSS nfet_03v3 L=1u W=16u nf=2   m=1
+XMN_LOC nl0 IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMN_P1 np1 IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMN_P1C pb nbc np1 VSS nfet_03v3 L=1u W=16u nf=2   m=1
+XMP_LOC pl0 pb VDD VDD pfet_03v3 L=2u W=48u nf=6   m=1
+XMP_LOCC pb pbc pl0 VDD pfet_03v3 L=1u W=48u nf=6   m=1
+XMP_NC nbc pb VDD VDD pfet_03v3 L=2u W=12u nf=2   m=1
+XMN_WS nbc nbc VSS VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMN_SU VDD IREF nbc VSS nfet_03v3 L=1u W=2u nf=1   m=1
+XMN_PC pbc IREF VSS VSS nfet_03v3 L=2u W=4u nf=1   m=1
+XMP_WS pbc pbc VDD VDD pfet_03v3 L=2u W=3u nf=1   m=1
+XMP_BUF iref_buf pb VDD VDD pfet_03v3 L=2u W=48u nf=6   m=1
+XBUF OUT iref_buf vd VDD VSS r2r_buf
+XCVD vd VSS cap_mim_2f0_m4m5_noshield c_width=32.01e-6 c_length=32.01e-6 m=1
+XUD UPB upd VDD VSS inv_dig
+XMPC p1 pb VDD VDD pfet_03v3 L=2u W=96u nf=12   m=1
+XMPCC pc pbc p1 VDD pfet_03v3 L=1u W=96u nf=12   m=1
+XMPS OUT UPB pc VDD pfet_03v3 L=0.28u W=8u nf=2   m=1
+XMP_DUM OUT upd OUT VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XMPD vd upd pc VDD pfet_03v3 L=0.28u W=8u nf=2   m=1
+XMNC n1 IREF VSS VSS nfet_03v3 L=2u W=32u nf=4   m=1
+XMNCC nc nbc n1 VSS nfet_03v3 L=1u W=32u nf=4   m=1
+XMNS OUT DN nc VSS nfet_03v3 L=0.28u W=3u nf=1   m=1
+XMN_DUM OUT DNB OUT VSS nfet_03v3 L=0.28u W=1.5u nf=1   m=1
+XMND vd DNB nc VSS nfet_03v3 L=0.28u W=3u nf=1   m=1
+XHI HI hib VDD VSS inv_dig
+XMPC2 p2 pb VDD VDD pfet_03v3 L=2u W=96u nf=12   m=1
+XMPCC2 pc2 pbc p2 VDD pfet_03v3 L=1u W=96u nf=12   m=1
+XMPE2 pe2 hib pc2 VDD pfet_03v3 L=0.28u W=24u nf=4   m=1
+XMPS2 OUT UPB pe2 VDD pfet_03v3 L=0.28u W=8u nf=2   m=1
+XMPD2 vd upd pe2 VDD pfet_03v3 L=0.28u W=8u nf=2   m=1
+XMNC2 n2 IREF VSS VSS nfet_03v3 L=2u W=32u nf=4   m=1
+XMNCC2 nc2 nbc n2 VSS nfet_03v3 L=1u W=32u nf=4   m=1
+XMNE2 ne2 HI nc2 VSS nfet_03v3 L=0.28u W=6u nf=2   m=1
+XMNS2 OUT DN ne2 VSS nfet_03v3 L=0.28u W=3u nf=1   m=1
+XMND2 vd DNB ne2 VSS nfet_03v3 L=0.28u W=3u nf=1   m=1
+.ends
+.subckt loop_filter_r5 VC VT VREF_CAP VSS
+XRZ z VC VSS ppolyf_u_1k r_width=1u r_length=10u
+XC1 z VREF_CAP cap_mim_2f0_m4m5_noshield c_width=86.09e-6 c_length=86.09e-6 m=4
+XC2 VC VREF_CAP cap_mim_2f0_m4m5_noshield c_width=49.49e-6 c_length=49.49e-6 m=1
+XRVT VT VC VSS ppolyf_u_1k r_width=2u r_length=4u
+XC3 VT VREF_CAP cap_mim_2f0_m4m5_noshield c_width=21.79e-6 c_length=21.79e-6 m=1
+.ends
+.subckt pll_core_r5 REFCK LO_CK IREF ICP2 VDDV VBP FS FB REFCK_O VDD VSS
+XCR REFCK refck_i VDD VSS cdm_clamp
+XCL LO_CK lock_i VDD VSS cdm_clamp_hf
+XRO1 refck_i refck_b VDD VSS inv_dig
+XRO2 refck_b REFCK_O VDD VSS inv_dig
+XLB1 lock_i ck_b VDD VSS inv_ck
+XLB2 ck_b ck VDD VSS inv_lo2
+XDIV ck FS FB VDD VSS div48_r5
+XPFD FB refck_i up upb dn dnb VDD VSS pfd_r5
+XCP upb dn dnb IREF ICP2 vcp VDD VSS cp_r5
+XLF vcp VBP VDDV VSS loop_filter_r5
+.ends

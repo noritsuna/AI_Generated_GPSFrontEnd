@@ -1,0 +1,13 @@
+* Compact Yue-Wong Pi-Model extracted from OpenEMS 3D FDTD
+* Cell: lna_oct_single_3t | Fit frequency: 1.602 GHz
+.subckt lna_oct_single_3t_pi p1 p2 gnd
+Rs    p1   n_mid 2.5660
+Ls    n_mid p2   1.9653n
+Cp    p1   p2    2.00f
+Cox1  p1   n_s1  86.00f
+Rsub1 n_s1 gnd   1617.7
+Csub1 n_s1 gnd   25.80f
+Cox2  p2   n_s2  82.73f
+Rsub2 n_s2 gnd   1667.8
+Csub2 n_s2 gnd   24.82f
+.ends lna_oct_single_3t_pi

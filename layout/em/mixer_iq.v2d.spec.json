@@ -1,0 +1,159 @@
+{
+ "cell": "mixer_iq",
+ "nets": {
+  "tI": {
+   "MG1I_MG2I:sd": 2.0,
+   "MTI_MTQ:sd": -2.0
+  },
+  "tQ": {
+   "MG1Q_MG2Q:sd": 2.0,
+   "MTI_MTQ:sd": -2.0
+  },
+  "xpI": {
+   "MLApI_MLBpI:sd": 1.0,
+   "MG1I_MG2I:sd": -1.0
+  },
+  "xnI": {
+   "MLAnI_MLBnI:sd": 1.0,
+   "MG1I_MG2I:sd": -1.0
+  },
+  "xnQ": {
+   "MLAnQ_MLBnQ:sd": 1.0,
+   "MG1Q_MG2Q:sd": -1.0
+  },
+  "xpQ": {
+   "MLApQ_MLBpQ:sd": 1.0,
+   "MG1Q_MG2Q:sd": -1.0
+  },
+  "mpaI": {
+   "MU1pI_MU2pI:sd": 0.5,
+   "MLApI_MLBpI:sd": -0.5
+  },
+  "mpbI": {
+   "MU3pI_MU4pI:sd": 0.5,
+   "MLApI_MLBpI:sd": -0.5
+  },
+  "mnaI": {
+   "MU1nI_MU2nI:sd": 0.5,
+   "MLAnI_MLBnI:sd": -0.5
+  },
+  "mnbI": {
+   "MU3nI_MU4nI:sd": 0.5,
+   "MLAnI_MLBnI:sd": -0.5
+  },
+  "mnaQ": {
+   "MU1nQ_MU2nQ:sd": 0.5,
+   "MLAnQ_MLBnQ:sd": -0.5
+  },
+  "mnbQ": {
+   "MU3nQ_MU4nQ:sd": 0.5,
+   "MLAnQ_MLBnQ:sd": -0.5
+  },
+  "mpaQ": {
+   "MU1pQ_MU2pQ:sd": 0.5,
+   "MLApQ_MLBpQ:sd": -0.5
+  },
+  "mpbQ": {
+   "MU3pQ_MU4pQ:sd": 0.5,
+   "MLApQ_MLBpQ:sd": -0.5
+  },
+  "IFQa": {
+   "R4u_0:poly": 1.0,
+   "MU1pQ_MU2pQ:sd": -0.25,
+   "MU1nQ_MU2nQ:sd": -0.25,
+   "MU3pQ_MU4pQ:sd": -0.25,
+   "MU3nQ_MU4nQ:sd": -0.25
+  },
+  "IFQb": {
+   "R4u_0:poly": 1.0,
+   "MU1pQ_MU2pQ:sd": -0.25,
+   "MU1nQ_MU2nQ:sd": -0.25,
+   "MU3pQ_MU4pQ:sd": -0.25,
+   "MU3nQ_MU4nQ:sd": -0.25
+  },
+  "IFIa": {
+   "R4u_0:poly": 1.0,
+   "MU1pI_MU2pI:sd": -0.25,
+   "MU1nI_MU2nI:sd": -0.25,
+   "MU3pI_MU4pI:sd": -0.25,
+   "MU3nI_MU4nI:sd": -0.25
+  },
+  "IFIb": {
+   "R4u_0:poly": 1.0,
+   "MU1pI_MU2pI:sd": -0.25,
+   "MU1nI_MU2nI:sd": -0.25,
+   "MU3pI_MU4pI:sd": -0.25,
+   "MU3nI_MU4nI:sd": -0.25
+  },
+  "VDD": {
+   "M4": 0,
+   "R4u_0:poly": -4.0
+  },
+  "VSS": {
+   "M4": 0,
+   "MTI_MTQ:sd": 4.0
+  }
+ },
+ "opts": {
+  "tI": {
+   "pick": "$43"
+  },
+  "tQ": {
+   "pick": "$44"
+  },
+  "xpI": {
+   "pick": "$24"
+  },
+  "xnI": {
+   "pick": "$26"
+  },
+  "xnQ": {
+   "pick": "$28"
+  },
+  "xpQ": {
+   "pick": "$29"
+  },
+  "mpaI": {
+   "pick": "$23"
+  },
+  "mpbI": {
+   "pick": "$18"
+  },
+  "mnaI": {
+   "pick": "$25"
+  },
+  "mnbI": {
+   "pick": "$19"
+  },
+  "mnaQ": {
+   "pick": "$20"
+  },
+  "mnbQ": {
+   "pick": "$27"
+  },
+  "mpaQ": {
+   "pick": "$30"
+  },
+  "mpbQ": {
+   "pick": "$31"
+  },
+  "IFQa": {
+   "pick": "$21"
+  },
+  "IFQb": {
+   "pick": "$22"
+  },
+  "IFIa": {
+   "pick": "$67"
+  },
+  "IFIb": {
+   "pick": "$68"
+  },
+  "VDD": {
+   "pick": "$32"
+  },
+  "VSS": {
+   "pick": "$1"
+  }
+ }
+}

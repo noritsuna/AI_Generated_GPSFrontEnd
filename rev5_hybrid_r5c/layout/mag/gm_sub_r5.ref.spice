@@ -1,0 +1,23 @@
+.subckt gm_sub_r5 INP INN VTN VCM OUTP OUTN VDD VSS
+XMT1 s1 VTN VSS VSS nfet_03v3 L=2u W=5u nf=1   m=1
+XMT2 s2 VTN VSS VSS nfet_03v3 L=2u W=5u nf=1   m=1
+XM1 OUTN INP s1 VSS nfet_03v3 L=1u W=3u nf=1   m=1
+XM2 OUTP INN s2 VSS nfet_03v3 L=1u W=3u nf=1   m=1
+XMDEG1A s1 INP md1a VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG1B md1a INP md1b VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG1C md1b INP md1c VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG1D md1c INP s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2A s1 INN md2a VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2B md2a INN md2b VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2C md2b INN md2c VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2D md2c INN s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMP1 OUTN vcmfb VDD VDD pfet_03v3 L=2u W=5u nf=1   m=1
+XMP2 OUTP vcmfb VDD VDD pfet_03v3 L=2u W=5u nf=1   m=1
+XMCT1 ct1 VTN VSS VSS nfet_03v3 L=2u W=5u nf=1   m=1
+XMCT2 ct2 VTN VSS VSS nfet_03v3 L=2u W=5u nf=1   m=1
+XMC1A VDD OUTP ct1 VSS nfet_03v3 L=1u W=2u nf=1   m=1
+XMC2A vcmfb VCM ct1 VSS nfet_03v3 L=1u W=2u nf=1   m=1
+XMC1B VDD OUTN ct2 VSS nfet_03v3 L=1u W=2u nf=1   m=1
+XMC2B vcmfb VCM ct2 VSS nfet_03v3 L=1u W=2u nf=1   m=1
+XMPCML vcmfb vcmfb VDD VDD pfet_03v3 L=2u W=5u nf=1   m=1
+.ends

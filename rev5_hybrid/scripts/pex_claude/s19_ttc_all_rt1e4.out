@@ -1,0 +1,11 @@
+s19_ttc_all_rt1e4: window 2.5-4.0 us, reltol 1e-4
+  oip oin diff: mean -11.07 mV; 24.83 MHz 2668.2 uV, 24.52 MHz 2318.7 uV, 25.14 MHz 2313.7 uV, 24.21 MHz 1478.3 uV
+  oip oin cm: mean 788.30 mV; 24.83 MHz 61065.9 uV, 24.52 MHz 53085.4 uV, 25.14 MHz 52938.7 uV, 24.21 MHz 33851.9 uV
+  oqp oqn diff: mean 28.17 mV; 24.83 MHz 3895.8 uV, 24.52 MHz 3386.9 uV, 25.14 MHz 3377.2 uV, 24.21 MHz 2160.2 uV
+  oqp oqn cm: mean 788.51 mV; 24.83 MHz 60801.0 uV, 24.52 MHz 52855.3 uV, 25.14 MHz 52708.8 uV, 24.21 MHz 33705.1 uV
+  mip min diff: mean -0.09 mV; 24.82 MHz 77.4 uV, 25.13 MHz 67.4 uV, 24.51 MHz 66.9 uV, 25.44 MHz 42.9 uV
+  mip min cm: mean 784.16 mV; 24.83 MHz 122470.5 uV, 24.52 MHz 106466.8 uV, 25.14 MHz 106170.1 uV, 24.21 MHz 67894.3 uV
+  gmp gmn diff: mean 3.03 mV; 24.83 MHz 15000.5 uV, 24.52 MHz 13040.0 uV, 25.14 MHz 13003.9 uV, 24.21 MHz 8315.3 uV
+  gmp gmn cm: mean 755.31 mV; 24.83 MHz 148382.8 uV, 24.52 MHz 128993.7 uV, 25.14 MHz 128633.0 uV, 24.21 MHz 82259.5 uV
+  lnap lnan diff: mean 169.47 mV; 24.83 MHz 3098.3 uV, 24.52 MHz 2693.5 uV, 25.14 MHz 2685.9 uV, 24.21 MHz 1717.8 uV
+  lnap lnan cm: mean 1887.71 mV; 24.83 MHz 12968.5 uV, 24.52 MHz 11273.6 uV, 25.14 MHz 11242.5 uV, 24.21 MHz 7188.9 uV

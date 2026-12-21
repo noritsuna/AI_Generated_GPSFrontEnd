@@ -1,0 +1,97 @@
+.subckt nor2 A B Y VDD VSS
+XMN1 Y A VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMN2 Y B VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMP1 n1 A VDD VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XMP2 Y B n1 VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+.ends
+.subckt nand2 A B Y VDD VSS
+XMN1 Y A n1 VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMN2 n1 B VSS VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMP1 Y A VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XMP2 Y B VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+.ends
+.subckt tap_sf IN VB EN ENB OUT VDD VSS
+XMSN x EN IN VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMSP x ENB IN VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XCAC x g cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=41
+XRB vbm g VSS ppolyf_u_1k r_width=1u r_length=200u
+XMBP vbm ENB VB VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+XMBN vbm ENB VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMSF VDD g OUT VSS nfet_03v3 L=0.5u W=20u nf=4   m=1
+.ends
+.subckt inv_dig A Y VDD VSS
+XMN Y A VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMP Y A VDD VDD pfet_03v3 L=0.28u W=2u nf=1   m=1
+.ends
+.subckt r2r_buf IN IREF OUT VDD VSS
+XMN_LOC IREF IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMN_P1 pb IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMP_LOC pb pb VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPT pt pb VDD VDD pfet_03v3 L=2u W=64u nf=8   m=1
+XMP1 n1 IN pt VDD pfet_03v3 L=1u W=48u nf=8   m=1
+XMP2 OUT OUT pt VDD pfet_03v3 L=1u W=48u nf=8   m=1
+XMNL1 n1 n1 VSS VSS nfet_03v3 L=1u W=16u nf=4   m=1
+XMNL2 OUT n1 VSS VSS nfet_03v3 L=1u W=16u nf=4   m=1
+XMNT nt IREF VSS VSS nfet_03v3 L=2u W=32u nf=4   m=1
+XMN1 p1 IN nt VSS nfet_03v3 L=1u W=24u nf=4   m=1
+XMN2 OUT OUT nt VSS nfet_03v3 L=1u W=24u nf=4   m=1
+XMPL1 p1 p1 VDD VDD pfet_03v3 L=1u W=32u nf=8   m=1
+XMPL2 OUT p1 VDD VDD pfet_03v3 L=1u W=32u nf=8   m=1
+XCOUT OUT VSS cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6 m=1
+.ends
+.subckt test_r5 TIP TIN TQP TQN VIP VIN VQP VQN LIP LIN LQP LQN A0 A1 A2 A3 TA0 TA1 TA2 AM0 AM1 AM2 AM3 IREF IREF_AM PIP PIN PQP  PQN BI BQ AMO VBT VDD VSS
+XI0 TA0 ta0b VDD VSS inv_dig
+XI2 TA2 ta2b VDD VSS inv_dig
+XNO TA0 TA1 n01 VDD VSS nor2
+XNA n01 ta2b anyt VDD VSS nand2
+XIA anyt anyb VDD VSS inv_dig
+XRBH VBT VDD VSS ppolyf_u_1k r_width=1u r_length=60u
+XRBL VSS VBT VSS ppolyf_u_1k r_width=1u r_length=140u
+XCBT VBT VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=41
+XTIP TIP VBT TA0 ta0b LIP VDD VSS tap_sf
+XVIP VIP VBT TA2 ta2b LIP VDD VSS tap_sf
+XTIN TIN VBT TA0 ta0b LIN VDD VSS tap_sf
+XVIN VIN VBT TA2 ta2b LIN VDD VSS tap_sf
+XTQP TQP VBT TA0 ta0b LQP VDD VSS tap_sf
+XVQP VQP VBT TA2 ta2b LQP VDD VSS tap_sf
+XTQN TQN VBT TA0 ta0b LQN VDD VSS tap_sf
+XVQN VQN VBT TA2 ta2b LQN VDD VSS tap_sf
+XMN_LOC IREF IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMGN nbt anyt IREF VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMGP nbt anyb IREF VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XMGD nbt anyb VSS VSS nfet_03v3 L=0.28u W=1u nf=1   m=1
+XMTIP LIP nbt VSS VSS nfet_03v3 L=2u W=160u nf=20   m=1
+XRPIP PIP LIP VSS ppolyf_u_1k r_width=10u r_length=1u
+XMTIN LIN nbt VSS VSS nfet_03v3 L=2u W=160u nf=20   m=1
+XRPIN PIN LIN VSS ppolyf_u_1k r_width=10u r_length=1u
+XMTQP LQP nbt VSS VSS nfet_03v3 L=2u W=160u nf=20   m=1
+XRPQP PQP LQP VSS ppolyf_u_1k r_width=10u r_length=1u
+XMTQN LQN nbt VSS VSS nfet_03v3 L=2u W=160u nf=20   m=1
+XRPQN PQN LQN VSS ppolyf_u_1k r_width=10u r_length=1u
+XMNB pbt nbt VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMPB pbt pbt VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMCIP sIP pbt VDD VDD pfet_03v3 L=2u W=320u nf=40   m=1
+XMFIP VSS LIP sIP sIP pfet_03v3 L=0.5u W=40u nf=8   m=1
+XROIP BI sIP VSS ppolyf_u_1k r_width=10u r_length=1u
+XMCQP sQP pbt VDD VDD pfet_03v3 L=2u W=320u nf=40   m=1
+XMFQP VSS LQP sQP sQP pfet_03v3 L=0.5u W=40u nf=8   m=1
+XROQP BQ sQP VSS ppolyf_u_1k r_width=10u r_length=1u
+XIM0 AM0 am0b VDD VSS inv_dig
+XRA0 ar0 A0 VSS ppolyf_u_1k r_width=1u r_length=100u
+XMAN0 am AM0 ar0 VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMAP0 am am0b ar0 VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XIM1 AM1 am1b VDD VSS inv_dig
+XRA1 ar1 A1 VSS ppolyf_u_1k r_width=1u r_length=100u
+XMAN1 am AM1 ar1 VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMAP1 am am1b ar1 VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XIM2 AM2 am2b VDD VSS inv_dig
+XRA2 ar2 A2 VSS ppolyf_u_1k r_width=1u r_length=100u
+XMAN2 am AM2 ar2 VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMAP2 am am2b ar2 VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XIM3 AM3 am3b VDD VSS inv_dig
+XRA3 ar3 A3 VSS ppolyf_u_1k r_width=1u r_length=100u
+XMAN3 am AM3 ar3 VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMAP3 am am3b ar3 VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+XAB am IREF_AM amb VDD VSS r2r_buf
+XRAM AMO amb VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends

@@ -1,0 +1,38 @@
+s9_ttc_min_par_lay1.txt
+  TIA 0.3-10 MHz: +4.082 MHz 5873.3 uV, -3.986 MHz 172.1 uV, +3.300 MHz 141.7 uV, +4.864 MHz 135.9 uV, +8.163 MHz 121.3 uV, -8.183 MHz 108.3 uV
+  TIA 10-30 MHz: +16.365 MHz 2038.5 uV, -16.365 MHz 1934.7 uV, +20.256 MHz 100.5 uV, -12.493 MHz 99.5 uV, +12.398 MHz 82.1 uV
+  ADC 0.3-10 MHz: +4.082 MHz 387.77 mV, +4.864 MHz 10.28 mV, +3.281 MHz 9.13 mV, +0.305 MHz 3.58 mV, +2.575 MHz 2.14 mV, -0.401 MHz 1.82 mV
+  band sums (complex, amplitude): TIA 1.5-3 41.3 uV, 3-5 5890.7 uV, 5-7 45.6 uV; ADC 1.5-3 2.2 mV, 3-5 388.9 mV, 5-7 2.5 mV
+  per node (real signals, amplitude) at 4.082 MHz and 16.365 MHz; mean
+    vbp: 17.6 uV, 221.1 uV; mean 1.4126
+    vtn: 60.5 uV, 151.3 uV; mean 0.9536
+    vcm_bg: 1490.5 uV, 38.0 uV; mean 0.7805
+    vbg_mon: 30.3 uV, 135.9 uV; mean 1.1896
+    vcm_gm: 3.0 uV, 2906.0 uV; mean 1.8101
+    fs: 11.6 uV, 2096584.1 uV; mean 1.6457
+    fb: 11.5 uV, 2096167.6 uV; mean 1.6448
+    refck: 12.1 uV, 2096133.3 uV; mean 1.6608
+    tia_ip: 1789.2 uV, 1187.6 uV; mean 0.7912
+    tia_in: 4023.0 uV, 1327.1 uV; mean 0.7771
+    tia_qp: 3728.7 uV, 1456.4 uV; mean 0.7919
+    tia_qn: 2699.6 uV, 1628.9 uV; mean 0.7763
+    aip: 184782.6 uV, 6139.3 uV; mean 2.2338
+    ain: 201972.9 uV, 5836.4 uV; mean 2.2210
+    aqp: 185553.7 uV, 6230.3 uV; mean 2.2385
+    aqn: 203242.1 uV, 5975.4 uV; mean 2.2173
+    I_SIGN: 1889980.2 uV, 1347.5 uV; mean 1.6862
+    I_MAG: 325.1 uV, 2930.7 uV; mean 1.6203
+    Q_SIGN: 1865113.0 uV, 1260.4 uV; mean 1.6863
+    Q_MAG: 428.0 uV, 7752.0 uV; mean 1.6714
+    p0: 4.5 uV, 33.4 uV; mean 1.7880
+    p2: 8.0 uV, 116.1 uV; mean 1.7801
+    VCTRL: 5.3 uV, 16.8 uV; mean 1.4133
+    VC_HI: 0.1 uV, 9.8 uV; mean 0.0022
+    VC_LO: 0.1 uV, 152.1 uV; mean 0.0022
+    IBIAS: 21.0 uV, 36.3 uV; mean 0.4267
+    VBGT: 4.8 uV, 6.0 uV; mean 1.1896
+    i(VVDD): 3.9 uV, 151.3 uV; mean -0.0396
+    i(VVDDV): 0.3 uV, 26.8 uV; mean -0.0259
+    VSS: 0.1 uV, 9.8 uV; mean 0.0022
+    VDD: 0.4 uV, 27.8 uV; mean 3.2960
+    VDDV: 0.0 uV, 4.9 uV; mean 3.2974

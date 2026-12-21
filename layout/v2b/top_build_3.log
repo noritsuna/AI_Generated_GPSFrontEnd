@@ -1,0 +1,14 @@
+[     0s] attempt 0  chan [5.0, 5.0, 5.0, 5.0, 5.0]  gap [4.0, 4.0, 4.0, 4.0, 4.0]  side 7.0 (um)
+route vmon_buf: OK []  grid 72x80 nets 7
+route refbuf: OK []  grid 114x115 nets 6
+[     2s] floor gnss_afe_analog: rows 0-192 197-766 771-978 983-1228 1233-1479
+[    42s]   it  0    37s  fails 0 []  overlaps 4302  hot 87@(430,-10) 87@(450,-10) 87@(490,-10) 84@(470,-10) 84@(510,-10) 76@(670,1230)  slow CAL_EN:12s CAL_CK:5s mqp:3s
+[    75s]   it  1    34s  fails 0 []  overlaps 55  hot 23@(430,1230) 8@(670,850) 6@(670,910) 6@(670,950) 4@(670,1190) 3@(470,210)  slow CAL_EN:12s nb:4s CAL_CK:3s
+[   112s]   it  2    37s  fails 0 []  overlaps 12  hot 8@(670,850) 4@(690,950)  slow CAL_EN:11s nb:7s CAL_CK:4s
+[   148s]   it  3    36s  fails 0 []  overlaps 2  hot 2@(670,850)  slow CAL_EN:11s nb:8s CAL_CK:4s
+[   184s]   it  4    36s  fails 0 []  overlaps 0  hot   slow CAL_EN:11s nb:7s CAL_CK:4s
+route gnss_afe_analog: OK []  grid 1462x2144 nets 70
+mesh gnss_afe_analog: 302 rails, 270 stripe segments (3 VDDV stripes), 1298 via4 arrays
+[   203s] route=True size=1022.4x1500.5um
+[   212s] DRC 0 []
+[   217s] LVS OK ['Flattening unmatched subcell gnss_afe_analog_R1u_0 in circuit gnss_afe_analog (0)(1 instance)', 'Netlists match uniquely.', 'Final result: Circuits match uniquely.'] /home/noritsuna/GPS_v2/layout/mag/gnss_afe_analog.lvs.rpt

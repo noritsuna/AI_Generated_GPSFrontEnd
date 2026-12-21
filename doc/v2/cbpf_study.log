@@ -1,0 +1,40 @@
+== GPS L1 C/A, C/N0 44 dB-Hz, 300 ms; C/N0 change against no loss [dB]: filter only / filter + 2-bit I,Q / filter + 2-bit I only
+  lpf 7.0 MHz 4th, RC nominal                   -0.31   -0.73   -3.83
+  cbpf 3 poles +-3.0 MHz, RC nominal            -0.12   -0.39   -0.72
+  cbpf 3 poles +-2.5 MHz, RC nominal            -0.15   -0.41   -0.70
+  cbpf 4 poles +-3.0 MHz, RC nominal            -0.11   -0.39   -0.65
+  cbpf 2 poles +-3.0 MHz, RC nominal            -0.12   -0.40   -0.65
+  lpf 7.0 MHz 4th, RC -22 % (fast)              -0.60   -1.11   -4.04
+  cbpf 3 poles +-3.0 MHz, RC -22 % (fast)       -0.09   -0.40   -0.77
+  lpf 7.0 MHz 4th, RC +30 % (slow)              -0.21   -0.58   -3.66
+  cbpf 3 poles +-3.0 MHz, RC +30 % (slow)       -0.15   -0.41   -0.67
+  lpf 7.0 MHz 4th, RC -5 %                      -0.36   -0.77   -3.89
+  cbpf 3 poles +-3.0 MHz, RC -5 %               -0.11   -0.38   -0.71
+  cbpf 3 poles +-2.5 MHz, RC -5 %               -0.16   -0.44   -0.75
+  cbpf 4 poles +-3.0 MHz, RC -5 %               -0.12   -0.40   -0.74
+  cbpf 2 poles +-3.0 MHz, RC -5 %               -0.14   -0.44   -0.71
+  lpf 7.0 MHz 4th, RC +5 %                      -0.28   -0.71   -3.79
+  cbpf 3 poles +-3.0 MHz, RC +5 %               -0.14   -0.39   -0.75
+  cbpf 3 poles +-2.5 MHz, RC +5 %               -0.14   -0.40   -0.63
+  cbpf 4 poles +-3.0 MHz, RC +5 %               -0.12   -0.40   -0.60
+  cbpf 2 poles +-3.0 MHz, RC +5 %               -0.12   -0.38   -0.63
+== Galileo E1 BOC(1,1), C/N0 44 dB-Hz, 300 ms; C/N0 change against no loss [dB]: filter only / filter + 2-bit I,Q / filter + 2-bit I only
+  lpf 7.0 MHz 4th, RC nominal                   -0.90   -1.35   -4.61
+  cbpf 3 poles +-3.0 MHz, RC nominal            -0.40   -0.69   -1.39
+  cbpf 3 poles +-2.5 MHz, RC nominal            -0.50   -0.77   -1.38
+  cbpf 4 poles +-3.0 MHz, RC nominal            -0.38   -0.68   -1.14
+  cbpf 2 poles +-3.0 MHz, RC nominal            -0.40   -0.69   -0.80
+  lpf 7.0 MHz 4th, RC -22 % (fast)              -1.16   -1.68   -4.35
+  cbpf 3 poles +-3.0 MHz, RC -22 % (fast)       -0.29   -0.61   -1.02
+  lpf 7.0 MHz 4th, RC +30 % (slow)              -0.67   -1.08   -4.26
+  cbpf 3 poles +-3.0 MHz, RC +30 % (slow)       -0.48   -0.76   -1.36
+  lpf 7.0 MHz 4th, RC -5 %                      -0.99   -1.44   -4.81
+  cbpf 3 poles +-3.0 MHz, RC -5 %               -0.35   -0.64   -1.25
+  cbpf 3 poles +-2.5 MHz, RC -5 %               -0.55   -0.83   -1.51
+  cbpf 4 poles +-3.0 MHz, RC -5 %               -0.40   -0.71   -1.33
+  cbpf 2 poles +-3.0 MHz, RC -5 %               -0.43   -0.75   -0.85
+  lpf 7.0 MHz 4th, RC +5 %                      -0.82   -1.27   -4.43
+  cbpf 3 poles +-3.0 MHz, RC +5 %               -0.47   -0.75   -1.48
+  cbpf 3 poles +-2.5 MHz, RC +5 %               -0.47   -0.72   -1.21
+  cbpf 4 poles +-3.0 MHz, RC +5 %               -0.39   -0.68   -1.05
+  cbpf 2 poles +-3.0 MHz, RC +5 %               -0.37   -0.67   -0.85

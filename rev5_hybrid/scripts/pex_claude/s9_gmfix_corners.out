@@ -1,0 +1,63 @@
+== ss_max_gmfix
+s9_ss_max_gmfix.txt
+  TIA 0.3-10 MHz: +3.853 MHz 129.7 uV, +3.147 MHz 15.8 uV, +4.559 MHz 12.4 uV, -0.305 MHz 4.9 uV, +0.401 MHz 2.3 uV, +2.441 MHz 1.3 uV
+  TIA 10-30 MHz: -16.232 MHz 1.4 uV, +26.035 MHz 0.7 uV, +24.109 MHz 0.7 uV, +22.316 MHz 0.6 uV, +26.741 MHz 0.6 uV
+  ADC 0.3-10 MHz: +3.796 MHz 252.83 mV, +3.090 MHz 36.11 mV, +4.501 MHz 30.41 mV, +7.610 MHz 5.53 mV, +2.384 MHz 3.73 mV, -7.610 MHz 3.65 mV
+  band sums (complex, amplitude): TIA 1.5-3 4.6 uV, 3-5 135.5 uV, 5-7 1.4 uV; ADC 1.5-3 13.7 mV, 3-5 269.1 mV, 5-7 2.4 mV
+ss band 0 gain max, RF 2 uV: I(VDD) 40.9 mA, I(VDDV) 30.4 mA; VBG 1.211 V, VCM_BG 0.793, VCM_GM 1.721, VTN 1.1493 V, IBIAS 41.2 uA, VC_HI/VC_LO 3.1/0.0 V
+   VBP at 1u 1.989 2u 1.469 3u 0.959 4u 0.571 5u 0.530 6u 0.550 7u 0.553 8u 0.552 9u 0.551 V; f_VCO 785.669 MHz (+0.001 %), f_IF 4.081 MHz
+   TIA output: gain from the RF input +36.41 dB, I 0.13 mV / Q 0.13 mV peak (Q/I -0.11 dB, phase -90.3 deg), image 43.2 dB, offset I +4.2 / Q +8.3 mV, common mode 0.792 V, residual rms (after removing the tone) I 0.35 mV
+   ADC input: gain from the RF input +102.25 dB, I 259.57 mV / Q 258.89 mV peak (Q/I -0.02 dB, phase -90.7 deg), image 44.1 dB, offset I -2.1 / Q +0.7 mV, common mode 1.969 V, residual rms (after removing the tone) I 47.85 mV
+   ADC codes (24 samples): I mean +0.00 |I|=3 67 %, Q mean -0.08 |Q|=3 67 %; tone in the codes: wanted 3.35, image 0.09 (code units)
+== ff_max_gmfix
+s9_ff_max_gmfix.txt
+  TIA 0.3-10 MHz: +4.101 MHz 242.6 uV, +1.926 MHz 10.2 uV, +3.319 MHz 8.1 uV, +4.883 MHz 5.8 uV, -1.926 MHz 3.7 uV, +5.856 MHz 3.1 uV
+  TIA 10-30 MHz: +18.291 MHz 14.0 uV, -14.439 MHz 12.9 uV, +20.256 MHz 9.0 uV, -12.493 MHz 6.4 uV, -16.365 MHz 5.4 uV
+  ADC 0.3-10 MHz: +4.101 MHz 823.45 mV, +8.202 MHz 178.60 mV, -8.202 MHz 118.03 mV, +1.945 MHz 30.37 mV, +3.319 MHz 26.32 mV, +4.883 MHz 23.54 mV
+  band sums (complex, amplitude): TIA 1.5-3 11.1 uV, 3-5 242.2 uV, 5-7 3.9 uV; ADC 1.5-3 30.4 mV, 3-5 821.4 mV, 5-7 16.1 mV
+ff band 0 gain max, RF 2 uV: I(VDD) 49.1 mA, I(VDDV) 27.0 mA; VBG 1.191 V, VCM_BG 0.781, VCM_GM 1.902, VTN 0.8091 V, IBIAS 54.8 uA, VC_HI/VC_LO 0.0/0.0 V
+   VBP at 1u 2.561 2u 1.826 3u 1.917 4u 1.918 5u 1.918 6u 1.917 7u 1.917 8u 1.918 9u 1.917 V; f_VCO 785.669 MHz (+0.001 %), f_IF 4.081 MHz
+   TIA output: gain from the RF input +41.85 dB, I 0.24 mV / Q 0.25 mV peak (Q/I +0.20 dB, phase -90.4 deg), image 38.2 dB, offset I -11.7 / Q +15.0 mV, common mode 0.780 V, residual rms (after removing the tone) I 0.81 mV
+   ADC input: gain from the RF input +112.41 dB, I 821.79 mV / Q 847.09 mV peak (Q/I +0.26 dB, phase -87.6 deg), image 31.7 dB, offset I -0.8 / Q +6.8 mV, common mode 2.598 V, residual rms (after removing the tone) I 181.28 mV
+   ADC codes (24 samples): I mean +0.25 |I|=3 88 %, Q mean +0.00 |Q|=3 100 %; tone in the codes: wanted 4.07, image 0.24 (code units)
+== ttc_max_gmsch_holdvbp_noin
+s9_ttc_max_gmsch_holdvbp_noin.txt
+  TIA 0.3-10 MHz: -4.997 MHz 98.5 uV, +4.997 MHz 24.0 uV, -0.305 MHz 6.4 uV, +0.401 MHz 4.1 uV, +9.995 MHz 3.4 uV, -4.215 MHz 3.1 uV
+  TIA 10-30 MHz: -24.166 MHz 2014.8 uV, +24.166 MHz 1223.9 uV, +19.169 MHz 101.7 uV, -24.948 MHz 53.9 uV, -23.365 MHz 53.6 uV
+  ADC 0.3-10 MHz: +4.997 MHz 63.77 mV, +5.760 MHz 1.79 mV, -4.997 MHz 1.61 mV, +4.215 MHz 1.30 mV, +2.365 MHz 1.22 mV, +3.262 MHz 1.02 mV
+  band sums (complex, amplitude): TIA 1.5-3 0.8 uV, 3-5 73.6 uV, 5-7 69.7 uV; ADC 1.5-3 1.6 mV, 3-5 46.4 mV, 5-7 43.6 mV
+ttc band 0 gain max, RF 0 uV: I(VDD) 39.7 mA, I(VDDV) 25.6 mA; VBG 1.198 V, VCM_BG 0.784, VCM_GM 1.811, VTN 0.9516 V, IBIAS 43.0 uA, VC_HI/VC_LO 0.0/0.0 V
+   VBP at 1u 3.300 2u 1.415 3u 1.415 4u 1.415 5u 1.415 6u 1.415 7u 1.415 8u 1.415 9u 1.415 V; f_VCO 785.639 MHz (-0.003 %), f_IF 4.143 MHz
+   TIA output: gain from the RF input +inf dB, I 0.02 mV / Q 0.01 mV peak (Q/I -3.23 dB, phase +105.4 deg), image -12.8 dB, offset I -9.1 / Q +14.6 mV, common mode 0.789 V, residual rms (after removing the tone) I 2.04 mV
+   ADC input: gain from the RF input +inf dB, I 10.20 mV / Q 11.18 mV peak (Q/I +0.79 dB, phase -99.7 deg), image 20.3 dB, offset I -0.8 / Q +2.1 mV, common mode 2.189 V, residual rms (after removing the tone) I 44.12 mV
+   ADC codes (24 samples): I mean +0.00 |I|=3 0 %, Q mean +0.08 |Q|=3 0 %; tone in the codes: wanted 0.26, image 0.19 (code units)
+== ss_max_par
+s9_ss_max_par.txt
+  TIA 0.3-10 MHz: -0.305 MHz 68.5 uV, +2.613 MHz 38.7 uV, +4.025 MHz 37.5 uV, +0.401 MHz 30.7 uV, -2.632 MHz 19.7 uV, +6.523 MHz 11.4 uV
+  TIA 10-30 MHz: +19.054 MHz 3139.2 uV, -19.054 MHz 1134.5 uV, +16.365 MHz 182.6 uV, -16.384 MHz 143.4 uV, +19.836 MHz 82.2 uV
+  ADC 0.3-10 MHz: +4.025 MHz 70.93 mV, +2.632 MHz 69.51 mV, -0.362 MHz 8.80 mV, +5.436 MHz 7.96 mV, +1.926 MHz 7.93 mV, +4.730 MHz 5.49 mV
+  band sums (complex, amplitude): TIA 1.5-3 44.3 uV, 3-5 38.1 uV, 5-7 19.5 uV; ADC 1.5-3 69.2 mV, 3-5 71.5 mV, 5-7 9.0 mV
+== ff_max
+s9_ff_max.txt
+  TIA 0.3-10 MHz: +4.444 MHz 185.9 uV, -4.387 MHz 123.2 uV, +2.460 MHz 94.7 uV, +6.294 MHz 85.5 uV, -2.441 MHz 50.9 uV, -6.275 MHz 45.2 uV
+  TIA 10-30 MHz: -11.978 MHz 74.6 uV, +20.752 MHz 55.2 uV, +11.997 MHz 41.9 uV, -27.161 MHz 41.4 uV, -19.531 MHz 38.0 uV
+  ADC 0.3-10 MHz: +4.425 MHz 645.96 mV, +2.422 MHz 316.09 mV, +6.905 MHz 96.85 mV, +3.719 MHz 94.96 mV, +5.493 MHz 75.17 mV, +8.869 MHz 73.98 mV
+  band sums (complex, amplitude): TIA 1.5-3 106.6 uV, 3-5 217.3 uV, 5-7 106.7 uV; ADC 1.5-3 337.2 mV, 3-5 632.6 mV, 5-7 123.7 mV
+== VCO lock, ss_max_gmfix
+s9_ss_max_gmfix.txt
+   1.5- 2.0u: f_VCO  858.2671 MHz (+72603.1 kHz)  VBP 1.6716
+   2.0- 2.5u: f_VCO  607.2911 MHz (-178372.9 kHz)  VBP 1.4009
+   2.5- 3.0u: f_VCO  541.1845 MHz (-244479.5 kHz)  VBP 1.0970
+   3.0- 3.5u: f_VCO  687.5347 MHz (-98129.3 kHz)  VBP 0.7571
+   3.5- 4.0u: f_VCO  837.5341 MHz (+51870.1 kHz)  VBP 0.4604
+   4.0- 4.5u: f_VCO  798.3611 MHz (+12697.1 kHz)  VBP 0.5308
+   4.5- 5.0u: f_VCO  793.0383 MHz ( +7374.3 kHz)  VBP 0.5395
+   5.0- 5.5u: f_VCO  789.3512 MHz ( +3687.2 kHz)  VBP 0.5462
+   5.5- 6.0u: f_VCO  787.4029 MHz ( +1738.9 kHz)  VBP 0.5496
+   6.0- 6.5u: f_VCO  786.5732 MHz (  +909.2 kHz)  VBP 0.5511
+   6.5- 7.0u: f_VCO  786.0312 MHz (  +367.2 kHz)  VBP 0.5520
+   7.0- 7.5u: f_VCO  785.9058 MHz (  +241.8 kHz)  VBP 0.5522
+   7.5- 8.0u: f_VCO  785.8091 MHz (  +145.1 kHz)  VBP 0.5524
+   8.0- 8.5u: f_VCO  785.7445 MHz (   +80.5 kHz)  VBP 0.5525
+   8.5- 9.0u: f_VCO  785.7031 MHz (   +39.1 kHz)  VBP 0.5526
+   9.0- 9.5u: f_VCO  785.6846 MHz (   +20.6 kHz)  VBP 0.5526

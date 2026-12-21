@@ -1,0 +1,30 @@
+* Fresh ADC2B PEX Zero-Mean Bipolar (ff_3v63)
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice ff
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_ff
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_ff
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_ff
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_ff
+.include /home/noritsuna/GPS/audit_20261211/adc_pex/adc2b_r5_fresh.pex.spice
+.temp -40
+.option gmin=1e-12 reltol=1e-3
+
+VDD vdd 0 3.63
+VSS vss 0 0
+IB vdd iref 47u
+VCLK clk 0 pulse(0 3.63 5n 0.2n 0.2n 30n 61.095n)
+VCM vcm 0 2.15
+VDIF vdif 0 pwl(0 0 110n 0 115.2n 0.2200 172.2n 0.2200 176.3n -0.2200 233.3n -0.2200 237.4n 0.1600 294.4n 0.1600 298.5n -0.1600 355.5n -0.1600 359.6n 0.1400 416.6n 0.1400 420.7n -0.1400 477.7n -0.1400 481.8n 0.1200 538.8n 0.1200 542.9n -0.1200 599.9n -0.1200 604.0n 0.1000 661.0n 0.1000 665.0n -0.1000 722.0n -0.1000 726.1n 0.0800 783.1n 0.0800 787.2n -0.0800 844.2n -0.0800 848.3n 0.0500 905.3n 0.0500 909.4n -0.0500 966.4n -0.0500 970.5n 0.0150 1027.5n 0.0150 1031.6n -0.0150 1088.6n -0.0150 1092.7n 0.0050 1149.7n 0.0050 1153.8n -0.0050 1210.8n -0.0050)
+EP inp vcm vdif 0 0.5
+EN inn vcm vdif 0 -0.5
+CL1 sign 0 20f
+CL2 mag 0 20f
+XADC vss vdd inp inn clk iref sign mag adc2b_r5_flat_new
+
+.control
+set num_threads=2
+tran 0.5n 1220.8n
+wrdata /home/noritsuna/GPS/audit_20261211/adc_pex/adc_bp_ff_3v63.dat v(clk) v(sign) v(mag)
+quit
+.endc
+.end

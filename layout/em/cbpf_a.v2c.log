@@ -1,0 +1,54 @@
+== $19 (klayout net $19): AI_MT_AQ_MT:sd +0.44 mA / 272 contacts = 0.002 mA each; AI_M1_AI_M2:sd -0.44 mA / 273 contacts = 0.002 mA each
+   M1: 0.36 mA/um over a 0.1 um wide wire (0.04 mA) at 33.3,35.9 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.44 mA/um over a 1.0 um wide wire (0.44 mA) at 6.9,57.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.44 mA/um over a 1.0 um wide wire (0.44 mA) at 6.1,45.1 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 170 vias, max 0.124 mA per via at 5.5,36.6 um  [limit 0.58 / 0.28] OK
+   V2: 20 vias, max 0.121 mA per via at 6.8,44.8 um  [limit 0.58 / 0.28] OK
+== $20 (klayout net $20): AI_MT_AQ_MT:sd +0.44 mA / 272 contacts = 0.002 mA each; AQ_M1_AQ_M2:sd -0.44 mA / 273 contacts = 0.002 mA each
+   M1: 0.36 mA/um over a 0.1 um wide wire (0.04 mA) at 66.2,35.9 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.39 mA/um over a 0.4 um wide wire (0.16 mA) at 39.8,44.7 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.44 mA/um over a 1.0 um wide wire (0.44 mA) at 39.0,44.9 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.44 mA/um over a 1.0 um wide wire (0.44 mA) at 40.4,59.3 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   V1: 170 vias, max 0.124 mA per via at 38.4,36.6 um  [limit 0.58 / 0.28] OK
+   V2: 12 vias, max 0.121 mA per via at 39.7,44.8 um  [limit 0.58 / 0.28] OK
+   V3: 16 vias, max 0.112 mA per via at 39.7,59.5 um  [limit 0.58 / 0.28] OK
+== $21 (klayout net $21): AI_MP3_AI_MP4_AI_MPD:sd +0.57 mA / 85 contacts = 0.007 mA each; AI_M3_AI_M4:sd -0.57 mA / 68 contacts = 0.008 mA each
+   M1: 0.38 mA/um over a 0.2 um wide wire (0.08 mA) at 73.9,36.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.39 mA/um over a 1.1 um wide wire (0.43 mA) at 84.3,35.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.52 mA/um over a 1.1 um wide wire (0.57 mA) at 87.3,35.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.57 mA/um over a 1.0 um wide wire (0.57 mA) at 88.4,34.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M5: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 4.50 at 85 C / 2.20 at 110 C] OK
+   V1: 24 vias, max 0.071 mA per via at 88.4,36.6 um  [limit 0.58 / 0.28] OK
+   V2: 55 vias, max 0.145 mA per via at 87.5,36.1 um  [limit 0.58 / 0.28] OK
+   V3: 554 vias, max 0.145 mA per via at 88.1,35.5 um  [limit 0.58 / 0.28] OK
+   V4: 94 vias, max 0.000 mA per via at 97.0,159.4 um  [limit 0.58 / 0.28] OK
+== $22 (klayout net $22): AI_MP3_AI_MP4_AI_MPD:sd +0.57 mA / 85 contacts = 0.007 mA each; AI_M3_AI_M4:sd -0.57 mA / 68 contacts = 0.008 mA each
+   M1: 0.38 mA/um over a 0.2 um wide wire (0.08 mA) at 80.1,36.9 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.41 mA/um over a 1.1 um wide wire (0.46 mA) at 128.0,35.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.52 mA/um over a 1.1 um wide wire (0.57 mA) at 85.2,37.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.57 mA/um over a 1.0 um wide wire (0.57 mA) at 86.2,36.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M5: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 4.50 at 85 C / 2.20 at 110 C] OK
+   V1: 24 vias, max 0.072 mA per via at 82.2,37.5 um  [limit 0.58 / 0.28] OK
+   V2: 91 vias, max 0.145 mA per via at 85.4,37.5 um  [limit 0.58 / 0.28] OK
+   V3: 526 vias, max 0.145 mA per via at 86.0,36.9 um  [limit 0.58 / 0.28] OK
+   V4: 94 vias, max 0.000 mA per via at 127.1,159.4 um  [limit 0.58 / 0.28] OK
+== $25 (klayout net $25): AQ_MP3_AQ_MP4_AQ_MPD:sd +0.57 mA / 85 contacts = 0.007 mA each; AQ_M3_AQ_M4:sd -0.57 mA / 68 contacts = 0.008 mA each
+   M1: 0.38 mA/um over a 0.2 um wide wire (0.08 mA) at 98.4,36.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.49 mA/um over a 0.1 um wide wire (0.05 mA) at 224.7,35.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.52 mA/um over a 1.1 um wide wire (0.57 mA) at 222.4,72.7 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.57 mA/um over a 1.0 um wide wire (0.57 mA) at 189.1,72.6 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M5: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 4.50 at 85 C / 2.20 at 110 C] OK
+   V1: 24 vias, max 0.071 mA per via at 112.9,36.6 um  [limit 0.58 / 0.28] OK
+   V2: 57 vias, max 0.144 mA per via at 112.0,36.6 um  [limit 0.58 / 0.28] OK
+   V3: 550 vias, max 0.145 mA per via at 222.6,72.8 um  [limit 0.58 / 0.28] OK
+   V4: 94 vias, max 0.000 mA per via at 133.2,158.9 um  [limit 0.58 / 0.28] OK
+== $28 (klayout net $28): AQ_MP3_AQ_MP4_AQ_MPD:sd +0.57 mA / 85 contacts = 0.007 mA each; AQ_M3_AQ_M4:sd -0.57 mA / 68 contacts = 0.008 mA each
+   M1: 0.38 mA/um over a 0.2 um wide wire (0.08 mA) at 110.8,36.9 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M2: 0.57 mA/um over a 1.0 um wide wire (0.57 mA) at 229.0,50.2 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M3: 0.57 mA/um over a 1.0 um wide wire (0.57 mA) at 197.2,54.0 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M4: 0.57 mA/um over a 1.0 um wide wire (0.57 mA) at 198.3,62.8 um  [limit 2.09 at 85 C / 1.00 at 110 C] OK
+   M5: 0.00 mA/um over a 0.0 um wide wire (0.00 mA) at 0.0,0.0 um  [limit 4.50 at 85 C / 2.20 at 110 C] OK
+   V1: 24 vias, max 0.072 mA per via at 106.7,37.5 um  [limit 0.58 / 0.28] OK
+   V2: 89 vias, max 0.145 mA per via at 230.3,50.4 um  [limit 0.58 / 0.28] OK
+   V3: 540 vias, max 0.146 mA per via at 101.4,53.2 um  [limit 0.58 / 0.28] OK
+   V4: 94 vias, max 0.000 mA per via at 170.6,158.9 um  [limit 0.58 / 0.28] OK

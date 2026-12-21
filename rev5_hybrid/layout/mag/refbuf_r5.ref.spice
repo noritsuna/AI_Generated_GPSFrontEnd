@@ -1,0 +1,21 @@
+.subckt inv_lo1 A Y VDD VSS
+XMN Y A VSS VSS nfet_03v3 L=0.28u W=2u nf=1   m=1
+XMP Y A VDD VDD pfet_03v3 L=0.28u W=4u nf=1   m=1
+.ends
+.subckt refbuf_r5 IN IREF OUT VDD VSS
+XMN_LOC IREF IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XRVH vcm VDD VSS ppolyf_u_1k r_width=1u r_length=50u
+XRVL VSS vcm VSS ppolyf_u_1k r_width=1u r_length=50u
+XCVCM vcm VSS cap_mim_2f0_m4m5_noshield c_width=50e-6 c_length=50e-6 m=1
+XCIN ip IN cap_mim_2f0_m4m5_noshield c_width=32.01e-6 c_length=32.01e-6 m=1
+XRIN vcm ip VSS ppolyf_u_1k r_width=1u r_length=200u
+XMT t IREF VSS VSS nfet_03v3 L=2u W=64u nf=8   m=1
+XM1 d1 vcm t VSS nfet_03v3 L=0.5u W=16u nf=4   m=1
+XM2 ao ip t VSS nfet_03v3 L=0.5u W=16u nf=4   m=1
+XMP1 d1 d1 VDD VDD pfet_03v3 L=0.5u W=24u nf=4   m=1
+XMP2 ao d1 VDD VDD pfet_03v3 L=0.5u W=24u nf=4   m=1
+XCSL ao_ac ao cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6 m=1
+XRSL bo ao_ac VSS ppolyf_u_1k r_width=1u r_length=200u
+XS1 ao_ac bo VDD VSS inv_lo1
+XS2 bo OUT VDD VSS inv_lo1
+.ends

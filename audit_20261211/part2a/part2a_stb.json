@@ -1,0 +1,574 @@
+{
+  "bgr_main": {
+    "tt_27": {
+      "dc_dB": 44.8,
+      "ugbw_MHz": 4.122,
+      "pm_deg": 60.8,
+      "gm_dB": 12.6,
+      "f180_MHz": 14.08
+    },
+    "tt_m40": {
+      "dc_dB": 48.3,
+      "ugbw_MHz": 5.73,
+      "pm_deg": 54.3,
+      "gm_dB": 11.2,
+      "f180_MHz": 16.24
+    },
+    "ss_85": {
+      "dc_dB": 42.6,
+      "ugbw_MHz": 2.756,
+      "pm_deg": 66.1,
+      "gm_dB": 14.0,
+      "f180_MHz": 11.35
+    },
+    "ff_m40": {
+      "dc_dB": 47.5,
+      "ugbw_MHz": 6.866,
+      "pm_deg": 52.5,
+      "gm_dB": 10.7,
+      "f180_MHz": 18.45
+    },
+    "fs_27": {
+      "dc_dB": 44.5,
+      "ugbw_MHz": 4.104,
+      "pm_deg": 60.7,
+      "gm_dB": 12.6,
+      "f180_MHz": 13.95
+    },
+    "sf_27": {
+      "dc_dB": 44.9,
+      "ugbw_MHz": 4.138,
+      "pm_deg": 61.0,
+      "gm_dB": 12.7,
+      "f180_MHz": 14.21
+    }
+  },
+  "lna_replica": {
+    "tt_27": {
+      "dc_dB": 58.0,
+      "ugbw_MHz": 1.505,
+      "pm_deg": 75.5,
+      "gm_dB": 37.2,
+      "f180_MHz": 32.01
+    },
+    "tt_m40": {
+      "dc_dB": 61.3,
+      "ugbw_MHz": 2.206,
+      "pm_deg": 74.1,
+      "gm_dB": 34.3,
+      "f180_MHz": 36.45
+    },
+    "ss_85": {
+      "dc_dB": 50.8,
+      "ugbw_MHz": 1.05,
+      "pm_deg": 76.5,
+      "gm_dB": 39.2,
+      "f180_MHz": 26.31
+    },
+    "ff_m40": {
+      "dc_dB": 60.7,
+      "ugbw_MHz": 2.341,
+      "pm_deg": 74.4,
+      "gm_dB": 34.7,
+      "f180_MHz": 40.71
+    },
+    "fs_27": {
+      "dc_dB": 58.8,
+      "ugbw_MHz": 1.596,
+      "pm_deg": 75.3,
+      "gm_dB": 36.6,
+      "f180_MHz": 32.41
+    },
+    "sf_27": {
+      "dc_dB": 56.4,
+      "ugbw_MHz": 1.41,
+      "pm_deg": 75.8,
+      "gm_dB": 37.8,
+      "f180_MHz": 31.59
+    }
+  },
+  "rfgm_cmfb": {
+    "tt_27": {
+      "dc_dB": 68.1,
+      "ugbw_MHz": 45.412,
+      "pm_deg": 55.1,
+      "gm_dB": 12.1,
+      "f180_MHz": 86.37
+    },
+    "tt_m40": {
+      "dc_dB": 69.0,
+      "ugbw_MHz": 53.313,
+      "pm_deg": 41.4,
+      "gm_dB": 11.0,
+      "f180_MHz": 93.93
+    },
+    "ss_85": {
+      "dc_dB": 65.7,
+      "ugbw_MHz": 34.097,
+      "pm_deg": 61.7,
+      "gm_dB": 12.7,
+      "f180_MHz": 68.76
+    },
+    "ff_m40": {
+      "dc_dB": 70.4,
+      "ugbw_MHz": 63.26,
+      "pm_deg": 47.4,
+      "gm_dB": 11.4,
+      "f180_MHz": 113.91
+    },
+    "fs_27": {
+      "dc_dB": 67.7,
+      "ugbw_MHz": 44.389,
+      "pm_deg": 55.7,
+      "gm_dB": 12.1,
+      "f180_MHz": 85.25
+    },
+    "sf_27": {
+      "dc_dB": 68.3,
+      "ugbw_MHz": 46.383,
+      "pm_deg": 54.7,
+      "gm_dB": 12.2,
+      "f180_MHz": 87.55
+    }
+  },
+  "tia_dm": {
+    "tt_27": {
+      "dc_dB": 37.1,
+      "ugbw_MHz": 183.334,
+      "pm_deg": 64.1,
+      "gm_dB": 21.8,
+      "f180_MHz": 889.21
+    },
+    "tt_m40": {
+      "dc_dB": 39.2,
+      "ugbw_MHz": 233.592,
+      "pm_deg": 68.2,
+      "gm_dB": null,
+      "f180_MHz": null
+    },
+    "ss_85": {
+      "dc_dB": 35.1,
+      "ugbw_MHz": 136.797,
+      "pm_deg": 66.5,
+      "gm_dB": 21.4,
+      "f180_MHz": 634.09
+    },
+    "ff_m40": {
+      "dc_dB": 39.5,
+      "ugbw_MHz": 264.418,
+      "pm_deg": 63.5,
+      "gm_dB": null,
+      "f180_MHz": null
+    },
+    "fs_27": {
+      "dc_dB": 37.2,
+      "ugbw_MHz": 182.586,
+      "pm_deg": 66.2,
+      "gm_dB": 22.3,
+      "f180_MHz": 949.72
+    },
+    "sf_27": {
+      "dc_dB": 36.9,
+      "ugbw_MHz": 183.767,
+      "pm_deg": 62.0,
+      "gm_dB": 21.1,
+      "f180_MHz": 824.49
+    }
+  },
+  "tia_cmfb1": {
+    "tt_27": {
+      "dc_dB": 74.7,
+      "ugbw_MHz": 56.693,
+      "pm_deg": 62.7,
+      "gm_dB": 19.3,
+      "f180_MHz": 431.51
+    },
+    "tt_m40": {
+      "dc_dB": 76.4,
+      "ugbw_MHz": 69.655,
+      "pm_deg": 63.9,
+      "gm_dB": 18.2,
+      "f180_MHz": 512.14
+    },
+    "ss_85": {
+      "dc_dB": 72.7,
+      "ugbw_MHz": 47.259,
+      "pm_deg": 64.2,
+      "gm_dB": 19.9,
+      "f180_MHz": 363.24
+    },
+    "ff_m40": {
+      "dc_dB": 77.0,
+      "ugbw_MHz": 71.701,
+      "pm_deg": 60.8,
+      "gm_dB": 18.5,
+      "f180_MHz": 541.39
+    },
+    "fs_27": {
+      "dc_dB": 74.3,
+      "ugbw_MHz": 55.635,
+      "pm_deg": 62.7,
+      "gm_dB": 19.5,
+      "f180_MHz": 437.29
+    },
+    "sf_27": {
+      "dc_dB": 74.9,
+      "ugbw_MHz": 57.731,
+      "pm_deg": 62.6,
+      "gm_dB": 19.2,
+      "f180_MHz": 425.36
+    }
+  },
+  "tia_cmfb2": {
+    "tt_27": {
+      "dc_dB": 4.2,
+      "ugbw_MHz": 24.808,
+      "pm_deg": -107.3,
+      "gm_dB": -9.9,
+      "f180_MHz": 0.0
+    },
+    "tt_m40": {
+      "dc_dB": 4.8,
+      "ugbw_MHz": 29.144,
+      "pm_deg": -108.3,
+      "gm_dB": -11.1,
+      "f180_MHz": 0.0
+    },
+    "ss_85": {
+      "dc_dB": 3.6,
+      "ugbw_MHz": 19.502,
+      "pm_deg": -104.2,
+      "gm_dB": -9.9,
+      "f180_MHz": 0.0
+    },
+    "ff_m40": {
+      "dc_dB": 5.1,
+      "ugbw_MHz": 33.524,
+      "pm_deg": -111.5,
+      "gm_dB": -10.2,
+      "f180_MHz": 0.01
+    },
+    "fs_27": {
+      "dc_dB": 3.9,
+      "ugbw_MHz": 24.03,
+      "pm_deg": -106.1,
+      "gm_dB": -9.4,
+      "f180_MHz": 0.0
+    },
+    "sf_27": {
+      "dc_dB": 4.6,
+      "ugbw_MHz": 25.597,
+      "pm_deg": -108.4,
+      "gm_dB": -10.4,
+      "f180_MHz": 0.0
+    }
+  },
+  "gm_unit_cmfb": {
+    "tt_27": {
+      "dc_dB": 45.6,
+      "ugbw_MHz": 24.15,
+      "pm_deg": 83.5,
+      "gm_dB": 28.0,
+      "f180_MHz": 419.17
+    },
+    "tt_m40": {
+      "dc_dB": 48.3,
+      "ugbw_MHz": 29.265,
+      "pm_deg": 83.1,
+      "gm_dB": 27.5,
+      "f180_MHz": 482.58
+    },
+    "ss_85": {
+      "dc_dB": 42.1,
+      "ugbw_MHz": 19.186,
+      "pm_deg": 84.1,
+      "gm_dB": 28.6,
+      "f180_MHz": 358.81
+    },
+    "ff_m40": {
+      "dc_dB": 51.0,
+      "ugbw_MHz": 23.13,
+      "pm_deg": 83.1,
+      "gm_dB": 27.6,
+      "f180_MHz": 383.57
+    },
+    "fs_27": {
+      "dc_dB": 45.6,
+      "ugbw_MHz": 24.706,
+      "pm_deg": 83.3,
+      "gm_dB": 27.7,
+      "f180_MHz": 415.55
+    },
+    "sf_27": {
+      "dc_dB": 46.0,
+      "ugbw_MHz": 22.497,
+      "pm_deg": 83.8,
+      "gm_dB": 28.3,
+      "f180_MHz": 404.82
+    }
+  },
+  "vga_doc_min": {
+    "tt_27": {
+      "dc_dB": -0.0,
+      "ugbw_MHz": null,
+      "pm_deg": null,
+      "gm_dB": 7.5,
+      "f180_MHz": 0.0
+    },
+    "tt_m40": {
+      "dc_dB": -0.0,
+      "ugbw_MHz": null,
+      "pm_deg": null,
+      "gm_dB": 6.2,
+      "f180_MHz": 0.0
+    },
+    "ss_85": {
+      "dc_dB": -0.0,
+      "ugbw_MHz": null,
+      "pm_deg": null,
+      "gm_dB": 8.2,
+      "f180_MHz": 0.0
+    },
+    "ff_m40": {
+      "dc_dB": -0.0,
+      "ugbw_MHz": null,
+      "pm_deg": null,
+      "gm_dB": 6.5,
+      "f180_MHz": 0.0
+    },
+    "fs_27": {
+      "dc_dB": -0.0,
+      "ugbw_MHz": null,
+      "pm_deg": null,
+      "gm_dB": 6.1,
+      "f180_MHz": 0.0
+    },
+    "sf_27": {
+      "dc_dB": -0.0,
+      "ugbw_MHz": null,
+      "pm_deg": null,
+      "gm_dB": 9.0,
+      "f180_MHz": 0.0
+    }
+  },
+  "vga_doc_max": {
+    "tt_27": {
+      "dc_dB": 0.7,
+      "ugbw_MHz": 0.529,
+      "pm_deg": -86.3,
+      "gm_dB": -22.9,
+      "f180_MHz": 0.0
+    },
+    "tt_m40": {
+      "dc_dB": 0.8,
+      "ugbw_MHz": 0.577,
+      "pm_deg": -86.9,
+      "gm_dB": -24.3,
+      "f180_MHz": 0.0
+    },
+    "ss_85": {
+      "dc_dB": 0.5,
+      "ugbw_MHz": 0.415,
+      "pm_deg": -86.3,
+      "gm_dB": -22.8,
+      "f180_MHz": 0.0
+    },
+    "ff_m40": {
+      "dc_dB": 1.0,
+      "ugbw_MHz": 0.71,
+      "pm_deg": -86.4,
+      "gm_dB": -23.2,
+      "f180_MHz": 0.0
+    },
+    "fs_27": {
+      "dc_dB": 0.8,
+      "ugbw_MHz": 0.578,
+      "pm_deg": -86.6,
+      "gm_dB": -23.7,
+      "f180_MHz": 0.0
+    },
+    "sf_27": {
+      "dc_dB": 0.6,
+      "ugbw_MHz": 0.474,
+      "pm_deg": -85.8,
+      "gm_dB": -22.0,
+      "f180_MHz": 0.0
+    }
+  },
+  "vcorep_0v7": {
+    "tt_27": {
+      "dc_dB": 55.2,
+      "ugbw_MHz": 82.932,
+      "pm_deg": 79.8,
+      "gm_dB": 21.9,
+      "f180_MHz": 843.06
+    },
+    "tt_m40": {
+      "dc_dB": 59.9,
+      "ugbw_MHz": 135.332,
+      "pm_deg": 75.1,
+      "gm_dB": 18.4,
+      "f180_MHz": 932.18
+    },
+    "ss_85": {
+      "dc_dB": 56.3,
+      "ugbw_MHz": 79.455,
+      "pm_deg": 77.5,
+      "gm_dB": 20.2,
+      "f180_MHz": 645.53
+    },
+    "ff_m40": {
+      "dc_dB": 55.1,
+      "ugbw_MHz": 96.024,
+      "pm_deg": 80.8,
+      "gm_dB": null,
+      "f180_MHz": null
+    },
+    "fs_27": {
+      "dc_dB": 58.1,
+      "ugbw_MHz": 119.196,
+      "pm_deg": 74.2,
+      "gm_dB": 17.9,
+      "f180_MHz": 764.65
+    },
+    "sf_27": {
+      "dc_dB": 47.1,
+      "ugbw_MHz": 35.136,
+      "pm_deg": 86.2,
+      "gm_dB": 30.6,
+      "f180_MHz": 969.09
+    }
+  },
+  "vcorep_1v5": {
+    "tt_27": {
+      "dc_dB": 61.8,
+      "ugbw_MHz": 137.99,
+      "pm_deg": 70.0,
+      "gm_dB": 15.9,
+      "f180_MHz": 690.92
+    },
+    "tt_m40": {
+      "dc_dB": 63.1,
+      "ugbw_MHz": 170.519,
+      "pm_deg": 69.1,
+      "gm_dB": 15.4,
+      "f180_MHz": 814.08
+    },
+    "ss_85": {
+      "dc_dB": 60.3,
+      "ugbw_MHz": 100.509,
+      "pm_deg": 70.1,
+      "gm_dB": 16.1,
+      "f180_MHz": 496.8
+    },
+    "ff_m40": {
+      "dc_dB": 63.6,
+      "ugbw_MHz": 197.283,
+      "pm_deg": 68.3,
+      "gm_dB": 15.0,
+      "f180_MHz": 918.57
+    },
+    "fs_27": {
+      "dc_dB": 61.5,
+      "ugbw_MHz": 141.517,
+      "pm_deg": 68.7,
+      "gm_dB": 15.3,
+      "f180_MHz": 657.21
+    },
+    "sf_27": {
+      "dc_dB": 61.7,
+      "ugbw_MHz": 133.519,
+      "pm_deg": 71.3,
+      "gm_dB": 16.6,
+      "f180_MHz": 719.87
+    }
+  },
+  "r2r_xcvd_1v3": {
+    "tt_27": {
+      "dc_dB": 14.7,
+      "ugbw_MHz": 29.089,
+      "pm_deg": -94.0,
+      "gm_dB": -46.4,
+      "f180_MHz": 0.0
+    },
+    "tt_m40": {
+      "dc_dB": 16.1,
+      "ugbw_MHz": 34.349,
+      "pm_deg": -94.1,
+      "gm_dB": -46.9,
+      "f180_MHz": 0.0
+    },
+    "ss_85": {
+      "dc_dB": 13.3,
+      "ugbw_MHz": 23.89,
+      "pm_deg": -93.7,
+      "gm_dB": -45.8,
+      "f180_MHz": 0.0
+    },
+    "ff_m40": {
+      "dc_dB": 16.5,
+      "ugbw_MHz": 37.082,
+      "pm_deg": -94.3,
+      "gm_dB": -47.0,
+      "f180_MHz": 0.0
+    },
+    "fs_27": {
+      "dc_dB": 14.7,
+      "ugbw_MHz": 29.158,
+      "pm_deg": -94.1,
+      "gm_dB": -46.4,
+      "f180_MHz": 0.0
+    },
+    "sf_27": {
+      "dc_dB": 14.7,
+      "ugbw_MHz": 28.99,
+      "pm_deg": -93.9,
+      "gm_dB": -46.4,
+      "f180_MHz": 0.0
+    }
+  },
+  "r2r_pad_0v8": {
+    "tt_27": {
+      "dc_dB": 11.8,
+      "ugbw_MHz": 67.384,
+      "pm_deg": -88.2,
+      "gm_dB": -45.4,
+      "f180_MHz": 0.0
+    },
+    "tt_m40": {
+      "dc_dB": 11.9,
+      "ugbw_MHz": 69.272,
+      "pm_deg": -87.2,
+      "gm_dB": -45.5,
+      "f180_MHz": 0.0
+    },
+    "ss_85": {
+      "dc_dB": 9.4,
+      "ugbw_MHz": 45.09,
+      "pm_deg": -82.9,
+      "gm_dB": -44.5,
+      "f180_MHz": 0.0
+    },
+    "ff_m40": {
+      "dc_dB": 14.6,
+      "ugbw_MHz": 105.185,
+      "pm_deg": -93.2,
+      "gm_dB": -46.1,
+      "f180_MHz": 0.0
+    },
+    "fs_27": {
+      "dc_dB": 12.9,
+      "ugbw_MHz": 77.55,
+      "pm_deg": -90.8,
+      "gm_dB": -45.6,
+      "f180_MHz": 0.0
+    },
+    "sf_27": {
+      "dc_dB": 10.4,
+      "ugbw_MHz": 56.613,
+      "pm_deg": -84.8,
+      "gm_dB": -45.0,
+      "f180_MHz": 0.0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+s20_ttc_sch: reltol 3e-3; common-mode line 19.33 MHz 54.422 mV (window 2.5-4.0 us)
+  common mode at 19.33 MHz per 0.5 us from 1.0 us (mV): 54.044 54.340 54.411 54.520 54.342 54.395
+  differential at 19.33 MHz per 0.5 us from 1.0 us (mV): 0.121 0.000 0.000 0.000 0.000 0.000
+s20_ttc_sch_rt1e5: reltol 1e-5; common-mode line 19.33 MHz 54.422 mV (window 2.5-4.0 us)
+  common mode at 19.33 MHz per 0.5 us from 1.0 us (mV): 54.044 54.340 54.411 54.520 54.342 54.395
+  differential at 19.33 MHz per 0.5 us from 1.0 us (mV): 0.121 0.000 0.000 0.000 0.000 0.000
+s20_ttc_pex_rt1e5: reltol 1e-5; common-mode line 19.21 MHz 45.886 mV (window 2.5-4.0 us)
+  common mode at 19.21 MHz per 0.5 us from 1.0 us (mV): 45.212 45.860 45.915 45.830 45.852 46.013
+  differential at 19.21 MHz per 0.5 us from 1.0 us (mV): 5.341 5.529 5.546 5.532 5.531 5.569

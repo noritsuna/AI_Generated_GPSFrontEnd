@@ -1,0 +1,38 @@
+s9_ss_max_par_lay1.txt
+  TIA 0.3-10 MHz: -0.305 MHz 169.6 uV, +3.853 MHz 76.1 uV, -1.011 MHz 25.7 uV, +4.559 MHz 11.0 uV, +0.439 MHz 10.6 uV, -3.624 MHz 10.3 uV
+  TIA 10-30 MHz: +16.327 MHz 267.0 uV, -16.422 MHz 209.5 uV, +12.703 MHz 10.5 uV, +10.948 MHz 10.0 uV, +15.621 MHz 8.8 uV
+  ADC 0.3-10 MHz: +3.796 MHz 146.16 mV, +3.090 MHz 21.67 mV, -0.420 MHz 18.60 mV, +4.501 MHz 17.81 mV, +2.327 MHz 10.57 mV, +5.341 MHz 5.84 mV
+  band sums (complex, amplitude): TIA 1.5-3 12.6 uV, 3-5 80.4 uV, 5-7 14.2 uV; ADC 1.5-3 12.7 mV, 3-5 154.2 mV, 5-7 7.1 mV
+  per node (real signals, amplitude) at 3.796 MHz and 16.327 MHz; mean
+    vbp: 6.6 uV, 319.4 uV; mean 0.5504
+    vtn: 17.7 uV, 94.7 uV; mean 1.1436
+    vcm_bg: 513.3 uV, 8.8 uV; mean 0.7924
+    vbg_mon: 3.5 uV, 66.8 uV; mean 1.2081
+    vcm_gm: 2.0 uV, 2552.1 uV; mean 1.7203
+    fs: 75.9 uV, 1990844.0 uV; mean 1.5658
+    fb: 11.9 uV, 1989824.3 uV; mean 1.5638
+    refck: 13.9 uV, 1989464.6 uV; mean 1.5760
+    tia_ip: 382.9 uV, 274.8 uV; mean 0.7965
+    tia_in: 450.7 uV, 34.2 uV; mean 0.7861
+    tia_qp: 414.5 uV, 308.5 uV; mean 0.7946
+    tia_qn: 395.2 uV, 103.2 uV; mean 0.7880
+    aip: 71932.7 uV, 237.2 uV; mean 1.9571
+    ain: 73598.0 uV, 205.4 uV; mean 1.9604
+    aqp: 72559.4 uV, 137.4 uV; mean 1.9654
+    aqn: 74245.0 uV, 171.1 uV; mean 1.9519
+    I_SIGN: 1688178.2 uV, 1852.5 uV; mean 1.6023
+    I_MAG: 169301.7 uV, 10706.1 uV; mean 0.1928
+    Q_SIGN: 1686067.3 uV, 3054.3 uV; mean 1.5953
+    Q_MAG: 163037.6 uV, 7757.0 uV; mean 0.3196
+    p0: 3.8 uV, 79.3 uV; mean 1.9029
+    p2: 4.5 uV, 126.2 uV; mean 1.8831
+    VCTRL: 1.7 uV, 20.6 uV; mean 0.5531
+    VC_HI: 0.2 uV, 24.6 uV; mean 3.1309
+    VC_LO: 0.0 uV, 235.1 uV; mean 0.0024
+    IBIAS: 4.5 uV, 25.9 uV; mean 0.4099
+    VBGT: 0.4 uV, 2.6 uV; mean 1.2080
+    i(VVDD): 2.3 uV, 134.1 uV; mean -0.0406
+    i(VVDDV): 0.2 uV, 24.1 uV; mean -0.0307
+    VSS: 0.0 uV, 8.6 uV; mean 0.0024
+    VDD: 0.2 uV, 24.6 uV; mean 3.1309
+    VDDV: 0.0 uV, 4.4 uV; mean 3.1319

@@ -1,0 +1,35 @@
+* Debug SCH sa_comp_r5
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.include /home/noritsuna/GPS/rev5_hybrid_gmfix/layout/mag/gnss_afe_analog_r5.ref.spice
+.temp 27
+VDD vdd 0 3.3
+VSS vss 0 0
+IB vdd iref 47u
+VCLK clk 0 pulse(0 3.3 5n 0.2n 0.2n 30n 61.095n)
+VCM vcm 0 2.15
+VDIF vdif 0 pwl(0 0 55n 0 56n -0.06 120n -0.06)
+EP inp vcm vdif 0 0.5
+EN inn vcm vdif 0 -0.5
+CL1 sign 0 20f
+CL2 mag 0 20f
+XADC inp inn clk iref sign mag vdd vss adc2b_r5
+.control
+set num_threads=1
+tran 0.2n 100n
+meas tran inp65 find v(xadc.inp_i) at=65n
+meas tran inn65 find v(xadc.inn_i) at=65n
+meas tran pp65  find v(xadc.xcs.pp) at=65n
+meas tran pn65  find v(xadc.xcs.pn) at=65n
+meas tran op65  find v(xadc.xcs.op) at=65n
+meas tran on65  find v(xadc.xcs.on) at=65n
+meas tran op90  find v(xadc.xcs.op) at=90n
+meas tran on90  find v(xadc.xcs.on) at=90n
+meas tran s90   find v(sign) at=90n
+quit
+.endc
+.end

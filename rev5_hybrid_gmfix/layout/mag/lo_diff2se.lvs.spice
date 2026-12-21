@@ -1,0 +1,195 @@
+* NGSPICE file created from lo_diff2se.ext - technology: gf180mcuD
+
+.subckt lo_diff2se_IN3_MN ON cn VSS
+X0 VSS cn ON VSS nfet_03v3 ad=1.00125p pd=5.39u as=0.59625p ps=2.78u w=2.25u l=0.28u
+X1 ON cn VSS VSS nfet_03v3 ad=0.59625p pd=2.78u as=1.00125p ps=5.39u w=2.25u l=0.28u
+.ends
+
+.subckt lo_diff2se_CKN_MP ckn bn VDD
+X0 ckn bn VDD VDD pfet_03v3 ad=3.56p pd=16.89u as=3.56p ps=16.89u w=8u l=0.28u
+.ends
+
+.subckt lo_diff2se_IP1N bp ap VSS
+X0 VSS ap bp VSS nfet_03v3 ad=0.89p pd=4.89u as=0.53p ps=2.53u w=2u l=0.28u
+X1 bp ap VSS VSS nfet_03v3 ad=0.53p pd=2.53u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt lo_diff2se_IN3_MP ON cn VDD
+X0 VDD cn ON VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 ON cn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X2 VDD cn ON VDD pfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X3 ON cn VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt lo_diff2se_IP2_MN cp bp VSS
+X0 VSS bp cp VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X1 cp bp VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt lo_diff2se_IP1P bp ap VDD
+X0 VDD ap bp VDD pfet_03v3 ad=0.9275p pd=4.03u as=0.9275p ps=4.03u w=3.5u l=0.28u
+X1 bp ap VDD VDD pfet_03v3 ad=0.9275p pd=4.03u as=1.5575p ps=7.89u w=3.5u l=0.28u
+X2 VDD ap bp VDD pfet_03v3 ad=1.5575p pd=7.89u as=0.9275p ps=4.03u w=3.5u l=0.28u
+X3 bp ap VDD VDD pfet_03v3 ad=0.9275p pd=4.03u as=0.9275p ps=4.03u w=3.5u l=0.28u
+.ends
+
+.subckt lo_diff2se_IN1N bn an VSS
+X0 VSS an bn VSS nfet_03v3 ad=0.89p pd=4.89u as=0.53p ps=2.53u w=2u l=0.28u
+X1 bn an VSS VSS nfet_03v3 ad=0.53p pd=2.53u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt lo_diff2se_IP2_MP cp bp VDD
+X0 VDD bp cp VDD pfet_03v3 ad=0.795p pd=3.53u as=0.795p ps=3.53u w=3u l=0.28u
+X1 cp bp VDD VDD pfet_03v3 ad=0.795p pd=3.53u as=1.335p ps=6.89u w=3u l=0.28u
+X2 cp bp VDD VDD pfet_03v3 ad=1.335p pd=6.89u as=0.795p ps=3.53u w=3u l=0.28u
+.ends
+
+.subckt lo_diff2se_IN1P bn an VDD
+X0 VDD an bn VDD pfet_03v3 ad=0.9275p pd=4.03u as=0.9275p ps=4.03u w=3.5u l=0.28u
+X1 bn an VDD VDD pfet_03v3 ad=0.9275p pd=4.03u as=1.5575p ps=7.89u w=3.5u l=0.28u
+X2 VDD an bn VDD pfet_03v3 ad=1.5575p pd=7.89u as=0.9275p ps=4.03u w=3.5u l=0.28u
+X3 bn an VDD VDD pfet_03v3 ad=0.9275p pd=4.03u as=0.9275p ps=4.03u w=3.5u l=0.28u
+.ends
+
+.subckt lo_diff2se_MP2A_MP2B d2a an VDD
+X0 VDD d2a d2a VDD pfet_03v3 ad=0.689p pd=3.13u as=0.689p ps=3.13u w=2.6u l=0.28u
+X1 d2a d2a VDD VDD pfet_03v3 ad=0.689p pd=3.13u as=1.157p ps=6.09u w=2.6u l=0.28u
+X2 VDD d2a an VDD pfet_03v3 ad=1.157p pd=6.09u as=0.689p ps=3.13u w=2.6u l=0.28u
+X3 an d2a VDD VDD pfet_03v3 ad=0.689p pd=3.13u as=0.689p ps=3.13u w=2.6u l=0.28u
+.ends
+
+.subckt lo_diff2se_MP1A_MP1B d1a ap VDD
+X0 VDD d1a d1a VDD pfet_03v3 ad=0.689p pd=3.13u as=0.689p ps=3.13u w=2.6u l=0.28u
+X1 d1a d1a VDD VDD pfet_03v3 ad=0.689p pd=3.13u as=1.157p ps=6.09u w=2.6u l=0.28u
+X2 VDD d1a ap VDD pfet_03v3 ad=1.157p pd=6.09u as=0.689p ps=3.13u w=2.6u l=0.28u
+X3 ap d1a VDD VDD pfet_03v3 ad=0.689p pd=3.13u as=0.689p ps=3.13u w=2.6u l=0.28u
+.ends
+
+.subckt lo_diff2se_M2A_M2B t2 d2a an IP IN VSS
+X0 t2 IN an VSS nfet_03v3 ad=1.1125p pd=5.89u as=0.6625p ps=3.03u w=2.5u l=0.28u
+X1 d2a IP t2 VSS nfet_03v3 ad=0.6625p pd=3.03u as=1.1125p ps=5.89u w=2.5u l=0.28u
+X2 an IN t2 VSS nfet_03v3 ad=0.6625p pd=3.03u as=0.6625p ps=3.03u w=2.5u l=0.28u
+X3 t2 IP d2a VSS nfet_03v3 ad=0.6625p pd=3.03u as=0.6625p ps=3.03u w=2.5u l=0.28u
+.ends
+
+.subckt lo_diff2se_MT1_MT2 t1 t2 VBN VSS
+X0 t1 VBN VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.56u
+X1 t2 VBN VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.56u
+X2 VSS VBN t2 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.56u
+X3 VSS VBN t1 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.56u
+X4 t2 VBN VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.56u
+X5 t1 VBN VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.56u
+X6 VSS VBN t1 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.56u
+X7 VSS VBN t2 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.56u
+.ends
+
+.subckt lo_diff2se_IP3_MN OP cp VSS
+X0 VSS cp OP VSS nfet_03v3 ad=1.00125p pd=5.39u as=0.59625p ps=2.78u w=2.25u l=0.28u
+X1 OP cp VSS VSS nfet_03v3 ad=0.59625p pd=2.78u as=1.00125p ps=5.39u w=2.25u l=0.28u
+.ends
+
+.subckt lo_diff2se_IP3_MP OP cp VDD
+X0 VDD cp OP VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 OP cp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X2 VDD cp OP VDD pfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X3 OP cp VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt lo_diff2se_CKP_MN CKO bp VSS
+X0 CKO bp VSS VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt lo_diff2se_XX4N cn cp VSS
+X0 cn cp VSS VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt lo_diff2se_IN2_MN cn bn VSS
+X0 VSS bn cn VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X1 cn bn VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt lo_diff2se_XX3N cp cn VSS
+X0 cp cn VSS VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt lo_diff2se_CKP_MP CKO bp VDD
+X0 CKO bp VDD VDD pfet_03v3 ad=3.56p pd=16.89u as=3.56p ps=16.89u w=8u l=0.28u
+.ends
+
+.subckt lo_diff2se_M1A_M1B t1 d1a ap IN IP VSS
+X0 t1 IP ap VSS nfet_03v3 ad=1.1125p pd=5.89u as=0.6625p ps=3.03u w=2.5u l=0.28u
+X1 d1a IN t1 VSS nfet_03v3 ad=0.6625p pd=3.03u as=1.1125p ps=5.89u w=2.5u l=0.28u
+X2 ap IP t1 VSS nfet_03v3 ad=0.6625p pd=3.03u as=0.6625p ps=3.03u w=2.5u l=0.28u
+X3 t1 IN d1a VSS nfet_03v3 ad=0.6625p pd=3.03u as=0.6625p ps=3.03u w=2.5u l=0.28u
+.ends
+
+.subckt lo_diff2se_IN2_MP cn bn VDD
+X0 VDD bn cn VDD pfet_03v3 ad=0.795p pd=3.53u as=0.795p ps=3.53u w=3u l=0.28u
+X1 cn bn VDD VDD pfet_03v3 ad=0.795p pd=3.53u as=1.335p ps=6.89u w=3u l=0.28u
+X2 cn bn VDD VDD pfet_03v3 ad=1.335p pd=6.89u as=0.795p ps=3.53u w=3u l=0.28u
+.ends
+
+.subckt lo_diff2se_XX2N bn bp VSS
+X0 bn bp VSS VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt lo_diff2se_XX4P cn cp VDD
+X0 VDD cp cn VDD pfet_03v3 ad=1.1125p pd=5.89u as=0.6625p ps=3.03u w=2.5u l=0.28u
+X1 cn cp VDD VDD pfet_03v3 ad=0.6625p pd=3.03u as=1.1125p ps=5.89u w=2.5u l=0.28u
+.ends
+
+.subckt lo_diff2se_XX3P cp cn VDD
+X0 VDD cn cp VDD pfet_03v3 ad=1.1125p pd=5.89u as=0.6625p ps=3.03u w=2.5u l=0.28u
+X1 cp cn VDD VDD pfet_03v3 ad=0.6625p pd=3.03u as=1.1125p ps=5.89u w=2.5u l=0.28u
+.ends
+
+.subckt lo_diff2se_XX1N bp bn VSS
+X0 bp bn VSS VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt lo_diff2se_XX2P bn bp VDD
+X0 VDD bp bn VDD pfet_03v3 ad=1.1125p pd=5.89u as=0.6625p ps=3.03u w=2.5u l=0.28u
+X1 bn bp VDD VDD pfet_03v3 ad=0.6625p pd=3.03u as=1.1125p ps=5.89u w=2.5u l=0.28u
+.ends
+
+.subckt lo_diff2se_XX1P bp bn VDD
+X0 VDD bn bp VDD pfet_03v3 ad=1.1125p pd=5.89u as=0.6625p ps=3.03u w=2.5u l=0.28u
+X1 bp bn VDD VDD pfet_03v3 ad=0.6625p pd=3.03u as=1.1125p ps=5.89u w=2.5u l=0.28u
+.ends
+
+.subckt lo_diff2se_CKN_MN ckn bn VSS
+X0 ckn bn VSS VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt lo_diff2se VSS VDD IP IN VBN CKO OP ON
+XXIN3_MN ON XXX4P/cn VSS lo_diff2se_IN3_MN
+XXCKN_MP XCKN_MP/ckn XXX2P/bn VDD lo_diff2se_CKN_MP
+XXIP1N XXX2P/bp XIP1P/ap VSS lo_diff2se_IP1N
+XXIN3_MP ON XXX4P/cn VDD lo_diff2se_IN3_MP
+XXIP2_MN XXX4P/cp XXX2P/bp VSS lo_diff2se_IP2_MN
+XXIP1P XXX2P/bp XIP1P/ap VDD lo_diff2se_IP1P
+XXIN1N XXX2P/bn XIN1P/an VSS lo_diff2se_IN1N
+XXIP2_MP XXX4P/cp XXX2P/bp VDD lo_diff2se_IP2_MP
+XXIN1P XXX2P/bn XIN1P/an VDD lo_diff2se_IN1P
+XXMP2A_MP2B XM2A_M2B/d2a XIN1P/an VDD lo_diff2se_MP2A_MP2B
+XXMP1A_MP1B XM1A_M1B/d1a XIP1P/ap VDD lo_diff2se_MP1A_MP1B
+XXM2A_M2B XMT1_MT2/t2 XM2A_M2B/d2a XIN1P/an IP IN VSS lo_diff2se_M2A_M2B
+XXMT1_MT2 XMT1_MT2/t1 XMT1_MT2/t2 VBN VSS lo_diff2se_MT1_MT2
+XXIP3_MN OP XXX4P/cp VSS lo_diff2se_IP3_MN
+XXIP3_MP OP XXX4P/cp VDD lo_diff2se_IP3_MP
+XXCKP_MN CKO XXX2P/bp VSS lo_diff2se_CKP_MN
+XXXX4N XXX4P/cn XXX4P/cp VSS lo_diff2se_XX4N
+XXIN2_MN XXX4P/cn XXX2P/bn VSS lo_diff2se_IN2_MN
+XXXX3N XXX4P/cp XXX4P/cn VSS lo_diff2se_XX3N
+XXCKP_MP CKO XXX2P/bp VDD lo_diff2se_CKP_MP
+XXM1A_M1B XMT1_MT2/t1 XM1A_M1B/d1a XIP1P/ap IN IP VSS lo_diff2se_M1A_M1B
+XXIN2_MP XXX4P/cn XXX2P/bn VDD lo_diff2se_IN2_MP
+XXXX2N XXX2P/bn XXX2P/bp VSS lo_diff2se_XX2N
+XXXX4P XXX4P/cn XXX4P/cp VDD lo_diff2se_XX4P
+XXXX3P XXX4P/cp XXX4P/cn VDD lo_diff2se_XX3P
+XXXX1N XXX2P/bp XXX2P/bn VSS lo_diff2se_XX1N
+XXXX2P XXX2P/bn XXX2P/bp VDD lo_diff2se_XX2P
+XXXX1P XXX2P/bp XXX2P/bn VDD lo_diff2se_XX1P
+XXCKN_MN XCKN_MP/ckn XXX2P/bn VSS lo_diff2se_CKN_MN
+.ends
+

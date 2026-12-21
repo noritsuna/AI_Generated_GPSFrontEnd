@@ -1,0 +1,354 @@
+{
+  "amos_varactor_b_14x": [
+    {
+      "Vtune_V": 0.0,
+      "C_se_fF": 139.45,
+      "C_diff_fF": 69.72
+    },
+    {
+      "Vtune_V": 0.5,
+      "C_se_fF": 138.62,
+      "C_diff_fF": 69.31
+    },
+    {
+      "Vtune_V": 1.0,
+      "C_se_fF": 135.02,
+      "C_diff_fF": 67.51
+    },
+    {
+      "Vtune_V": 1.3,
+      "C_se_fF": 128.8,
+      "C_diff_fF": 64.4
+    },
+    {
+      "Vtune_V": 1.65,
+      "C_se_fF": 113.31,
+      "C_diff_fF": 56.66
+    },
+    {
+      "Vtune_V": 2.0,
+      "C_se_fF": 87.66,
+      "C_diff_fF": 43.83
+    },
+    {
+      "Vtune_V": 2.3,
+      "C_se_fF": 64.54,
+      "C_diff_fF": 32.27
+    },
+    {
+      "Vtune_V": 2.8,
+      "C_se_fF": 41.6,
+      "C_diff_fF": 20.8
+    },
+    {
+      "Vtune_V": 3.3,
+      "C_se_fF": 34.55,
+      "C_diff_fF": 17.27
+    }
+  ],
+  "inductor_topology_comparison": [
+    {
+      "ind": "L1",
+      "desc": "oct 3T W10 D120",
+      "Ls_nH": 2.0667,
+      "Rs_ohm": 7.1132,
+      "C_req_3p14G_fF": 1241.0,
+      "comp_cmos_fmax_GHz": 6.2338,
+      "comp_cmos_Cavail_fF": 925.6,
+      "comp_cmos_Vdiff_pp": 4.372,
+      "comp_cmos_Vmax": 3.269,
+      "comp_cmos_HD2_dBc": -40.6,
+      "nmos_ldo1v8_fmax_GHz": 7.8308,
+      "nmos_ldo1v8_Cavail_fF": 1041.1,
+      "nmos_ldo1v8_Vdiff_pp": 4.695,
+      "nmos_ldo1v8_Vmax": 3.02,
+      "nmos_ldo1v8_HD2_dBc": -26.6
+    },
+    {
+      "ind": "L2",
+      "desc": "oct 3T W12 D140",
+      "Ls_nH": 2.3955,
+      "Rs_ohm": 6.7861,
+      "C_req_3p14G_fF": 1070.7,
+      "comp_cmos_fmax_GHz": 5.7436,
+      "comp_cmos_Cavail_fF": 750.1,
+      "comp_cmos_Vdiff_pp": 4.445,
+      "comp_cmos_Vmax": 3.275,
+      "comp_cmos_HD2_dBc": -38.3,
+      "nmos_ldo1v8_fmax_GHz": 7.2333,
+      "nmos_ldo1v8_Cavail_fF": 868.6,
+      "nmos_ldo1v8_Vdiff_pp": 4.592,
+      "nmos_ldo1v8_Vmax": 2.998,
+      "nmos_ldo1v8_HD2_dBc": -26.5
+    },
+    {
+      "ind": "L3",
+      "desc": "oct 3T W14 D160 (Primary)",
+      "Ls_nH": 2.7337,
+      "Rs_ohm": 6.4274,
+      "C_req_3p14G_fF": 938.2,
+      "comp_cmos_fmax_GHz": 5.3179,
+      "comp_cmos_Cavail_fF": 610.6,
+      "comp_cmos_Vdiff_pp": 4.418,
+      "comp_cmos_Vmax": 3.273,
+      "comp_cmos_HD2_dBc": -37.6,
+      "nmos_ldo1v8_fmax_GHz": 6.7122,
+      "nmos_ldo1v8_Cavail_fF": 732.5,
+      "nmos_ldo1v8_Vdiff_pp": 4.35,
+      "nmos_ldo1v8_Vmax": 2.927,
+      "nmos_ldo1v8_HD2_dBc": -28.1
+    },
+    {
+      "ind": "L5",
+      "desc": "oct 4T W10 D120",
+      "Ls_nH": 3.7297,
+      "Rs_ohm": 9.711,
+      "C_req_3p14G_fF": 687.7,
+      "comp_cmos_fmax_GHz": 4.4256,
+      "comp_cmos_Cavail_fF": 340.9,
+      "comp_cmos_Vdiff_pp": 4.48,
+      "comp_cmos_Vmax": 3.283,
+      "comp_cmos_HD2_dBc": -34.3,
+      "nmos_ldo1v8_fmax_GHz": 5.4992,
+      "nmos_ldo1v8_Cavail_fF": 463.1,
+      "nmos_ldo1v8_Vdiff_pp": 4.532,
+      "nmos_ldo1v8_Vmax": 2.992,
+      "nmos_ldo1v8_HD2_dBc": -25.5
+    },
+    {
+      "ind": "L7",
+      "desc": "sq  3T W14 D100",
+      "Ls_nH": 1.9123,
+      "Rs_ohm": 6.0043,
+      "C_req_3p14G_fF": 1341.2,
+      "comp_cmos_fmax_GHz": 6.4433,
+      "comp_cmos_Cavail_fF": 1022.1,
+      "comp_cmos_Vdiff_pp": 4.182,
+      "comp_cmos_Vmax": 3.24,
+      "comp_cmos_HD2_dBc": -43.2,
+      "nmos_ldo1v8_fmax_GHz": 8.1758,
+      "nmos_ldo1v8_Cavail_fF": 1143.0,
+      "nmos_ldo1v8_Vdiff_pp": 4.242,
+      "nmos_ldo1v8_Vmax": 2.885,
+      "nmos_ldo1v8_HD2_dBc": -29.9
+    }
+  ],
+  "bias_sweep_L3_comp_cmos": [
+    {
+      "osc": true,
+      "f_osc_GHz": 3.151,
+      "Vdiff_pp_V": 1.622,
+      "Vse_pp_V": 0.813,
+      "Vse_min_V": 1.994,
+      "Vse_max_V": 2.806,
+      "HD2_se_dBc": -28.5,
+      "HD3_se_dBc": -46.0,
+      "Idd_mA": 1.661,
+      "Itail_mA": 1.5
+    },
+    {
+      "osc": true,
+      "f_osc_GHz": 3.1534,
+      "Vdiff_pp_V": 2.173,
+      "Vse_pp_V": 1.088,
+      "Vse_min_V": 1.835,
+      "Vse_max_V": 2.923,
+      "HD2_se_dBc": -29.1,
+      "HD3_se_dBc": -44.7,
+      "Idd_mA": 2.206,
+      "Itail_mA": 2.0
+    },
+    {
+      "osc": true,
+      "f_osc_GHz": 3.1462,
+      "Vdiff_pp_V": 2.625,
+      "Vse_pp_V": 1.313,
+      "Vse_min_V": 1.675,
+      "Vse_max_V": 2.989,
+      "HD2_se_dBc": -31.2,
+      "HD3_se_dBc": -41.8,
+      "Idd_mA": 2.754,
+      "Itail_mA": 2.5
+    },
+    {
+      "osc": true,
+      "f_osc_GHz": 3.136,
+      "Vdiff_pp_V": 3.022,
+      "Vse_pp_V": 1.511,
+      "Vse_min_V": 1.52,
+      "Vse_max_V": 3.031,
+      "HD2_se_dBc": -34.5,
+      "HD3_se_dBc": -38.6,
+      "Idd_mA": 3.298,
+      "Itail_mA": 3.0
+    },
+    {
+      "osc": true,
+      "f_osc_GHz": 3.1158,
+      "Vdiff_pp_V": 3.722,
+      "Vse_pp_V": 1.862,
+      "Vse_min_V": 1.225,
+      "Vse_max_V": 3.087,
+      "HD2_se_dBc": -46.8,
+      "HD3_se_dBc": -34.8,
+      "Idd_mA": 4.364,
+      "Itail_mA": 4.0
+    },
+    {
+      "osc": true,
+      "f_osc_GHz": 3.0992,
+      "Vdiff_pp_V": 4.329,
+      "Vse_pp_V": 2.169,
+      "Vse_min_V": 0.955,
+      "Vse_max_V": 3.124,
+      "HD2_se_dBc": -36.2,
+      "HD3_se_dBc": -32.8,
+      "Idd_mA": 5.381,
+      "Itail_mA": 5.0
+    },
+    {
+      "osc": true,
+      "f_osc_GHz": 3.0913,
+      "Vdiff_pp_V": 4.733,
+      "Vse_pp_V": 2.373,
+      "Vse_min_V": 0.768,
+      "Vse_max_V": 3.141,
+      "HD2_se_dBc": -32.9,
+      "HD3_se_dBc": -31.9,
+      "Idd_mA": 6.141,
+      "Itail_mA": 6.0
+    }
+  ],
+  "sc_bank_overlap_TT": {
+    "C_trim_fF": 220.8,
+    "bands": [
+      {
+        "code": 0,
+        "f_min_GHz": 3.4066,
+        "f_max_GHz": 3.5008,
+        "span_MHz": 94.2,
+        "Vdiff_pp_lo": 4.013,
+        "Vdiff_pp_hi": 4.134
+      },
+      {
+        "code": 6,
+        "f_min_GHz": 3.1694,
+        "f_max_GHz": 3.2455,
+        "span_MHz": 76.1,
+        "Vdiff_pp_lo": 3.596,
+        "Vdiff_pp_hi": 3.684
+      },
+      {
+        "code": 7,
+        "f_min_GHz": 3.1338,
+        "f_max_GHz": 3.2074,
+        "span_MHz": 73.6,
+        "Vdiff_pp_lo": 3.542,
+        "Vdiff_pp_hi": 3.622
+      },
+      {
+        "code": 8,
+        "f_min_GHz": 3.1054,
+        "f_max_GHz": 3.1772,
+        "span_MHz": 71.8,
+        "Vdiff_pp_lo": 3.393,
+        "Vdiff_pp_hi": 3.469
+      },
+      {
+        "code": 15,
+        "f_min_GHz": 2.8881,
+        "f_max_GHz": 2.9466,
+        "span_MHz": 58.5,
+        "Vdiff_pp_lo": 3.062,
+        "Vdiff_pp_hi": 3.124
+      }
+    ],
+    "overlap_6_7_MHz": 38.0,
+    "overlap_6_7_pct": 51.6,
+    "overlap_7_8_MHz": 43.4,
+    "overlap_7_8_pct": 59.0
+  },
+  "pvt_corners_L3_comp_cmos": [
+    {
+      "corner": "TT_27C_3p3V",
+      "mid_osc": true,
+      "mid_f_GHz": 3.1429,
+      "mid_Vdiff_pp": 3.559,
+      "mid_Vmax_V": 3.14,
+      "mid_HD2_dBc": -42.4,
+      "f_min_GHz": 2.8881,
+      "f_max_GHz": 3.5008,
+      "covers_3p143G": true
+    },
+    {
+      "corner": "SS_85C_3p0V",
+      "mid_osc": true,
+      "mid_f_GHz": 3.0945,
+      "mid_Vdiff_pp": 3.287,
+      "mid_Vmax_V": 2.688,
+      "mid_HD2_dBc": -36.4,
+      "f_min_GHz": 2.8199,
+      "f_max_GHz": 3.4729,
+      "covers_3p143G": true
+    },
+    {
+      "corner": "FF_-20C_3p6V",
+      "mid_osc": true,
+      "mid_f_GHz": 3.1919,
+      "mid_Vdiff_pp": 3.621,
+      "mid_Vmax_V": 3.536,
+      "mid_HD2_dBc": -35.7,
+      "f_min_GHz": 2.9542,
+      "f_max_GHz": 3.5247,
+      "covers_3p143G": true
+    },
+    {
+      "corner": "FS_27C_3p3V",
+      "mid_osc": true,
+      "mid_f_GHz": 3.1459,
+      "mid_Vdiff_pp": 3.636,
+      "mid_Vmax_V": 3.096,
+      "mid_HD2_dBc": -39.5,
+      "f_min_GHz": 2.8872,
+      "f_max_GHz": 3.5078,
+      "covers_3p143G": true
+    },
+    {
+      "corner": "SF_27C_3p3V",
+      "mid_osc": true,
+      "mid_f_GHz": 3.1384,
+      "mid_Vdiff_pp": 3.467,
+      "mid_Vmax_V": 3.179,
+      "mid_HD2_dBc": -35.8,
+      "f_min_GHz": 2.8872,
+      "f_max_GHz": 3.4921,
+      "covers_3p143G": true
+    }
+  ],
+  "supply_pushing_L3": {
+    "ideal_vdd_no_ctail": {
+      "f_3p15V_GHz": 3.1248,
+      "f_3p30V_GHz": 3.1256,
+      "f_3p45V_GHz": 3.1263,
+      "K_push_MHz_per_V": 5.0,
+      "Vdiff_pp_3p30V": 3.384,
+      "HD2_dBc_3p30V": -39.7
+    },
+    "pkg1nH_0p1ohm_decap20p_no_ctail": {
+      "f_3p15V_GHz": 3.1254,
+      "f_3p30V_GHz": 3.1258,
+      "f_3p45V_GHz": 3.1263,
+      "K_push_MHz_per_V": 3.0,
+      "Vdiff_pp_3p30V": 3.651,
+      "HD2_dBc_3p30V": -37.6
+    },
+    "pkg1nH_0p1ohm_decap20p_ctail2p": {
+      "f_3p15V_GHz": 3.1217,
+      "f_3p30V_GHz": 3.1171,
+      "f_3p45V_GHz": 3.1003,
+      "K_push_MHz_per_V": -71.3,
+      "Vdiff_pp_3p30V": 3.602,
+      "HD2_dBc_3p30V": -38.9
+    }
+  }
+}

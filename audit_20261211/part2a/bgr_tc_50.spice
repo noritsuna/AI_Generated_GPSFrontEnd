@@ -1,0 +1,88 @@
+* BGR TC 50
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.temp 50
+.option gmin=1e-12 reltol=1e-4
+
+.subckt bgr_bias I_LNA I_GM I_TIA I_CBPF I_VGA I_VCO I_CP I_AUX VCM_BG VBG_MON VDD VSS
+XMP1 p1 pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMP1C va pbc_bg p1 VDD pfet_03v3 L=1u W=32u nf=4   m=1
+XMP2 p2 pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMP2C vb pbc_bg p2 VDD pfet_03v3 L=1u W=32u nf=4   m=1
+XQ1 VSS VSS va pnp_05p00x05p00 m=1
+XR2_DUM1 VSS VSS VSS ppolyf_u_1k r_width=2u r_length=50u
+XR2A VSS va VSS ppolyf_u_1k r_width=2u r_length=50u
+XR2B VSS vb VSS ppolyf_u_1k r_width=2u r_length=50u
+XR2_DUM2 VSS VSS VSS ppolyf_u_1k r_width=2u r_length=50u
+XR1_DUM1 VSS VSS VSS ppolyf_u_1k r_width=2u r_length=5.8u
+XR1 ve2 vb VSS ppolyf_u_1k r_width=2u r_length=5.8u
+XR1_DUM2 VSS VSS VSS ppolyf_u_1k r_width=2u r_length=5.8u
+XQ2_0 VSS VSS ve2 pnp_05p00x05p00
+XQ2_1 VSS VSS ve2 pnp_05p00x05p00
+XQ2_2 VSS VSS ve2 pnp_05p00x05p00
+XQ2_3 VSS VSS ve2 pnp_05p00x05p00
+XQ2_4 VSS VSS ve2 pnp_05p00x05p00
+XQ2_5 VSS VSS ve2 pnp_05p00x05p00
+XQ2_6 VSS VSS ve2 pnp_05p00x05p00
+XQ2_7 VSS VSS ve2 pnp_05p00x05p00
+XMOT ot pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMO1 oa va ot VDD pfet_03v3 L=4u W=32u nf=4   m=1
+XMO2 ob vb ot VDD pfet_03v3 L=4u W=32u nf=4   m=1
+XMOL1 oa oa VSS VSS nfet_03v3 L=4u W=8u nf=2   m=1
+XMOL2 ob oa VSS VSS nfet_03v3 L=4u W=8u nf=2   m=1
+XMN_S2 pb_bg ob VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMP_S2 pb_bg pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XCC_BG ob VSS cap_mim_2f0_m4m5_noshield c_width=35e-6 c_length=35e-6 m=1
+XMP_MON nb_mon pb_bg VDD VDD pfet_03v3 L=2u W=16u nf=2   m=1
+XMN_MON nb_mon nb_mon VSS VSS nfet_03v3 L=2u W=8u nf=2   m=1
+XMN_CB pbc_bg nb_mon VSS VSS nfet_03v3 L=2u W=4u nf=1   m=1
+XMP_CB pbc_bg pbc_bg VDD VDD pfet_03v3 L=2u W=2.5u nf=1   m=1
+XMSP_SU st VSS VDD VDD pfet_03v3 L=20u W=1u nf=1   m=1
+XMSN_SU st VBG_MON VSS VSS nfet_03v3 L=2u W=4u nf=1   m=1
+XMSU VDD st ob VSS nfet_03v3 L=2u W=2u nf=1   m=1
+XMPV1 pv1 pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPV1C VCM_BG pbc_bg pv1 VDD pfet_03v3 L=1u W=32u nf=4   m=1
+XRVCM VSS VCM_BG VSS ppolyf_u_1k r_width=2u r_length=33.4u
+XCVCM VCM_BG VSS cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6 m=1
+XMPV2 pv2 pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPV2C VBG_MON pbc_bg pv2 VDD pfet_03v3 L=1u W=32u nf=4   m=1
+XRVBG VSS VBG_MON VSS ppolyf_u_1k r_width=2u r_length=51u
+XMPD_0 pd_0 pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPDC_0 I_LNA pbc_bg pd_0 VDD pfet_03v3 L=1u W=32u nf=4   m=1
+XMPD_1 pd_1 pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPDC_1 I_GM pbc_bg pd_1 VDD pfet_03v3 L=1u W=32u nf=4   m=1
+XMPD_2 pd_2 pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPDC_2 I_TIA pbc_bg pd_2 VDD pfet_03v3 L=1u W=32u nf=4   m=1
+XMPD_3 pd_3 pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPDC_3 I_CBPF pbc_bg pd_3 VDD pfet_03v3 L=1u W=32u nf=4   m=1
+XMPD_4 pd_4 pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPDC_4 I_VGA pbc_bg pd_4 VDD pfet_03v3 L=1u W=32u nf=4   m=1
+XMPD_5 pd_5 pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPDC_5 I_VCO pbc_bg pd_5 VDD pfet_03v3 L=1u W=32u nf=4   m=1
+XMPD_6 pd_6 pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPDC_6 I_CP pbc_bg pd_6 VDD pfet_03v3 L=1u W=32u nf=4   m=1
+XMPD_7 pd_7 pb_bg VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMPDC_7 I_AUX pbc_bg pd_7 VDD pfet_03v3 L=1u W=32u nf=4   m=1
+.ends
+VDD vdd 0 3.3
+VSS vss 0 0
+V1 i1 0 1.0
+V2 i2 0 1.0
+V3 i3 0 1.0
+V4 i4 0 1.0
+V5 i5 0 1.0
+V6 i6 0 1.0
+V7 i7 0 1.0
+V8 i8 0 1.0
+XBGR i1 i2 i3 i4 i5 i6 i7 i8 vcm vbg vdd vss bgr_bias
+.control
+set num_threads=1
+op
+print v(vbg)
+quit
+.endc
+.end

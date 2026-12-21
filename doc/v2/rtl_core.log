@@ -1,0 +1,58 @@
+after reset: ctl 008000, gain codes 000011, band 0, rc 6
+  ok   ctl after reset = 32768
+  ok   rc code after reset = 6
+  ok   clock periods per tick = 16383
+TT, 31 ticks: band 0 icp 0 inwin 1 | gain index 5 codes 11 10 00 MAG duty 35.8 % agc_ok 1 | rc code 10 done 1
+  ok   band = 0
+  ok   in window = 1
+  ok   rc code = 10
+  ok   rc done = 1
+  ok   agc settled = 1
+  readback f8800b
+  ok   readback = 16285707
+input + 12 dB: band 0 icp 0 inwin 1 | gain index 1 codes 01 00 00 MAG duty 35.2 % agc_ok 1 | rc code 10 done 1
+  ok   agc settled = 1
+input - 20 dB: band 0 icp 0 inwin 1 | gain index 8 codes 11 11 10 MAG duty 38.5 % agc_ok 1 | rc code 10 done 1
+  ok   agc settled = 1
+no signal: band 0 icp 0 inwin 1 | gain index 9 codes 11 11 11 MAG duty 0.0 % agc_ok 1 | rc code 10 done 1
+  ok   gain index at the top = 9
+overload: band 0 icp 0 inwin 1 | gain index 0 codes 00 00 00 MAG duty 98.4 % agc_ok 1 | rc code 10 done 1
+  ok   gain index at the bottom = 0
+SS: band 2 icp 0 inwin 1 | gain index 5 codes 11 10 00 MAG duty 36.2 % agc_ok 1 | rc code 10 done 1
+  ok   band = 2
+  ok   icp = 0
+  ok   in window = 1
+SS hot: band 3 icp 1 inwin 0 | gain index 5 codes 11 10 00 MAG duty 35.6 % agc_ok 1 | rc code 10 done 1
+  ok   band = 3
+  ok   icp = 1
+  ok   in window = 0
+FF: band 0 icp 0 inwin 1 | gain index 5 codes 11 10 00 MAG duty 35.3 % agc_ok 1 | rc code 10 done 1
+  ok   band = 0
+  ok   icp = 0
+  ok   in window = 1
+ideal code 11: band 0 icp 0 inwin 1 | gain index 5 codes 11 10 00 MAG duty 35.6 % agc_ok 1 | rc code 11 done 1
+  ok   rc code = 11
+ideal code 9, 48 ticks: band 0 icp 0 inwin 1 | gain index 5 codes 11 10 00 MAG duty 35.2 % agc_ok 1 | rc code 10 done 1
+  ok   rc code = 10
+ideal code 9, 88 ticks: band 0 icp 0 inwin 1 | gain index 5 codes 11 10 00 MAG duty 35.6 % agc_ok 1 | rc code 9 done 1
+  ok   rc code = 9
+  measurements in 64 ticks of tracking: 16 (expected 16), timing errors of CAL_EN / CAL_CK: 0
+  ok   measurements in 64 ticks = 16
+  ok   timing errors = 0
+manual: band 2 icp 1 inwin 0 | gain index 5 codes 10 01 11 MAG duty 54.2 % agc_ok 0 | rc code 3 done 0
+  ok   gain codes = 54
+  ok   band = 2
+  ok   icp = 1
+  ok   rc code = 3
+  ok   AFC = 90
+  ok   measurements while manual = 0
+  readback 0b5ab6
+  ok   readback (manual values) = 744118
+gain manual, rest automatic: band 0 icp 0 inwin 1 | gain index 5 codes 00 00 00 MAG duty 0.0 % agc_ok 0 | rc code 9 done 1
+  ok   gain codes = 0
+  ok   band = 0
+  ok   rc code = 9
+  ok   rc done = 1
+  ok   pads = macro outputs = 8
+ALL OK
+tb/tb_core_rtl.sv:94: $finish called at 371335258118 (1ps)

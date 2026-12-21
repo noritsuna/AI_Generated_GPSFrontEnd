@@ -1,0 +1,118 @@
+MACROS:
+  # required: will be replaced with actual content
+  gf180mcu_ws_ip__qrcode_id:
+    gds:
+      - dir::../ip/gf180mcu_ws_ip__qrcode_id/gds/gf180mcu_ws_ip__qrcode_id.gds
+    lef:
+      - dir::../ip/gf180mcu_ws_ip__qrcode_id/lef/gf180mcu_ws_ip__qrcode_id.lef
+    vh:
+      - dir::../ip/gf180mcu_ws_ip__qrcode_id/vh/gf180mcu_ws_ip__qrcode_id.v
+    lib:
+      "*":
+        - dir::../ip/gf180mcu_ws_ip__qrcode_id/lib/gf180mcu_ws_ip__qrcode_id.lib
+    instances:
+      qrcode_id:
+        location: [26, 26]
+        orientation: N
+
+  # required: will be replaced with actual content
+  gf180mcu_ws_ip__shuttle_id:
+    gds:
+      - dir::../ip/gf180mcu_ws_ip__shuttle_id/gds/gf180mcu_ws_ip__shuttle_id.gds
+    lef:
+      - dir::../ip/gf180mcu_ws_ip__shuttle_id/lef/gf180mcu_ws_ip__shuttle_id.lef
+    vh:
+      - dir::../ip/gf180mcu_ws_ip__shuttle_id/vh/gf180mcu_ws_ip__shuttle_id.v
+    lib:
+      "*":
+        - dir::../ip/gf180mcu_ws_ip__shuttle_id/lib/gf180mcu_ws_ip__shuttle_id.lib
+    instances:
+      shuttle_id:
+        location: [26, 175.6]
+        orientation: E
+
+  # required: will be replaced with actual content
+  gf180mcu_ws_ip__project_id:
+    gds:
+      - dir::../ip/gf180mcu_ws_ip__project_id/gds/gf180mcu_ws_ip__project_id.gds
+    lef:
+      - dir::../ip/gf180mcu_ws_ip__project_id/lef/gf180mcu_ws_ip__project_id.lef
+    vh:
+      - dir::../ip/gf180mcu_ws_ip__project_id/vh/gf180mcu_ws_ip__project_id.v
+    lib:
+      "*":
+        - dir::../ip/gf180mcu_ws_ip__project_id/lib/gf180mcu_ws_ip__project_id.lib
+    instances:
+      project_id:
+        location: [175.6, 26]
+        orientation: N
+
+  # required: top right corner marker
+  gf180mcu_ws_ip__marker:
+    gds:
+      - dir::../ip/gf180mcu_ws_ip__marker/gds/gf180mcu_ws_ip__marker.gds
+    lef:
+      - dir::../ip/gf180mcu_ws_ip__marker/lef/gf180mcu_ws_ip__marker.lef
+    vh:
+      - dir::../ip/gf180mcu_ws_ip__marker/vh/gf180mcu_ws_ip__marker.v
+    lib:
+      "*":
+        - dir::../ip/gf180mcu_ws_ip__marker/lib/gf180mcu_ws_ip__marker.lib
+    instances:
+      marker:
+        location: ["expr::($DIE_AREA[2] - (245 + 36))", "expr::($DIE_AREA[3] - (245 + 36))"]
+        orientation: N
+
+  gf180mcu_ws_ip__logo:
+    gds:
+      - dir::../ip/gf180mcu_ws_ip__logo/gds/gf180mcu_ws_ip__logo.gds
+    lef:
+      - dir::../ip/gf180mcu_ws_ip__logo/lef/gf180mcu_ws_ip__logo.lef
+    vh:
+      - dir::../ip/gf180mcu_ws_ip__logo/vh/gf180mcu_ws_ip__logo.v
+    lib:
+      "*":
+        - dir::../ip/gf180mcu_ws_ip__logo/lib/gf180mcu_ws_ip__logo.lib
+    instances:
+      wafer_space_logo:
+        location: [26, "expr::$DIE_AREA[3] - 169.25"]
+        orientation: N
+
+  # GNSS AFE rev.5 hybrid analog hard macro, slot 0p5x1 version (1004.9 x 1687.41 um): north pins on the 138 um pad pitch
+  gnss_afe_analog_r5:
+    gds:
+      - dir::../ip/gnss_afe_analog_r5_0p5x1/gds/gnss_afe_analog_r5.gds
+    lef:
+      - dir::../ip/gnss_afe_analog_r5_0p5x1/lef/gnss_afe_analog_r5.lef
+    vh:
+      - dir::../src/gnss_afe_analog_r5.v
+    spice:
+      - dir::../ip/gnss_afe_analog_r5_0p5x1/spice/gnss_afe_analog_r5.spice
+    instances:
+      i_chip_core.i_afe:
+        # east edge at 1476.5 um: the north Metal2 pins are under the pad pins of afe_n_pad (auto_r5.py EDGE_PINS);
+        # top edge 27.4 um below the core top as in the 0p5x0p5 chip
+        # 2026-12-01: macro 3.5 um higher (2010.5 um, start-up device in cp_r5): 3.5 um further south, north edge kept
+        # 2026-12-08: macro 4.2 um lower (2006.3 um, rf_gm common-mode loop fix): 4.2 um further north, north edge kept
+        # 2026-12-11 rev.5b: macro 1016.7 x 2088.9 um (+2.1 um wider, +82.6 um taller): east edge kept at 1476.50, north edge kept at 4652.61
+        location: [459.8, 2563.71]
+        orientation: FN            # mirrored in x: the LNA / RFIN end is at the east end of the north side
+
+# custom padring cells (north analog pad block with DVDD/VDD ring breaks at its ends; fill10_noVDD = VDD cut fill,
+# fill10_supplyVDD / fill10_supplyDVDD = supply fills (2026-12-06): Metal5 tap on the core edge on the VDD rail / on the DVDD rail of the ring piece)
+EXTRA_LEFS:
+  - dir::../ip/gf180mcu_gnss_io/lef/fill10_noVDD.lef
+  - dir::../ip/gf180mcu_gnss_io/lef/fill10_supplyVDD.lef
+  - dir::../ip/gf180mcu_gnss_io/lef/fill10_supplyDVDD.lef
+  - dir::../ip/gf180mcu_gnss_io/lef/gf180mcu_gnss_io__afe_n.lef
+  - dir::../ip/gf180mcu_gnss_io/lef/gf180mcu_gnss_io__vddx.lef
+EXTRA_GDS:
+  - dir::../ip/gf180mcu_gnss_io/gds/fill10_noVDD.gds
+  - dir::../ip/gf180mcu_gnss_io/gds/fill10_supplyVDD.gds
+  - dir::../ip/gf180mcu_gnss_io/gds/fill10_supplyDVDD.gds
+  - dir::../ip/gf180mcu_gnss_io/gds/gf180mcu_gnss_io__afe_n.gds
+  - dir::../ip/gf180mcu_gnss_io/gds/gf180mcu_gnss_io__vddx.gds
+EXTRA_VERILOG_MODELS:
+  - dir::../ip/gf180mcu_gnss_io/vh/gf180mcu_gnss_io.v
+EXTRA_SPICE_MODELS:
+  - dir::../ip/gf180mcu_gnss_io/spice/gf180mcu_gnss_io.spice

@@ -1,0 +1,5 @@
+.subckt cdm_clamp IN OUT VDD VSS
+XRSER OUT IN VSS ppolyf_u_1k r_width=2u r_length=1u
+DN VSS OUT diode_nd2ps_03v3 area=8.000000e-12 pj=1.200000e-05
+DP OUT VDD diode_pd2nw_03v3 area=8.000000e-12 pj=1.200000e-05
+.ends

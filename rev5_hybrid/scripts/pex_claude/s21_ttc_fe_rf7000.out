@@ -1,0 +1,15 @@
+s21_ttc_fe_r20_c25_mil10x35_nocc1_rf7000 (RBP 20k CC 25um MIL=10,35 NOCC=1):
+  Gm output common mode: p-p 1.5-2.5 us 4.415 mV, 2.5-2.7 us (kick) 3.139 mV, last 1 us 359.506 mV, mean 757.31 mV
+  vbp_gm: p-p 1.5-2.5 us 73.163 mV, 2.5-2.7 us (kick) 20.114 mV, last 1 us 20.086 mV, mean 1979.98 mV
+  vcm_o: p-p 1.5-2.5 us 32.778 mV, 2.5-2.7 us (kick) 15.870 mV, last 1 us 15.958 mV, mean 1649.12 mV
+  TIA I common mode: p-p 1.5-2.5 us 18.258 mV, 2.5-2.7 us (kick) 18.279 mV, last 1 us 385.353 mV, mean 790.28 mV
+  TIA I differential: p-p 1.5-2.5 us 2241.947 mV, 2.5-2.7 us (kick) 2251.048 mV, last 1 us 2250.924 mV, mean -28.35 mV
+  RF 7000 uV: TIA output at 4.142 MHz I 1126.1943 mV, Q 1110.1658 mV, gain 44.13 / 44.01 dB, Q/I -0.125 dB, phase -89.92 deg
+    2.50-4.00 us: I 1126.2273 mV
+    4.00-5.50 us: I 1126.2013 mV
+spectrum over the last 1.5 us (to 5.50 us), 8 nodes
+  Gm out cm: 4.00 MHz 0.7835 mV, 16.67 MHz 0.5205 mV, 8.00 MHz 0.1194 mV, 12.67 MHz 0.0675 mV, 20.67 MHz 0.0564 mV
+  vbp_gm: 16.67 MHz 0.0303 mV, 58.00 MHz 0.0100 mV, 54.00 MHz 0.0061 mV, 4.00 MHz 0.0059 mV, 45.33 MHz 0.0059 mV
+  vcm_o: 16.67 MHz 0.0180 mV, 58.00 MHz 0.0063 mV, 54.00 MHz 0.0038 mV, 45.33 MHz 0.0037 mV, 20.67 MHz 0.0030 mV
+  TIA I cm: 8.00 MHz 5.8759 mV, 4.00 MHz 2.2297 mV, 16.67 MHz 2.1167 mV, 24.67 MHz 0.5198 mV, 12.67 MHz 0.2929 mV
+  TIA I diff: 4.00 MHz 1093.8868 mV, 6.00 MHz 11.8252 mV, 2.00 MHz 7.1209 mV, 8.00 MHz 1.3541 mV, 12.00 MHz 0.8175 mV

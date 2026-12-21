@@ -1,0 +1,13 @@
+* Compact Yue-Wong Pi-Model extracted from OpenEMS 3D FDTD
+* Cell: vco_oct_sym_3t | Fit frequency: 3.128 GHz
+.subckt vco_oct_sym_3t_pi p1 p2 gnd
+Rs    p1   n_mid 3.0657
+Ls    n_mid p2   1.9848n
+Cp    p1   p2    7.32f
+Cox1  p1   n_s1  82.16f
+Rsub1 n_s1 gnd   524.9
+Csub1 n_s1 gnd   24.65f
+Cox2  p2   n_s2  83.92f
+Rsub2 n_s2 gnd   517.5
+Csub2 n_s2 gnd   25.18f
+.ends vco_oct_sym_3t_pi

@@ -1,0 +1,26 @@
+== noise at 1575.42 MHz, rf_gm alone (s22.py corner rf sch|pex; cur = present chip, fix = new layout)
+ttc    sch cur: Gm(diff) 5.992 mS, output noise 3.170 nV/rtHz at 1575.42 MHz, 3.170 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.269), input-referred 1.323 nV/rtHz
+ttc    sch fix: Gm(diff) 5.907 mS, output noise 3.136 nV/rtHz at 1575.42 MHz, 3.136 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.269), input-referred 1.327 nV/rtHz
+ttc    pex cur: Gm(diff) 5.127 mS, output noise 3.502 nV/rtHz at 1575.42 MHz, 3.504 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.269), input-referred 1.708 nV/rtHz
+ttc    pex fix: Gm(diff) 5.120 mS, output noise 3.546 nV/rtHz at 1575.42 MHz, 3.547 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.269), input-referred 1.731 nV/rtHz
+ss30c  sch cur: Gm(diff) 5.500 mS, output noise 3.140 nV/rtHz at 1575.42 MHz, 3.141 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.269), input-referred 1.427 nV/rtHz
+ss30c  sch fix: Gm(diff) 5.434 mS, output noise 3.112 nV/rtHz at 1575.42 MHz, 3.112 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.269), input-referred 1.432 nV/rtHz
+ss30c  pex cur: Gm(diff) 4.489 mS, output noise 3.435 nV/rtHz at 1575.42 MHz, 3.436 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.269), input-referred 1.913 nV/rtHz
+ss30c  pex fix: Gm(diff) 4.722 mS, output noise 3.481 nV/rtHz at 1575.42 MHz, 3.482 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.269), input-referred 1.843 nV/rtHz
+ffc    sch cur: Gm(diff) 6.423 mS, output noise 3.191 nV/rtHz at 1575.42 MHz, 3.192 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.269), input-referred 1.242 nV/rtHz
+ffc    sch fix: Gm(diff) 6.311 mS, output noise 3.149 nV/rtHz at 1575.42 MHz, 3.149 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.269), input-referred 1.247 nV/rtHz
+ffc    pex cur: Gm(diff) 5.481 mS, output noise 3.593 nV/rtHz at 1575.42 MHz, 3.594 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.269), input-referred 1.639 nV/rtHz
+ffc    pex fix: Gm(diff) 5.450 mS, output noise 3.603 nV/rtHz at 1575.42 MHz, 3.604 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.269), input-referred 1.653 nV/rtHz
+ss30h  sch cur: Gm(diff) 4.027 mS, output noise 3.879 nV/rtHz at 1575.42 MHz, 3.880 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.966), input-referred 2.408 nV/rtHz
+ss30h  sch fix: Gm(diff) 3.971 mS, output noise 3.840 nV/rtHz at 1575.42 MHz, 3.841 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.966), input-referred 2.417 nV/rtHz
+ss30h  pex cur: Gm(diff) 3.291 mS, output noise 3.911 nV/rtHz at 1575.42 MHz, 3.913 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.966), input-referred 2.971 nV/rtHz
+ss30h  pex fix: Gm(diff) 3.432 mS, output noise 4.013 nV/rtHz at 1575.42 MHz, 4.015 at 1571.33 MHz (diff, across 2 x 200 ohm; includes the 2 x 200 ohm = 2.966), input-referred 2.924 nV/rtHz
+== 500 us supply ramp, rf_gm extracted (s22.py corner ramp pex)
+s22_ffc_ramp500_pex_fix: supply ramp 500 us; Gm output common mode: during the ramp (second half) fast component p-p 0.000 mV; after the ramp mean 785.00 mV, p-p 0.000 mV, differential mean -0.000 mV
+s22_ss30c_ramp500_pex_fix: supply ramp 500 us; Gm output common mode: during the ramp (second half) fast component p-p 0.003 mV; after the ramp mean 785.00 mV, p-p 0.000 mV, differential mean 0.000 mV
+s22_ss30h_ramp500_pex_fix: supply ramp 500 us; Gm output common mode: during the ramp (second half) fast component p-p 0.000 mV; after the ramp mean 785.00 mV, p-p 0.000 mV, differential mean -0.000 mV
+s22_ttc_ramp500_pex_cur: supply ramp 500 us; Gm output common mode: during the ramp (second half) fast component p-p 101.834 mV; after the ramp mean 785.00 mV, p-p 98.628 mV, differential mean 0.001 mV
+s22_ttc_ramp500_pex_fix: supply ramp 500 us; Gm output common mode: during the ramp (second half) fast component p-p 0.000 mV; after the ramp mean 785.00 mV, p-p 0.000 mV, differential mean -0.000 mV
+== STA with the 3.3 V libraries (sta33.tcl), current chip then fixed chip
+current  ss_125C_3v00: setup -5.2190 (tns -26.0633), hold 3.3885
+fixed    ss_125C_3v00: setup -5.3941 (tns -26.9518), hold 3.4313; tt_025C_3v30: 3.0539 / 1.5558; ff_n40C_3v60: 6.6441 / 0.7705

@@ -1,0 +1,22 @@
+s19_ttc_tia: window 2.5-4.0 us, reltol 3e-3
+  oip oin diff: mean -3.57 mV; 15.17 MHz 0.0 uV, 15.48 MHz 0.0 uV, 14.86 MHz 0.0 uV, 6.73 MHz 0.0 uV
+  oip oin cm: mean 788.08 mV; 35.17 MHz 0.0 uV, 32.75 MHz 0.0 uV, 35.48 MHz 0.0 uV, 37.74 MHz 0.0 uV
+  oqp oqn diff: mean -3.57 mV; 49.39 MHz 0.0 uV, 49.70 MHz 0.0 uV, 31.48 MHz 0.0 uV, 37.53 MHz 0.0 uV
+  oqp oqn cm: mean 788.08 mV; 26.25 MHz 0.0 uV, 32.63 MHz 0.0 uV, 25.94 MHz 0.0 uV, 5.25 MHz 0.0 uV
+  mip min diff: mean -0.07 mV; 46.48 MHz 0.0 uV, 46.17 MHz 0.0 uV, 46.79 MHz 0.0 uV, 45.86 MHz 0.0 uV
+  mip min cm: mean 785.03 mV; 34.00 MHz 0.0 uV, 34.31 MHz 0.0 uV, 33.69 MHz 0.0 uV, 25.10 MHz 0.0 uV
+s19_ttc_lnagm: window 2.5-4.0 us, reltol 3e-3
+  gmp gmn diff: mean -0.00 mV; 23.32 MHz 10225.3 uV, 23.63 MHz 8879.1 uV, 23.01 MHz 8874.1 uV, 23.94 MHz 5654.4 uV
+  gmp gmn cm: mean 784.98 mV; 23.32 MHz 54093.7 uV, 23.63 MHz 46972.4 uV, 23.01 MHz 46946.3 uV, 23.94 MHz 29913.4 uV
+  lnap lnan diff: mean 169.47 mV; 23.32 MHz 3403.2 uV, 23.63 MHz 2955.2 uV, 23.01 MHz 2953.5 uV, 23.94 MHz 1882.0 uV
+  lnap lnan cm: mean 1887.72 mV; 23.32 MHz 14819.4 uV, 23.63 MHz 12868.4 uV, 23.01 MHz 12861.3 uV, 23.94 MHz 8195.0 uV
+s19_ttc_lna: window 2.5-4.0 us, reltol 3e-3
+  lnap lnan diff: mean 375.00 mV; 5.00 MHz 0.4 uV, 5.31 MHz 0.4 uV, 5.62 MHz 0.3 uV, 5.93 MHz 0.3 uV
+  lnap lnan cm: mean 2289.03 mV; 5.00 MHz 0.2 uV, 5.31 MHz 0.2 uV, 5.62 MHz 0.2 uV, 5.93 MHz 0.1 uV
+  ilna rfin diff: mean -144.81 mV; 5.00 MHz 0.0 uV, 5.31 MHz 0.0 uV, 5.62 MHz 0.0 uV, 5.93 MHz 0.0 uV
+  ilna rfin cm: mean 1051.05 mV; 5.00 MHz 0.0 uV, 5.31 MHz 0.0 uV, 5.62 MHz 0.0 uV, 5.93 MHz 0.0 uV
+s19_ttc_gm: window 2.5-4.0 us, reltol 3e-3
+  gmp gmn diff: mean -0.02 mV; 19.21 MHz 5539.8 uV, 19.52 MHz 4828.5 uV, 18.90 MHz 4789.9 uV, 19.83 MHz 3088.8 uV
+  gmp gmn cm: mean 784.91 mV; 19.21 MHz 45886.3 uV, 19.52 MHz 39994.5 uV, 18.90 MHz 39674.8 uV, 19.83 MHz 25584.7 uV
+  igm lnap diff: mean -996.50 mV; 19.21 MHz 417.2 uV, 19.52 MHz 363.6 uV, 18.90 MHz 360.7 uV, 38.43 MHz 314.6 uV
+  igm lnap cm: mean 1474.15 mV; 19.21 MHz 208.6 uV, 19.52 MHz 181.8 uV, 18.90 MHz 180.4 uV, 38.43 MHz 157.3 uV

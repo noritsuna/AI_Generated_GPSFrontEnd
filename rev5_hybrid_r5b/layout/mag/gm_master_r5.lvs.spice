@@ -1,0 +1,673 @@
+* NGSPICE file created from gm_master_r5.ext - technology: gf180mcuD
+
+.subckt gm_master_r5_D1BN_TRN cb_TRN p1n_b VSS
+X0 cb_TRN p1n_b cb_TRN VSS nfet_03v3 ad=0.445p pd=2.89u as=0 ps=0 w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_S2BP_TRN VCM cb_TRN p2b VDD
+X0 cb_TRN p2b VCM VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_NB_MP1 NB_n1 ckb VDD
+X0 NB_n1 ckb VDD VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_CMA_TRN ca_TRN cb_TRN
+X0 ca_TRN cb_TRN cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+.ends
+
+.subckt gm_master_r5_MN_S1 pb0 IREF VSS
+X0 pb0 IREF VSS VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=2u
+.ends
+
+.subckt gm_master_r5_NB_MP2 NB_n1 b1 p1b VDD
+X0 b1 p1b NB_n1 VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_S1BP_TRN cb_TRN sn p1n_b VDD
+X0 sn p1n_b cb_TRN VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_D1BN_BASE cb_BASE p1b VSS
+X0 cb_BASE p1b cb_BASE VSS nfet_03v3 ad=0.445p pd=2.89u as=0 ps=0 w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_NB_MN1 b1 ckb VSS
+X0 b1 ckb VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_MN_S2 nb0 VSS
+X0 nb0 nb0 VSS VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=2u
+.ends
+
+.subckt gm_master_r5_MEM1_MEM2 eot eo1 VTN gp sp VDD
+X0 eot sp VTN VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X1 eo1 gp eot VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X2 VTN sp eot VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 eot gp eo1 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt gm_master_r5_NB_MN2 b1 p1b VSS
+X0 b1 p1b VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_D1AN_BASE ca_BASE p1b VSS
+X0 ca_BASE p1b ca_BASE VSS nfet_03v3 ad=0.445p pd=2.89u as=0 ps=0 w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_CMA_BASE ca_BASE cb_BASE
+X0 ca_BASE cb_BASE cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X1 ca_BASE cb_BASE cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X2 ca_BASE cb_BASE cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X3 ca_BASE cb_BASE cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X4 ca_BASE cb_BASE cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X5 ca_BASE cb_BASE cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+.ends
+
+.subckt gm_master_r5_MN_P1 pb_loc IREF VSS
+X0 pb_loc IREF VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=2u
+X1 VSS IREF pb_loc VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=2u
+X2 pb_loc IREF VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+X3 VSS IREF pb_loc VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+.ends
+
+.subckt gm_master_r5_MPSC sp pb0 VDD
+X0 sp pb0 VDD VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=2u
+.ends
+
+.subckt gm_master_r5_MEL1_MEL2 eo1 VTN VSS
+X0 eo1 eo1 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=2u
+X1 VSS eo1 VTN VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=2u
+X2 VTN eo1 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+X3 VSS eo1 eo1 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+.ends
+
+.subckt gm_master_r5_CINT VTN VSS
+X0 VTN VSS cap_mim_2f0_m4m5_noshield c_width=86.6u c_length=86.6u
+.ends
+
+.subckt gm_master_r5_S2AN_TRW VCM ca_TRW p2 VSS
+X0 ca_TRW p2 VCM VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_A2_MN p1b a2 VSS
+X0 p1b a2 VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_D2BN_TRW cb_TRW p2b VSS
+X0 cb_TRW p2b cb_TRW VSS nfet_03v3 ad=0.445p pd=2.89u as=0 ps=0 w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_B3_MN p2 p2b VSS
+X0 p2 p2b VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_S1AN_TRW ca_TRW sp p1w VSS
+X0 sp p1w ca_TRW VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_MNSC sn nb0 VSS
+X0 sn nb0 VSS VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=2u
+.ends
+
+.subckt gm_master_r5_S1BN_BASE cb_BASE sn p1 VSS
+X0 sn p1 cb_BASE VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D1BN_TRW cb_TRW p1w_b VSS
+X0 cb_TRW p1w_b cb_TRW VSS nfet_03v3 ad=0.445p pd=2.89u as=0 ps=0 w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_A2_MP p1b a2 VDD
+X0 p1b a2 VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D2BN_BASE cb_BASE p2b VSS
+X0 cb_BASE p2b cb_BASE VSS nfet_03v3 ad=0.445p pd=2.89u as=0 ps=0 w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_CSN sn VCM
+X0 sn VCM cap_mim_2f0_m4m5_noshield c_width=45u c_length=45u
+.ends
+
+.subckt gm_master_r5_D2AN_TRN ca_TRN p2b VSS
+X0 ca_TRN p2b ca_TRN VSS nfet_03v3 ad=0.445p pd=2.89u as=0 ps=0 w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_S2BP_TRW VCM cb_TRW p2b VDD
+X0 cb_TRW p2b VCM VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_CMA_TRW ca_TRW cb_TRW
+X0 ca_TRW cb_TRW cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+.ends
+
+.subckt gm_master_r5_B3_MP p2 p2b VDD
+X0 p2 p2b VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_S1AN_BASE ca_BASE sp p1 VSS
+X0 sp p1 ca_BASE VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D2AN_BASE ca_BASE p2b VSS
+X0 ca_BASE p2b ca_BASE VSS nfet_03v3 ad=0.445p pd=2.89u as=0 ps=0 w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_D1AN_TRN ca_TRN p1n_b VSS
+X0 ca_TRN p1n_b ca_TRN VSS nfet_03v3 ad=0.445p pd=2.89u as=0 ps=0 w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_S1BP_TRW cb_TRW sn p1w_b VDD
+X0 sn p1w_b cb_TRW VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_CSP sp VCM
+X0 sp VCM cap_mim_2f0_m4m5_noshield c_width=45u c_length=45u
+.ends
+
+.subckt gm_master_r5_S2AP_TRN VCM ca_TRN p2b VDD
+X0 ca_TRN p2b VCM VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_NA_MP1 NA_n1 REFCK VDD
+X0 NA_n1 REFCK VDD VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_D2BP_TRN cb_TRN p2 VDD
+X0 cb_TRN p2 cb_TRN VDD pfet_03v3 ad=0.89p pd=4.89u as=0 ps=0 w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_NA_MP2 NA_n1 a1 p2b VDD
+X0 a1 p2b NA_n1 VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_S1AP_TRN ca_TRN sp p1n_b VDD
+X0 sp p1n_b ca_TRN VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_D1BP_TRN cb_TRN p1n VDD
+X0 cb_TRN p1n cb_TRN VDD pfet_03v3 ad=0.89p pd=4.89u as=0 ps=0 w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_NA_MN1 a1 REFCK VSS
+X0 a1 REFCK VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_NA_MN2 a1 p2b VSS
+X0 a1 p2b VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_S2BN_BASE VCM cb_BASE p2 VSS
+X0 cb_BASE p2 VCM VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_S2AN_BASE VCM ca_BASE p2 VSS
+X0 ca_BASE p2 VCM VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D1BP_BASE cb_BASE p1 VDD
+X0 cb_BASE p1 cb_BASE VDD pfet_03v3 ad=0.89p pd=4.89u as=0 ps=0 w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D1AP_BASE ca_BASE p1 VDD
+X0 ca_BASE p1 ca_BASE VDD pfet_03v3 ad=0.89p pd=4.89u as=0 ps=0 w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D2AN_TRW ca_TRW p2b VSS
+X0 ca_TRW p2b ca_TRW VSS nfet_03v3 ad=0.445p pd=2.89u as=0 ps=0 w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_A3_MN p1 p1b VSS
+X0 p1 p1b VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_MEM3_MEM4 eot eo1 VTN sn gn VDD
+X0 eot gn VTN VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X1 eo1 sn eot VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X2 VTN gn eot VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 eot sn eo1 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt gm_master_r5_D1AN_TRW ca_TRW p1w_b VSS
+X0 ca_TRW p1w_b ca_TRW VSS nfet_03v3 ad=0.445p pd=2.89u as=0 ps=0 w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_B1_MN b2 b1 VSS
+X0 b2 b1 VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_S2AP_TRW VCM ca_TRW p2b VDD
+X0 ca_TRW p2b VCM VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_A3_MP p1 p1b VDD
+X0 p1 p1b VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D2BP_TRW cb_TRW p2 VDD
+X0 cb_TRW p2 cb_TRW VDD pfet_03v3 ad=0.89p pd=4.89u as=0 ps=0 w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_B1_MP b2 b1 VDD
+X0 b2 b1 VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_S1AP_TRW ca_TRW sp p1w_b VDD
+X0 sp p1w_b ca_TRW VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_S1BP_BASE cb_BASE sn p1b VDD
+X0 sn p1b cb_BASE VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_D1BP_TRW cb_TRW p1w VDD
+X0 cb_TRW p1w cb_TRW VDD pfet_03v3 ad=0.89p pd=4.89u as=0 ps=0 w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_S2BN_TRN VCM cb_TRN p2 VSS
+X0 cb_TRN p2 VCM VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D2BP_BASE cb_BASE p2 VDD
+X0 cb_BASE p2 cb_BASE VDD pfet_03v3 ad=0.89p pd=4.89u as=0 ps=0 w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_N_TN_MP1 p1n_b p1 VDD
+X0 p1n_b p1 VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D2AP_TRN ca_TRN p2 VDD
+X0 ca_TRN p2 ca_TRN VDD pfet_03v3 ad=0.89p pd=4.89u as=0 ps=0 w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_S1BN_TRN cb_TRN sn p1n VSS
+X0 sn p1n cb_TRN VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_S1AP_BASE ca_BASE sp p1b VDD
+X0 sp p1b ca_BASE VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_N_TN_MP2 p1n_b bwnb VDD
+X0 p1n_b bwnb VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D2AP_BASE ca_BASE p2 VDD
+X0 ca_BASE p2 ca_BASE VDD pfet_03v3 ad=0.89p pd=4.89u as=0 ps=0 w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D1AP_TRN ca_TRN p1n VDD
+X0 ca_TRN p1n ca_TRN VDD pfet_03v3 ad=0.89p pd=4.89u as=0 ps=0 w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_N_TN_MN1 N_TN_n1 p1n_b p1 VSS
+X0 p1n_b p1 N_TN_n1 VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_CMB_TRN cb_TRN ca_TRN
+X0 cb_TRN ca_TRN cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X1 cb_TRN ca_TRN cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+.ends
+
+.subckt gm_master_r5_MEOT eot pb_loc VDD
+X0 eot pb_loc VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=2u
+X1 VDD pb_loc eot VDD pfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=2u
+X2 eot pb_loc VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+X3 VDD pb_loc eot VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+.ends
+
+.subckt gm_master_r5_N_TN_MN2 N_TN_n1 bwnb VSS
+X0 N_TN_n1 bwnb VSS VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_MP_S1 pb0 VDD
+X0 VDD pb0 pb0 VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+X1 pb0 pb0 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=2u
+X2 VDD pb0 pb0 VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+X3 pb0 pb0 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+X4 VDD pb0 pb0 VDD pfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=2u
+X5 pb0 pb0 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+X6 pb0 pb0 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+X7 VDD pb0 pb0 VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+.ends
+
+.subckt gm_master_r5_MN_LOC IREF VSS
+X0 IREF IREF VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=2u
+X1 VSS IREF IREF VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=2u
+X2 IREF IREF VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+X3 VSS IREF IREF VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=2u
+.ends
+
+.subckt gm_master_r5_MP_S2 nb0 pb0 VDD
+X0 nb0 pb0 VDD VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=2u
+.ends
+
+.subckt gm_master_r5_MPGM gp pb0 VDD
+X0 gp pb0 VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=2u
+X1 VDD pb0 gp VDD pfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=2u
+.ends
+
+.subckt gm_master_r5_S2BP_BASE VCM cb_BASE p2b VDD
+X0 cb_BASE p2b VCM VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_CMB_BASE cb_BASE ca_BASE
+X0 cb_BASE ca_BASE cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X1 cb_BASE ca_BASE cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X2 cb_BASE ca_BASE cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X3 cb_BASE ca_BASE cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X4 cb_BASE ca_BASE cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X5 cb_BASE ca_BASE cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+.ends
+
+.subckt gm_master_r5_I_TN_MN p1n p1n_b VSS
+X0 p1n p1n_b VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_MP_P1 pb_loc VDD
+X0 pb_loc pb_loc VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X1 VDD pb_loc pb_loc VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X2 pb_loc pb_loc VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 VDD pb_loc pb_loc VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt gm_master_r5_IBWK_MN bww BWK VSS
+X0 bww BWK VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_IBWN_MN bwnb BWN VSS
+X0 bwnb BWN VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_S2AP_BASE VCM ca_BASE p2b VDD
+X0 ca_BASE p2b VCM VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt gm_master_r5_MNGM gn nb0 VSS
+X0 gn nb0 VSS VSS nfet_03v3 ad=0.53p pd=2.53u as=0.89p ps=4.89u w=2u l=2u
+X1 VSS nb0 gn VSS nfet_03v3 ad=0.89p pd=4.89u as=0.53p ps=2.53u w=2u l=2u
+.ends
+
+.subckt gm_master_r5_A1_MN a2 a1 VSS
+X0 a2 a1 VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_I_TN_MP p1n p1n_b VDD
+X0 p1n p1n_b VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_unit_r5_MC2A ct1 vcmfb VCM VSS
+X0 vcmfb VCM ct1 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt gm_unit_r5_MP1_MP2_MPCML OUTN OUTP vcmfb VDD
+X0 VDD vcmfb vcmfb VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X1 OUTN vcmfb VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=2u
+X2 OUTN vcmfb VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X3 VDD vcmfb OUTN VDD pfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=2u
+X4 VDD vcmfb OUTP VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X5 OUTP vcmfb VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X6 VDD vcmfb OUTP VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X7 vcmfb vcmfb VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X8 OUTP vcmfb VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X9 VDD vcmfb OUTN VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+.ends
+
+.subckt gm_unit_r5_MC2B ct2 vcmfb VCM VSS
+X0 vcmfb VCM ct2 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt gm_unit_r5_MC1B ct2 VDD OUTN VSS
+X0 VDD OUTN ct2 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt gm_unit_r5_MC1A ct1 VDD OUTP VSS
+X0 VDD OUTP ct1 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt gm_unit_r5_MDEG1 s2 s1 INP VSS
+X0 s1 INP s2 VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=2u
+.ends
+
+.subckt gm_unit_r5_MDEG2 s2 s1 INN VSS
+X0 s1 INN s2 VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=2u
+.ends
+
+.subckt gm_unit_r5_M1 s1 OUTN INP VSS
+X0 OUTN INP s1 VSS nfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=1u
+X1 s1 INP OUTN VSS nfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=1u
+.ends
+
+.subckt gm_unit_r5_M2 s2 OUTP INN VSS
+X0 OUTP INN s2 VSS nfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=1u
+X1 s2 INN OUTP VSS nfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=1u
+.ends
+
+.subckt gm_unit_r5_MT1_MT2_MCT1_MCT2 s1 s2 ct1 ct2 VTN VSS
+X0 s1 VTN VSS VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X1 VSS VTN s1 VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=2u
+X2 VSS VTN ct1 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X3 s1 VTN VSS VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=2u
+X4 s2 VTN VSS VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X5 VSS VTN s2 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X6 VSS VTN s2 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X7 ct2 VTN VSS VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X8 VSS VTN ct2 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X9 ct1 VTN VSS VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X10 s2 VTN VSS VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+X11 VSS VTN s1 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=2u
+.ends
+
+.subckt gm_unit_r5 VDD INP INN VTN VCM OUTP OUTN VSS
+XXMC2A XMC2A/ct1 XMC2B/vcmfb VCM VSS gm_unit_r5_MC2A
+XXMP1_MP2_MPCML OUTN OUTP XMC2B/vcmfb VDD gm_unit_r5_MP1_MP2_MPCML
+XXMC2B XMC2B/ct2 XMC2B/vcmfb VCM VSS gm_unit_r5_MC2B
+XXMC1B XMC2B/ct2 VDD OUTN VSS gm_unit_r5_MC1B
+XXMC1A XMC2A/ct1 VDD OUTP VSS gm_unit_r5_MC1A
+XXMDEG1 XM2/s2 XM1/s1 INP VSS gm_unit_r5_MDEG1
+XXMDEG2 XM2/s2 XM1/s1 INN VSS gm_unit_r5_MDEG2
+XXM1 XM1/s1 OUTN INP VSS gm_unit_r5_M1
+XXM2 XM2/s2 OUTP INN VSS gm_unit_r5_M2
+XXMT1_MT2_MCT1_MCT2 XM1/s1 XM2/s2 XMC2A/ct1 XMC2B/ct2 VTN VSS gm_unit_r5_MT1_MT2_MCT1_MCT2
+.ends
+
+.subckt gm_master_r5_I_TW_MN p1w p1w_b VSS
+X0 p1w p1w_b VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_IBWK_MP bww BWK VDD
+X0 bww BWK VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_S2BN_TRW VCM cb_TRW p2 VSS
+X0 cb_TRW p2 VCM VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_B2_MN p2b b2 VSS
+X0 p2b b2 VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_N_TW_MP1 p1w_b p1 VDD
+X0 p1w_b p1 VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_IBWN_MP bwnb BWN VDD
+X0 bwnb BWN VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_C0_MN ckb REFCK VSS
+X0 ckb REFCK VSS VSS nfet_03v3 ad=0.445p pd=2.89u as=0.445p ps=2.89u w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_D2AP_TRW ca_TRW p2 VDD
+X0 ca_TRW p2 ca_TRW VDD pfet_03v3 ad=0.89p pd=4.89u as=0 ps=0 w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_A1_MP a2 a1 VDD
+X0 a2 a1 VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_N_TW_MP2 p1w_b bww VDD
+X0 p1w_b bww VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_S1BN_TRW cb_TRW sn p1w VSS
+X0 sn p1w cb_TRW VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_I_TW_MP p1w p1w_b VDD
+X0 p1w p1w_b VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_N_TW_MN1 N_TW_n1 p1w_b p1 VSS
+X0 p1w_b p1 N_TW_n1 VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_S2AN_TRN VCM ca_TRN p2 VSS
+X0 ca_TRN p2 VCM VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_B2_MP p2b b2 VDD
+X0 p2b b2 VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D1AP_TRW ca_TRW p1w VDD
+X0 ca_TRW p1w ca_TRW VDD pfet_03v3 ad=0.89p pd=4.89u as=0 ps=0 w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_D2BN_TRN cb_TRN p2b VSS
+X0 cb_TRN p2b cb_TRN VSS nfet_03v3 ad=0.445p pd=2.89u as=0 ps=0 w=1u l=0.28u
+.ends
+
+.subckt gm_master_r5_C0_MP ckb REFCK VDD
+X0 ckb REFCK VDD VDD pfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_CMB_TRW cb_TRW ca_TRW
+X0 cb_TRW ca_TRW cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X1 cb_TRW ca_TRW cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+.ends
+
+.subckt gm_master_r5_N_TW_MN2 N_TW_n1 bww VSS
+X0 N_TW_n1 bww VSS VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5_S1AN_TRN ca_TRN sp p1n VSS
+X0 sp p1n ca_TRN VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt gm_master_r5 VSS VDD REFCK IREF VCM BWK BWN VTN
+XXD1BN_TRN XCMB_TRN/cb_TRN XI_TN_MP/p1n_b VSS gm_master_r5_D1BN_TRN
+XXS2BP_TRN VCM XCMB_TRN/cb_TRN XB3_MP/p2b VDD gm_master_r5_S2BP_TRN
+XXNB_MP1 XNB_MP2/NB_n1 XC0_MP/ckb VDD gm_master_r5_NB_MP1
+XXCMA_TRN XCMB_TRN/ca_TRN XCMB_TRN/cb_TRN gm_master_r5_CMA_TRN
+XXMN_S1 XMPSC/pb0 IREF VSS gm_master_r5_MN_S1
+XXNB_MP2 XNB_MP2/NB_n1 XB1_MP/b1 XA3_MP/p1b VDD gm_master_r5_NB_MP2
+XXS1BP_TRN XCMB_TRN/cb_TRN XCSN/sn XI_TN_MP/p1n_b VDD gm_master_r5_S1BP_TRN
+XXD1BN_BASE XCMB_BASE/cb_BASE XA3_MP/p1b VSS gm_master_r5_D1BN_BASE
+XXNB_MN1 XB1_MP/b1 XC0_MP/ckb VSS gm_master_r5_NB_MN1
+XXMN_S2 XMNSC/nb0 VSS gm_master_r5_MN_S2
+XXMEM1_MEM2 XMEOT/eot XMEM3_MEM4/eo1 VTN XMPGM/gp XCSP/sp VDD gm_master_r5_MEM1_MEM2
+XXNB_MN2 XB1_MP/b1 XA3_MP/p1b VSS gm_master_r5_NB_MN2
+XXD1AN_BASE XCMB_BASE/ca_BASE XA3_MP/p1b VSS gm_master_r5_D1AN_BASE
+XXCMA_BASE XCMB_BASE/ca_BASE XCMB_BASE/cb_BASE gm_master_r5_CMA_BASE
+XXMN_P1 XMEOT/pb_loc IREF VSS gm_master_r5_MN_P1
+XXMPSC XCSP/sp XMPSC/pb0 VDD gm_master_r5_MPSC
+XXMEL1_MEL2 XMEM3_MEM4/eo1 VTN VSS gm_master_r5_MEL1_MEL2
+XXCINT VTN VSS gm_master_r5_CINT
+XXS2AN_TRW VCM XCMB_TRW/ca_TRW XB3_MP/p2 VSS gm_master_r5_S2AN_TRW
+XXA2_MN XA3_MP/p1b XA2_MP/a2 VSS gm_master_r5_A2_MN
+XXD2BN_TRW XCMB_TRW/cb_TRW XB3_MP/p2b VSS gm_master_r5_D2BN_TRW
+XXB3_MN XB3_MP/p2 XB3_MP/p2b VSS gm_master_r5_B3_MN
+XXS1AN_TRW XCMB_TRW/ca_TRW XCSP/sp XI_TW_MP/p1w VSS gm_master_r5_S1AN_TRW
+XXMNSC XCSN/sn XMNSC/nb0 VSS gm_master_r5_MNSC
+XXS1BN_BASE XCMB_BASE/cb_BASE XCSN/sn XA3_MP/p1 VSS gm_master_r5_S1BN_BASE
+XXD1BN_TRW XCMB_TRW/cb_TRW XI_TW_MP/p1w_b VSS gm_master_r5_D1BN_TRW
+XXA2_MP XA3_MP/p1b XA2_MP/a2 VDD gm_master_r5_A2_MP
+XXD2BN_BASE XCMB_BASE/cb_BASE XB3_MP/p2b VSS gm_master_r5_D2BN_BASE
+XXCSN XCSN/sn VCM gm_master_r5_CSN
+XXD2AN_TRN XCMB_TRN/ca_TRN XB3_MP/p2b VSS gm_master_r5_D2AN_TRN
+XXS2BP_TRW VCM XCMB_TRW/cb_TRW XB3_MP/p2b VDD gm_master_r5_S2BP_TRW
+XXCMA_TRW XCMB_TRW/ca_TRW XCMB_TRW/cb_TRW gm_master_r5_CMA_TRW
+XXB3_MP XB3_MP/p2 XB3_MP/p2b VDD gm_master_r5_B3_MP
+XXS1AN_BASE XCMB_BASE/ca_BASE XCSP/sp XA3_MP/p1 VSS gm_master_r5_S1AN_BASE
+XXD2AN_BASE XCMB_BASE/ca_BASE XB3_MP/p2b VSS gm_master_r5_D2AN_BASE
+XXD1AN_TRN XCMB_TRN/ca_TRN XI_TN_MP/p1n_b VSS gm_master_r5_D1AN_TRN
+XXS1BP_TRW XCMB_TRW/cb_TRW XCSN/sn XI_TW_MP/p1w_b VDD gm_master_r5_S1BP_TRW
+XXCSP XCSP/sp VCM gm_master_r5_CSP
+XXS2AP_TRN VCM XCMB_TRN/ca_TRN XB3_MP/p2b VDD gm_master_r5_S2AP_TRN
+XXNA_MP1 XNA_MP2/NA_n1 REFCK VDD gm_master_r5_NA_MP1
+XXD2BP_TRN XCMB_TRN/cb_TRN XB3_MP/p2 VDD gm_master_r5_D2BP_TRN
+XXNA_MP2 XNA_MP2/NA_n1 XA1_MP/a1 XB3_MP/p2b VDD gm_master_r5_NA_MP2
+XXS1AP_TRN XCMB_TRN/ca_TRN XCSP/sp XI_TN_MP/p1n_b VDD gm_master_r5_S1AP_TRN
+XXD1BP_TRN XCMB_TRN/cb_TRN XI_TN_MP/p1n VDD gm_master_r5_D1BP_TRN
+XXNA_MN1 XA1_MP/a1 REFCK VSS gm_master_r5_NA_MN1
+XXNA_MN2 XA1_MP/a1 XB3_MP/p2b VSS gm_master_r5_NA_MN2
+XXS2BN_BASE VCM XCMB_BASE/cb_BASE XB3_MP/p2 VSS gm_master_r5_S2BN_BASE
+XXS2AN_BASE VCM XCMB_BASE/ca_BASE XB3_MP/p2 VSS gm_master_r5_S2AN_BASE
+XXD1BP_BASE XCMB_BASE/cb_BASE XA3_MP/p1 VDD gm_master_r5_D1BP_BASE
+XXD1AP_BASE XCMB_BASE/ca_BASE XA3_MP/p1 VDD gm_master_r5_D1AP_BASE
+XXD2AN_TRW XCMB_TRW/ca_TRW XB3_MP/p2b VSS gm_master_r5_D2AN_TRW
+XXA3_MN XA3_MP/p1 XA3_MP/p1b VSS gm_master_r5_A3_MN
+XXMEM3_MEM4 XMEOT/eot XMEM3_MEM4/eo1 VTN XCSN/sn XMNGM/gn VDD gm_master_r5_MEM3_MEM4
+XXD1AN_TRW XCMB_TRW/ca_TRW XI_TW_MP/p1w_b VSS gm_master_r5_D1AN_TRW
+XXB1_MN XB2_MP/b2 XB1_MP/b1 VSS gm_master_r5_B1_MN
+XXS2AP_TRW VCM XCMB_TRW/ca_TRW XB3_MP/p2b VDD gm_master_r5_S2AP_TRW
+XXA3_MP XA3_MP/p1 XA3_MP/p1b VDD gm_master_r5_A3_MP
+XXD2BP_TRW XCMB_TRW/cb_TRW XB3_MP/p2 VDD gm_master_r5_D2BP_TRW
+XXB1_MP XB2_MP/b2 XB1_MP/b1 VDD gm_master_r5_B1_MP
+XXS1AP_TRW XCMB_TRW/ca_TRW XCSP/sp XI_TW_MP/p1w_b VDD gm_master_r5_S1AP_TRW
+XXS1BP_BASE XCMB_BASE/cb_BASE XCSN/sn XA3_MP/p1b VDD gm_master_r5_S1BP_BASE
+XXD1BP_TRW XCMB_TRW/cb_TRW XI_TW_MP/p1w VDD gm_master_r5_D1BP_TRW
+XXS2BN_TRN VCM XCMB_TRN/cb_TRN XB3_MP/p2 VSS gm_master_r5_S2BN_TRN
+XXD2BP_BASE XCMB_BASE/cb_BASE XB3_MP/p2 VDD gm_master_r5_D2BP_BASE
+XXN_TN_MP1 XI_TN_MP/p1n_b XA3_MP/p1 VDD gm_master_r5_N_TN_MP1
+XXD2AP_TRN XCMB_TRN/ca_TRN XB3_MP/p2 VDD gm_master_r5_D2AP_TRN
+XXS1BN_TRN XCMB_TRN/cb_TRN XCSN/sn XI_TN_MP/p1n VSS gm_master_r5_S1BN_TRN
+XXS1AP_BASE XCMB_BASE/ca_BASE XCSP/sp XA3_MP/p1b VDD gm_master_r5_S1AP_BASE
+XXN_TN_MP2 XI_TN_MP/p1n_b XIBWN_MP/bwnb VDD gm_master_r5_N_TN_MP2
+XXD2AP_BASE XCMB_BASE/ca_BASE XB3_MP/p2 VDD gm_master_r5_D2AP_BASE
+XXD1AP_TRN XCMB_TRN/ca_TRN XI_TN_MP/p1n VDD gm_master_r5_D1AP_TRN
+XXN_TN_MN1 XN_TN_MN2/N_TN_n1 XI_TN_MP/p1n_b XA3_MP/p1 VSS gm_master_r5_N_TN_MN1
+XXCMB_TRN XCMB_TRN/cb_TRN XCMB_TRN/ca_TRN gm_master_r5_CMB_TRN
+XXMEOT XMEOT/eot XMEOT/pb_loc VDD gm_master_r5_MEOT
+XXN_TN_MN2 XN_TN_MN2/N_TN_n1 XIBWN_MP/bwnb VSS gm_master_r5_N_TN_MN2
+XXMP_S1 XMPSC/pb0 VDD gm_master_r5_MP_S1
+XXMN_LOC IREF VSS gm_master_r5_MN_LOC
+XXMP_S2 XMNSC/nb0 XMPSC/pb0 VDD gm_master_r5_MP_S2
+XXMPGM XMPGM/gp XMPSC/pb0 VDD gm_master_r5_MPGM
+XXS2BP_BASE VCM XCMB_BASE/cb_BASE XB3_MP/p2b VDD gm_master_r5_S2BP_BASE
+XXCMB_BASE XCMB_BASE/cb_BASE XCMB_BASE/ca_BASE gm_master_r5_CMB_BASE
+XXI_TN_MN XI_TN_MP/p1n XI_TN_MP/p1n_b VSS gm_master_r5_I_TN_MN
+XXMP_P1 XMEOT/pb_loc VDD gm_master_r5_MP_P1
+XXIBWK_MN XIBWK_MP/bww BWK VSS gm_master_r5_IBWK_MN
+XXIBWN_MN XIBWN_MP/bwnb BWN VSS gm_master_r5_IBWN_MN
+XXS2AP_BASE VCM XCMB_BASE/ca_BASE XB3_MP/p2b VDD gm_master_r5_S2AP_BASE
+XXMNGM XMNGM/gn XMNSC/nb0 VSS gm_master_r5_MNGM
+XXA1_MN XA2_MP/a2 XA1_MP/a1 VSS gm_master_r5_A1_MN
+XXI_TN_MP XI_TN_MP/p1n XI_TN_MP/p1n_b VDD gm_master_r5_I_TN_MP
+XXGMREP VDD XMNGM/gn XMPGM/gp VTN VCM XMPGM/gp XMNGM/gn VSS gm_unit_r5
+XXI_TW_MN XI_TW_MP/p1w XI_TW_MP/p1w_b VSS gm_master_r5_I_TW_MN
+XXIBWK_MP XIBWK_MP/bww BWK VDD gm_master_r5_IBWK_MP
+XXS2BN_TRW VCM XCMB_TRW/cb_TRW XB3_MP/p2 VSS gm_master_r5_S2BN_TRW
+XXB2_MN XB3_MP/p2b XB2_MP/b2 VSS gm_master_r5_B2_MN
+XXN_TW_MP1 XI_TW_MP/p1w_b XA3_MP/p1 VDD gm_master_r5_N_TW_MP1
+XXIBWN_MP XIBWN_MP/bwnb BWN VDD gm_master_r5_IBWN_MP
+XXC0_MN XC0_MP/ckb REFCK VSS gm_master_r5_C0_MN
+XXD2AP_TRW XCMB_TRW/ca_TRW XB3_MP/p2 VDD gm_master_r5_D2AP_TRW
+XXA1_MP XA2_MP/a2 XA1_MP/a1 VDD gm_master_r5_A1_MP
+XXN_TW_MP2 XI_TW_MP/p1w_b XIBWK_MP/bww VDD gm_master_r5_N_TW_MP2
+XXS1BN_TRW XCMB_TRW/cb_TRW XCSN/sn XI_TW_MP/p1w VSS gm_master_r5_S1BN_TRW
+XXI_TW_MP XI_TW_MP/p1w XI_TW_MP/p1w_b VDD gm_master_r5_I_TW_MP
+XXN_TW_MN1 XN_TW_MN2/N_TW_n1 XI_TW_MP/p1w_b XA3_MP/p1 VSS gm_master_r5_N_TW_MN1
+XXS2AN_TRN VCM XCMB_TRN/ca_TRN XB3_MP/p2 VSS gm_master_r5_S2AN_TRN
+XXB2_MP XB3_MP/p2b XB2_MP/b2 VDD gm_master_r5_B2_MP
+XXD1AP_TRW XCMB_TRW/ca_TRW XI_TW_MP/p1w VDD gm_master_r5_D1AP_TRW
+XXD2BN_TRN XCMB_TRN/cb_TRN XB3_MP/p2b VSS gm_master_r5_D2BN_TRN
+XXC0_MP XC0_MP/ckb REFCK VDD gm_master_r5_C0_MP
+XXCMB_TRW XCMB_TRW/cb_TRW XCMB_TRW/ca_TRW gm_master_r5_CMB_TRW
+XXN_TW_MN2 XN_TW_MN2/N_TW_n1 XIBWK_MP/bww VSS gm_master_r5_N_TW_MN2
+XXS1AN_TRN XCMB_TRN/ca_TRN XCSP/sp XI_TN_MP/p1n VSS gm_master_r5_S1AN_TRN
+.ends
+

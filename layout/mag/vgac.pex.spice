@@ -1,0 +1,1452 @@
+* NGSPICE file created from vgac_flat.ext - technology: gf180mcuD
+
+.subckt vgac_flat VSS VDD INP INN GA GB NB PC OUTP OUTN
+X0 a_1400_7200# NB.t19 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X1 VSS NB.t58 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X2 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X3 INP a_8860_1364# cap_mim_2f0_m4m5_noshield c_width=50u c_length=50u
+X4 OUTP.t46 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X5 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X6 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X7 a_1400_7200# NB.t71 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X8 a_8329_7200.t1 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X9 VSS NB.t28 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X10 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X11 VSS NB.t40 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X12 a_1400_7200# a_1469_8349# OUTP.t19 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X13 a_1300_1364# a_12920_1364# VSS ppolyf_u_1k r_width=1u r_length=8.335u
+X14 a_1400_7200# NB.t53 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X15 VDD OUTP.t69 VSS ppolyf_u_1k r_width=1u r_length=2u
+X16 a_1400_7200# NB.t49 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X17 a_1400_7200# a_1469_8349# OUTP.t55 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X18 OUTN.t0 a_8860_1364# a_8329_7200.t1 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X19 a_1400_7200# NB.t101 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X20 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X21 a_8329_7200.t17 NB.t1 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X22 OUTN.t0 a_8860_1364# a_8329_7200.t2 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X23 a_6340_3486# a_7180_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X24 a_8329_7200.t1 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X25 OUTN.t7 PC.t9 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X26 a_1400_7200# a_1469_8349# OUTP.t23 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X27 a_8329_7200.t1 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X28 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X29 VSS NB.t22 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X30 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X31 a_8329_7200.t17 NB.t35 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X32 OUTP.t41 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X33 VDD PC.t10 OUTP.t5 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X34 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X35 VSS NB.t44 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X36 a_1400_7200# a_1469_8349# OUTP.t14 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X37 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X38 a_3400_3486# a_2560_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X39 OUTN.t0 a_8860_1364# a_8329_7200.t1 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X40 a_5080_3486# a_5920_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X41 a_1400_7200# a_1469_8349# OUTP.t51 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X42 OUTP.t30 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X43 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X44 VSS NB.t4 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X45 a_1400_7200# a_1469_8349# OUTP.t33 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X46 OUTN.t0 a_8860_1364# a_8329_7200.t1 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X47 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X48 OUTP.t20 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X49 VSS NB.t56 a_8329_7200.t16 VSS nfet_03v3 ad=4.45p pd=20.89u as=2.65p ps=10.53u w=10u l=2u
+X50 a_1400_7200# a_1469_8349# OUTP.t48 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X51 a_8329_7200.t2 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X52 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X53 a_8329_7200.t17 NB.t17 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X54 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X55 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X56 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X57 a_1400_7200# a_1469_8349# OUTP.t15 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X58 a_8329_7200.t17 NB.t51 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X59 VDD PC.t6 OUTP.t6 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X60 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X61 a_1720_3486# a_2560_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X62 a_18800_1886# GB a_8329_7200.t18 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X63 a_8329_7200.t17 NB.t47 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X64 a_1400_7200# a_1469_8349# OUTP.t22 VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X65 OUTP.t58 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X66 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X67 a_1400_7200# a_1469_8349# OUTP.t61 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X68 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X69 OUTN.t0 a_8860_1364# a_8329_7200.t1 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X70 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X71 OUTN.t4 PC.t23 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X72 OUTP.t21 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X73 OUTP.t26 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X74 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X75 OUTP.t4 PC.t15 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X76 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X77 VSS NB.t20 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X78 a_8329_7200.t1 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X79 OUTP.t12 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X80 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X81 a_1400_7200# a_1469_8349# OUTP.t43 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X82 a_13760_1364# OUTN.t10 VSS ppolyf_u_1k r_width=1u r_length=2u
+X83 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X84 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X85 a_8329_7200.t4 a_1400_7200# VSS ppolyf_u_1k r_width=1u r_length=2u
+X86 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X87 a_1400_7200# a_1469_8349# OUTP.t17 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X88 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X89 VSS NB.t94 a_8329_7200.t9 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X90 OUTP.t54 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X91 a_1400_7200# a_1469_8349# OUTP.t32 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X92 OUTN.t0 a_8860_1364# a_8329_7200.t1 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X93 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X94 VSS NB.t2 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X95 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X96 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X97 a_8329_7200.t14 NB.t65 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X98 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X99 a_1400_7200# NB.t15 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X100 OUTP.t13 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X101 OUTP.t50 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X102 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X103 a_8329_7200.t9 NB.t87 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X104 a_1400_7200# a_1469_8349# OUTP.t11 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X105 VDD a_13760_1364# VSS ppolyf_u_1k r_width=1u r_length=2u
+X106 VDD PC.t28 OUTP.t0 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X107 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X108 a_8329_7200.t18 GB a_18800_1886# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X109 a_8329_7200.t1 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X110 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X111 a_6760_3486# a_7600_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X112 a_1400_7200# NB.t45 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X113 a_1400_7200# a_1469_8349# OUTP.t60 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X114 a_1400_7200# a_1469_8349# OUTP.t18 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X115 a_1400_7200# NB.t89 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X116 OUTP.t25 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X117 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X118 a_10540_3186# VDD VSS ppolyf_u_1k r_width=1u r_length=8.5u
+X119 VDD PC.t14 OUTP.t4 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X120 OUTN.t0 a_8860_1364# a_8329_7200.t1 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X121 a_1400_7200# a_1469_8349# OUTP.t28 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X122 a_1400_7200# a_1469_8349# OUTP.t9 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X123 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X124 OUTP.t24 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X125 a_12500_3153# a_12920_1364# VSS ppolyf_u_1k r_width=1u r_length=8.335u
+X126 a_8329_7200.t10 NB.t81 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X127 a_1400_7200# a_1469_8349# OUTP.t41 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X128 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X129 OUTP.t15 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X130 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X131 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X132 a_3400_3486# a_4240_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X133 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X134 OUTP.t22 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X135 OUTP.t53 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X136 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X137 a_6760_3486# a_5920_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X138 a_1400_7200# a_1469_8349# OUTP.t56 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X139 OUTP.t35 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X140 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X141 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X142 VSS NB.t92 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X143 a_1400_7200# a_1469_8349# OUTP.t10 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X144 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X145 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X146 OUTP.t52 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X147 a_1400_7200# a_1469_8349# OUTP.t30 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X148 a_1400_7200# a_1469_8349# OUTP.t20 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X149 VSS NB.t0 a_8329_7200.t17 VSS nfet_03v3 ad=4.45p pd=20.89u as=2.65p ps=10.53u w=10u l=2u
+X150 OUTP.t6 PC.t7 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X151 a_1400_7200# NB.t63 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X152 OUTP.t9 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X153 VDD PC.t2 OUTP.t7 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X154 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X155 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X156 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X157 OUTP.t16 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X158 a_1400_7200# NB.t85 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X159 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X160 a_18800_1886# a_1400_7200# VSS ppolyf_u_1k r_width=1u r_length=2u
+X161 OUTP.t5 PC.t11 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X162 OUTN.t5 PC.t19 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X163 a_1400_7200# a_1469_8349# OUTP.t37 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X164 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X165 VSS NB.t74 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X166 VSS NB.t110 a_8329_7200.t8 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X167 OUTP.t63 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X168 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X169 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X170 a_1400_7200# a_1469_8349# OUTP.t58 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X171 VSS NB.t106 a_8329_7200.t8 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X172 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X173 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X174 a_1400_7200# a_1469_8349# OUTP.t21 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X175 OUTP.t31 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X176 a_1400_7200# a_1469_8349# OUTP.t26 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X177 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X178 a_1400_7200# a_1469_8349# OUTP.t12 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X179 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X180 a_1400_7200# NB.t67 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X181 OUTP.t44 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X182 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X183 a_1400_7200# a_1469_8349# OUTP.t47 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X184 OUTP.t11 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X185 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X186 a_8329_7200.t13 NB.t69 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X187 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X188 a_1400_7200# a_1400_7200# VSS ppolyf_u_1k r_width=1u r_length=2u
+X189 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X190 OUTP.t18 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X191 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X192 VSS NB.t38 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X193 OUTP.t59 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X194 a_9700_3186# a_10120_1364# VSS ppolyf_u_1k r_width=1u r_length=8.5u
+X195 VSS NB.t90 a_8329_7200.t9 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X196 a_1400_7200# a_1469_8349# OUTP.t54 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X197 OUTP.t33 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X198 a_8329_7200.t6 GA a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=0 ps=0 w=5u l=0.28u
+X199 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X200 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X201 a_8329_7200.t17 NB.t9 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X202 a_1400_7200# a_1469_8349# OUTP.t36 VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X203 a_1400_7200# a_1469_8349# OUTP.t13 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X204 VDD PC.t16 OUTP.t3 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X205 a_8329_7200.t15 NB.t61 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X206 a_13760_1364# OUTN.t1 VSS ppolyf_u_1k r_width=1u r_length=2u
+X207 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X208 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X209 a_8329_7200.t17 NB.t31 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X210 a_1400_7200# NB.t83 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X211 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X212 OUTP.t40 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X213 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X214 OUTP.t19 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X215 VSS NB.t72 a_8329_7200.t12 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X216 VSS NB.t108 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X217 a_1400_7200# NB.t33 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X218 a_8440_3486# a_7600_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X219 a_18800_1886# GB a_8329_7200.t18 VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X220 OUTP.t61 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X221 a_18800_1886# GB a_8329_7200.t18 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X222 a_1400_7200# a_1469_8349# OUTP.t64 VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X223 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X224 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X225 OUTP.t10 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X226 OUTP.t29 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X227 a_8329_7200.t17 NB.t25 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X228 VDD a_13760_1364# VSS ppolyf_u_1k r_width=1u r_length=2u
+X229 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X230 a_1400_7200# a_1469_8349# OUTP.t46 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X231 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X232 OUTP.t7 PC.t3 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X233 VSS NB.t86 a_8329_7200.t9 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X234 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X235 a_5080_3486# a_4240_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X236 OUTP.t14 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X237 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X238 a_8329_7200.t8 NB.t111 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=4.45p ps=20.89u w=10u l=2u
+X239 VSS NB.t36 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X240 VDD PC.t20 OUTP.t2 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X241 VSS NB.t88 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X242 a_8329_7200.t8 NB.t99 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X243 OUTP.t57 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X244 a_1400_7200# a_1469_8349# OUTP.t35 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X245 VDD PC.t12 OUTN.t6 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X246 a_1400_7200# NB.t7 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X247 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X248 a_1300_3486# a_1300_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X249 a_1400_7200# a_1469_8349# OUTP.t16 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X250 a_2980_3486# a_3820_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X251 a_1400_7200# NB.t29 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X252 OUTP.t39 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X253 a_1400_7200# a_1469_8349# OUTP.t42 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X254 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X255 VSS NB.t18 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X256 VSS NB.t54 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X257 VSS NB.t70 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X258 OUTP.t38 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X259 VSS NB.t50 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X260 a_1400_7200# a_1469_8349# OUTP.t63 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X261 OUTP.t28 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X262 a_1400_7200# a_1469_8349# OUTP.t31 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X263 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X264 VDD PC.t8 OUTN.t7 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X265 a_1400_7200# NB.t11 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X266 VDD PC.t0 OUTN.t9 VDD pfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=1.5u
+X267 a_18800_1886# a_1400_7200# VSS ppolyf_u_1k r_width=1u r_length=2u
+X268 OUTP.t49 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X269 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X270 INN a_1469_8349# cap_mim_2f0_m4m5_noshield c_width=50u c_length=50u
+X271 a_2980_3486# a_2140_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X272 OUTP.t1 PC.t25 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X273 a_8329_7200.t17 NB.t13 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X274 a_1400_7200# a_1469_8349# OUTP.t44 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X275 OUTP.t3 PC.t17 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X276 OUTP.t56 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X277 VSS NB.t34 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X278 a_1400_7200# a_1469_8349# OUTP.t59 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X279 a_1400_7200# NB.t97 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X280 a_8329_7200.t18 GB a_18800_1886# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X281 a_8329_7200.t6 GA a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=0 ps=0 w=5u l=0.28u
+X282 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X283 a_8329_7200.t17 NB.t5 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X284 OUTP.t23 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X285 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X286 VDD OUTP.t8 VSS ppolyf_u_1k r_width=1u r_length=2u
+X287 VSS NB.t66 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X288 a_1400_7200# a_1400_7200# VSS ppolyf_u_1k r_width=1u r_length=2u
+X289 a_1400_7200# NB.t27 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X290 OUTP.t45 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X291 VSS NB.t16 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X292 VSS NB.t52 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X293 a_1400_7200# a_1469_8349# OUTP.t40 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X294 VSS NB.t68 a_8329_7200.t13 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X295 a_1400_7200# NB.t79 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X296 a_8440_3486# a_1469_8349# VSS ppolyf_u_1k r_width=1u r_length=10u
+X297 OUTP.t51 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X298 OUTP.t34 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X299 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X300 VDD PC.t30 OUTN.t2 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X301 a_4660_3486# a_5500_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X302 VDD PC.t24 OUTP.t1 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X303 OUTP.t47 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X304 VSS NB.t30 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X305 a_8329_7200.t7 GA a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=0 ps=0 w=5u l=0.28u
+X306 a_1400_7200# a_1469_8349# OUTP.t50 VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X307 a_8329_7200.t17 NB.t55 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=4.45p ps=20.89u w=10u l=2u
+X308 VSS NB.t82 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X309 a_8329_7200.t18 GB a_18800_1886# VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X310 VSS NB.t32 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X311 a_8329_7200.t17 NB.t43 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X312 OUTP.t62 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X313 a_8329_7200.t9 NB.t95 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X314 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X315 VSS NB.t104 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X316 a_1400_7200# a_1469_8349# OUTP.t25 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X317 a_1300_3486# a_2140_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X318 a_1400_7200# a_1469_8349# OUTP.t24 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X319 a_4660_3486# a_3820_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X320 VSS NB.t64 a_8329_7200.t14 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X321 VSS NB.t14 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X322 OUTP.t43 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X323 a_8329_7200.t11 NB.t77 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X324 a_1400_7200# a_1469_8349# OUTP.t53 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X325 OUTP.t2 PC.t21 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X326 OUTP.t0 PC.t29 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X327 VSS NB.t98 a_8329_7200.t8 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X328 a_1300_1364# VSS cap_mim_2f0_m4m5_noshield c_width=30u c_length=30u
+X329 OUTN.t6 PC.t13 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X330 OUTP.t32 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X331 a_1400_7200# a_1469_8349# OUTP.t52 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X332 a_8329_7200.t4 a_1400_7200# VSS ppolyf_u_1k r_width=1u r_length=2u
+X333 a_1400_7200# a_1469_8349# OUTP.t49 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X334 a_1400_7200# NB.t59 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X335 VSS NB.t80 a_8329_7200.t10 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X336 a_1400_7200# NB.t41 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X337 a_1400_7200# NB.t93 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X338 OUTP.t60 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X339 a_18800_1886# GB a_8329_7200.t18 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X340 VSS NB.t102 a_8329_7200.t8 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X341 a_8329_7200.t5 GA a_8329_7200.t0 VSS nfet_03v3 ad=2.225p pd=10.89u as=0 ps=0 w=5u l=0.28u
+X342 VSS NB.t10 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X343 OUTN.t9 PC.t1 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X344 OUTP.t27 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X345 OUTP.t65 OUTP.t66 VSS ppolyf_u_1k r_width=1u r_length=2u
+X346 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X347 a_9700_3186# a_1300_1364# VSS ppolyf_u_1k r_width=1u r_length=8.5u
+X348 OUTP.t42 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X349 VDD PC.t26 OUTN.t3 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X350 VSS NB.t62 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X351 a_1400_7200# a_1469_8349# OUTP.t45 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X352 VSS NB.t12 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X353 a_1400_7200# NB.t23 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X354 a_10540_3186# a_10120_1364# VSS ppolyf_u_1k r_width=1u r_length=8.5u
+X355 VDD PC.t18 OUTN.t5 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X356 a_1400_7200# NB.t75 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X357 a_12500_3153# VSS VSS ppolyf_u_1k r_width=1u r_length=8.335u
+X358 VSS NB.t84 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X359 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X360 VSS NB.t96 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X361 a_1400_7200# NB.t109 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X362 a_1400_7200# a_1469_8349# OUTP.t34 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X363 OUTP.t55 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X364 a_1400_7200# NB.t105 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X365 a_8329_7200.t1 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X366 a_6340_3486# a_5500_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X367 a_8329_7200.t16 NB.t57 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X368 a_8020_3486# a_8860_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X369 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X370 VSS NB.t26 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X371 OUTP.t37 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=0.28u
+X372 OUTN.t0 a_8860_1364# a_8329_7200.t1 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X373 VSS NB.t78 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X374 a_8329_7200.t17 NB.t39 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X375 a_1400_7200# a_1469_8349# OUTP.t62 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X376 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X377 a_8329_7200.t9 NB.t91 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X378 OUTN.t8 PC.t5 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X379 VSS NB.t48 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X380 VSS NB.t100 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X381 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X382 OUTN.t2 PC.t31 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=2.225p ps=10.89u w=5u l=1.5u
+X383 a_1400_7200# a_1469_8349# OUTP.t29 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X384 a_8329_7200.t3 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=2.225p pd=10.89u as=1.325p ps=5.53u w=5u l=0.28u
+X385 VDD PC.t22 OUTN.t4 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X386 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X387 VSS NB.t8 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X388 OUTP.t48 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X389 VSS NB.t60 a_8329_7200.t15 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X390 a_8329_7200.t17 NB.t21 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X391 OUTN.t0 a_8860_1364# a_8329_7200.t1 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X392 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X393 a_8329_7200.t12 NB.t73 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X394 VSS NB.t42 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X395 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X396 a_1720_3486# a_1300_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X397 a_8329_7200.t8 NB.t107 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X398 a_1400_7200# a_1469_8349# OUTP.t57 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X399 a_8329_7200.t8 NB.t103 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X400 OUTP.t36 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X401 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X402 a_1400_7200# NB.t3 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X403 a_8329_7200.t1 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X404 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X405 a_1400_7200# a_1469_8349# OUTP.t39 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X406 VSS NB.t24 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X407 VSS NB.t76 a_8329_7200.t11 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X408 a_1400_7200# NB.t37 VSS VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X409 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X410 VDD PC.t4 OUTN.t8 VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X411 a_1400_7200# a_1469_8349# OUTP.t38 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X412 OUTP.t67 OUTP.t68 VSS ppolyf_u_1k r_width=1u r_length=2u
+X413 OUTN.t3 PC.t27 VDD VDD pfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=1.5u
+X414 a_8329_7200.t0 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X415 VSS NB.t46 a_8329_7200.t17 VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+X416 a_8329_7200.t18 GB a_18800_1886# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X417 OUTP.t64 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X418 OUTP.t17 a_1469_8349# a_1400_7200# VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X419 a_8020_3486# a_7180_1364# VSS ppolyf_u_1k r_width=1u r_length=10u
+X420 a_1400_7200# a_1469_8349# OUTP.t27 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X421 a_8329_7200.t1 a_8860_1364# OUTN.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X422 OUTN.t0 a_8860_1364# a_8329_7200.t0 VSS nfet_03v3 ad=1.325p pd=5.53u as=1.325p ps=5.53u w=5u l=0.28u
+X423 VSS NB.t6 a_1400_7200# VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=2u
+C0 OUTP a_1469_8349# 8.1298f
+C1 GB NB 0.33814f
+C2 INN GA 0.04457f
+C3 a_1284_7140# a_1400_7200# 0.0514f
+C4 a_1300_1364# a_10540_3186# 0.07007f
+C5 a_1300_1364# OUTP 0.15102f
+C6 GA a_1400_7200# 0.56301f
+C7 OUTN a_20780_1120# 0.01769f
+C8 a_8860_1364# INN 0.63608f
+C9 a_8860_1364# a_1400_7200# 0.22835f
+C10 a_1300_1364# a_5500_1364# 0.01858f
+C11 GA OUTN 0.16921f
+C12 OUTP VDD 11.0573f
+C13 a_8860_1364# OUTN 9.44324f
+C14 a_6068_8511# a_1400_7200# 0.05388f
+C15 a_6068_9911# a_1469_8349# 0.01362f
+C16 GB a_1469_8349# 2.3202f
+C17 INP GB 0.43386f
+C18 INN PC 0.04331f
+C19 PC a_18800_1886# 0.13019f
+C20 a_36308_7140# a_36308_9491# 0.01004f
+C21 a_1300_1364# GB 0.26586f
+C22 PC a_1400_7200# 0.28216f
+C23 a_6760_3486# a_6340_3486# 0.1684f
+C24 a_5500_1364# a_4240_1364# 0.01209f
+C25 a_3820_1364# a_1300_1364# 0.01858f
+C26 a_34264_1120# a_18800_1886# 0.01594f
+C27 OUTN a_35188_17331# 0.01f
+C28 a_7600_1364# a_7180_1364# 0.1684f
+C29 GB VDD 0.45065f
+C30 PC OUTN 3.80331f
+C31 NB GA 1.64675f
+C32 a_37408_1120# a_18800_1886# 0.0514f
+C33 a_1300_1364# a_9700_3186# 0.07192f
+C34 a_8860_1364# NB 0.87243f
+C35 a_1300_1364# a_7600_1364# 0.04705f
+C36 a_13760_1364# VDD 0.66121f
+C37 a_1300_1364# a_2140_1364# 0.03212f
+C38 a_1400_7200# a_7380_9491# 0.06876f
+C39 a_7380_7140# a_1469_8349# 0.03073f
+C40 INN a_1400_7200# 0.92188f
+C41 a_3820_1364# a_4240_1364# 0.1684f
+C42 a_1400_7200# a_18800_1886# 0.57501f
+C43 a_3820_1364# a_2560_1364# 0.01209f
+C44 GA a_1469_8349# 0.08048f
+C45 INP GA 0.0445f
+C46 PC NB 1.91314f
+C47 GB OUTP 0.16869f
+C48 OUTN a_18800_1886# 0.58062f
+C49 a_1300_1364# a_10120_1364# 0.01481f
+C50 a_1300_1364# GA 0.04427f
+C51 a_8440_3486# a_1469_8349# 0.05138f
+C52 OUTN a_1400_7200# 1.51985f
+C53 VDD a_20780_1120# 1.88915f
+C54 a_8860_1364# a_1469_8349# 1.31613f
+C55 a_8860_1364# INP 5.75526f
+C56 a_1284_9911# a_1400_7200# 0.0514f
+C57 a_13760_1364# OUTP 0.08936f
+C58 a_1300_1364# a_8860_1364# 0.40969f
+C59 a_2560_1364# a_2140_1364# 0.1684f
+C60 a_10540_3186# a_9700_3186# 0.01686f
+C61 a_10120_1364# VDD 0.01217f
+C62 GA VDD 0.23364f
+C63 a_6068_8511# a_1469_8349# 0.01507f
+C64 a_1400_7200# a_6068_7140# 0.05816f
+C65 a_13760_1364# a_12920_1364# 0.02687f
+C66 a_8860_1364# VDD 0.50329f
+C67 a_1400_7200# a_1284_11311# 0.0514f
+C68 PC a_1469_8349# 0.04331f
+C69 NB a_7380_9491# 0.05402f
+C70 a_5080_3486# a_4660_3486# 0.1684f
+C71 a_8440_3486# a_8020_3486# 0.1684f
+C72 INP PC 1.10942f
+C73 INN NB 0.47391f
+C74 a_8860_1364# a_8020_3486# 0.01185f
+C75 a_1300_1364# PC 0.03871f
+C76 NB a_1400_7200# 26.4138f
+C77 a_35864_1120# a_18800_1886# 0.05846f
+C78 a_7180_1364# a_5920_1364# 0.01209f
+C79 a_1300_1364# a_5920_1364# 0.04778f
+C80 PC VDD 33.6125f
+C81 NB OUTN 0.68564f
+C82 OUTP GA 0.37233f
+C83 a_3400_3486# a_4660_3486# 0.01209f
+C84 a_8860_1364# OUTP 0.15102f
+C85 INN a_1469_8349# 5.89404f
+C86 INN INP 0.15559f
+C87 a_1300_1364# a_12500_3153# 0.10227f
+C88 a_1720_3486# a_2980_3486# 0.01209f
+C89 a_34264_1120# VDD 1.88915f
+C90 a_1400_7200# a_1469_8349# 9.27162f
+C91 a_1300_1364# a_1400_7200# 0.44299f
+C92 a_1720_3486# a_1300_3486# 0.1684f
+C93 a_6068_11311# a_1400_7200# 0.05375f
+C94 INN VDD 0.5703f
+C95 GB GA 0.04457f
+C96 PC OUTP 5.11208f
+C97 VDD a_18800_1886# 0.92906f
+C98 VDD a_1400_7200# 1.02646f
+C99 a_5080_3486# OUTP 0.03742f
+C100 a_8860_1364# GB 2.4817f
+C101 OUTN VDD 12.2302f
+C102 GB a_36308_9491# 0.05188f
+C103 a_5920_1364# a_5500_1364# 0.1684f
+C104 NB a_1469_8349# 0.15835f
+C105 INP NB 0.04148f
+C106 INN OUTP 0.30035f
+C107 GB PC 0.05336f
+C108 OUTP a_18800_1886# 0.70911f
+C109 a_1300_1364# NB 0.321f
+C110 a_8860_1364# a_7600_1364# 0.01868f
+C111 OUTP a_1400_7200# 40.9097f
+C112 OUTP a_36308_7140# 0.11724f
+C113 a_8020_3486# a_6760_3486# 0.01209f
+C114 OUTP OUTN 5.5775f
+C115 NB VDD 0.25314f
+C116 a_1300_1364# a_7180_1364# 0.01858f
+C117 a_8860_1364# GA 0.04457f
+C118 INN GB 0.42191f
+C119 a_1300_1364# a_1469_8349# 1.51366f
+C120 GB a_18800_1886# 0.47133f
+C121 a_8860_1364# a_8440_3486# 0.04562f
+C122 a_36424_15960# GA 0.01288f
+C123 a_6068_9911# a_1400_7200# 0.06435f
+C124 a_1284_8511# a_1400_7200# 0.0514f
+C125 a_6068_11311# a_1469_8349# 0.01633f
+C126 GB a_36308_7140# 0.04255f
+C127 GA a_36308_9491# 0.0114f
+C128 VDD a_1469_8349# 0.50329f
+C129 NB OUTP 4.19867f
+C130 INP VDD 0.31883f
+C131 GB OUTN 0.42421f
+C132 PC GA 0.04457f
+C133 a_6340_3486# a_5080_3486# 0.01209f
+C134 a_1300_1364# VDD 0.63619f
+C135 a_8860_1364# PC 0.25214f
+C136 a_13760_1364# OUTN 0.39334f
+C137 OUTN a_35188_18731# 0.0156f
+C138 a_1300_1364# a_4240_1364# 0.04778f
+C139 a_7380_7140# a_7380_9491# 0.01004f
+C140 INN a_7380_7140# 0.02267f
+C141 a_20780_1120# a_18800_1886# 0.01594f
+C142 a_1300_1364# a_2560_1364# 0.04778f
+C143 a_2980_3486# a_3400_3486# 0.1684f
+C144 OUTP a_4660_3486# 0.04779f
+R0 PC PC.n30 92.7207
+R1 PC.n0 PC.t0 28.4785
+R2 PC.n15 PC.t31 28.4785
+R3 PC.n14 PC.n13 16.3119
+R4 PC.n13 PC.n12 16.3119
+R5 PC.n12 PC.n11 16.3119
+R6 PC.n11 PC.n10 16.3119
+R7 PC.n10 PC.n9 16.3119
+R8 PC.n9 PC.n8 16.3119
+R9 PC.n8 PC.n7 16.3119
+R10 PC.n7 PC.n6 16.3119
+R11 PC.n6 PC.n5 16.3119
+R12 PC.n5 PC.n4 16.3119
+R13 PC.n4 PC.n3 16.3119
+R14 PC.n3 PC.n2 16.3119
+R15 PC.n2 PC.n1 16.3119
+R16 PC.n1 PC.n0 16.3119
+R17 PC.n29 PC.n28 16.3119
+R18 PC.n28 PC.n27 16.3119
+R19 PC.n27 PC.n26 16.3119
+R20 PC.n26 PC.n25 16.3119
+R21 PC.n25 PC.n24 16.3119
+R22 PC.n24 PC.n23 16.3119
+R23 PC.n23 PC.n22 16.3119
+R24 PC.n22 PC.n21 16.3119
+R25 PC.n21 PC.n20 16.3119
+R26 PC.n20 PC.n19 16.3119
+R27 PC.n19 PC.n18 16.3119
+R28 PC.n18 PC.n17 16.3119
+R29 PC.n17 PC.n16 16.3119
+R30 PC.n16 PC.n15 16.3119
+R31 PC.n14 PC.t15 12.1672
+R32 PC.n13 PC.t14 12.1672
+R33 PC.n12 PC.t13 12.1672
+R34 PC.n11 PC.t12 12.1672
+R35 PC.n10 PC.t11 12.1672
+R36 PC.n9 PC.t10 12.1672
+R37 PC.n8 PC.t9 12.1672
+R38 PC.n7 PC.t8 12.1672
+R39 PC.n6 PC.t7 12.1672
+R40 PC.n5 PC.t6 12.1672
+R41 PC.n4 PC.t5 12.1672
+R42 PC.n3 PC.t4 12.1672
+R43 PC.n2 PC.t3 12.1672
+R44 PC.n1 PC.t2 12.1672
+R45 PC.n0 PC.t1 12.1672
+R46 PC.n29 PC.t16 12.1672
+R47 PC.n28 PC.t17 12.1672
+R48 PC.n27 PC.t18 12.1672
+R49 PC.n26 PC.t19 12.1672
+R50 PC.n25 PC.t20 12.1672
+R51 PC.n24 PC.t21 12.1672
+R52 PC.n23 PC.t22 12.1672
+R53 PC.n22 PC.t23 12.1672
+R54 PC.n21 PC.t24 12.1672
+R55 PC.n20 PC.t25 12.1672
+R56 PC.n19 PC.t26 12.1672
+R57 PC.n18 PC.t27 12.1672
+R58 PC.n17 PC.t28 12.1672
+R59 PC.n16 PC.t29 12.1672
+R60 PC.n15 PC.t30 12.1672
+R61 PC.n30 PC.n14 8.15619
+R62 PC.n30 PC.n29 8.15619
+R63 NB NB.n110 40.0265
+R64 NB.n0 NB.t0 38.4775
+R65 NB.n27 NB.t55 38.4775
+R66 NB.n55 NB.t56 37.0675
+R67 NB.n82 NB.t111 37.0675
+R68 NB.n110 NB.n54 24.7445
+R69 NB.n110 NB.n109 21.1985
+R70 NB.n26 NB.n25 20.2275
+R71 NB.n25 NB.n24 20.2275
+R72 NB.n24 NB.n23 20.2275
+R73 NB.n23 NB.n22 20.2275
+R74 NB.n22 NB.n21 20.2275
+R75 NB.n21 NB.n20 20.2275
+R76 NB.n20 NB.n19 20.2275
+R77 NB.n19 NB.n18 20.2275
+R78 NB.n18 NB.n17 20.2275
+R79 NB.n17 NB.n16 20.2275
+R80 NB.n16 NB.n15 20.2275
+R81 NB.n15 NB.n14 20.2275
+R82 NB.n14 NB.n13 20.2275
+R83 NB.n13 NB.n12 20.2275
+R84 NB.n12 NB.n11 20.2275
+R85 NB.n11 NB.n10 20.2275
+R86 NB.n10 NB.n9 20.2275
+R87 NB.n9 NB.n8 20.2275
+R88 NB.n8 NB.n7 20.2275
+R89 NB.n7 NB.n6 20.2275
+R90 NB.n6 NB.n5 20.2275
+R91 NB.n5 NB.n4 20.2275
+R92 NB.n4 NB.n3 20.2275
+R93 NB.n3 NB.n2 20.2275
+R94 NB.n2 NB.n1 20.2275
+R95 NB.n1 NB.n0 20.2275
+R96 NB.n53 NB.n52 20.2275
+R97 NB.n52 NB.n51 20.2275
+R98 NB.n51 NB.n50 20.2275
+R99 NB.n50 NB.n49 20.2275
+R100 NB.n49 NB.n48 20.2275
+R101 NB.n48 NB.n47 20.2275
+R102 NB.n47 NB.n46 20.2275
+R103 NB.n46 NB.n45 20.2275
+R104 NB.n45 NB.n44 20.2275
+R105 NB.n44 NB.n43 20.2275
+R106 NB.n43 NB.n42 20.2275
+R107 NB.n42 NB.n41 20.2275
+R108 NB.n41 NB.n40 20.2275
+R109 NB.n40 NB.n39 20.2275
+R110 NB.n39 NB.n38 20.2275
+R111 NB.n38 NB.n37 20.2275
+R112 NB.n37 NB.n36 20.2275
+R113 NB.n36 NB.n35 20.2275
+R114 NB.n35 NB.n34 20.2275
+R115 NB.n34 NB.n33 20.2275
+R116 NB.n33 NB.n32 20.2275
+R117 NB.n32 NB.n31 20.2275
+R118 NB.n31 NB.n30 20.2275
+R119 NB.n30 NB.n29 20.2275
+R120 NB.n29 NB.n28 20.2275
+R121 NB.n28 NB.n27 20.2275
+R122 NB.n81 NB.n80 18.8175
+R123 NB.n80 NB.n79 18.8175
+R124 NB.n79 NB.n78 18.8175
+R125 NB.n78 NB.n77 18.8175
+R126 NB.n77 NB.n76 18.8175
+R127 NB.n76 NB.n75 18.8175
+R128 NB.n75 NB.n74 18.8175
+R129 NB.n74 NB.n73 18.8175
+R130 NB.n73 NB.n72 18.8175
+R131 NB.n72 NB.n71 18.8175
+R132 NB.n71 NB.n70 18.8175
+R133 NB.n70 NB.n69 18.8175
+R134 NB.n69 NB.n68 18.8175
+R135 NB.n68 NB.n67 18.8175
+R136 NB.n67 NB.n66 18.8175
+R137 NB.n66 NB.n65 18.8175
+R138 NB.n65 NB.n64 18.8175
+R139 NB.n64 NB.n63 18.8175
+R140 NB.n63 NB.n62 18.8175
+R141 NB.n62 NB.n61 18.8175
+R142 NB.n61 NB.n60 18.8175
+R143 NB.n60 NB.n59 18.8175
+R144 NB.n59 NB.n58 18.8175
+R145 NB.n58 NB.n57 18.8175
+R146 NB.n57 NB.n56 18.8175
+R147 NB.n56 NB.n55 18.8175
+R148 NB.n108 NB.n107 18.8175
+R149 NB.n107 NB.n106 18.8175
+R150 NB.n106 NB.n105 18.8175
+R151 NB.n105 NB.n104 18.8175
+R152 NB.n104 NB.n103 18.8175
+R153 NB.n103 NB.n102 18.8175
+R154 NB.n102 NB.n101 18.8175
+R155 NB.n101 NB.n100 18.8175
+R156 NB.n100 NB.n99 18.8175
+R157 NB.n99 NB.n98 18.8175
+R158 NB.n98 NB.n97 18.8175
+R159 NB.n97 NB.n96 18.8175
+R160 NB.n96 NB.n95 18.8175
+R161 NB.n95 NB.n94 18.8175
+R162 NB.n94 NB.n93 18.8175
+R163 NB.n93 NB.n92 18.8175
+R164 NB.n92 NB.n91 18.8175
+R165 NB.n91 NB.n90 18.8175
+R166 NB.n90 NB.n89 18.8175
+R167 NB.n89 NB.n88 18.8175
+R168 NB.n88 NB.n87 18.8175
+R169 NB.n87 NB.n86 18.8175
+R170 NB.n86 NB.n85 18.8175
+R171 NB.n85 NB.n84 18.8175
+R172 NB.n84 NB.n83 18.8175
+R173 NB.n83 NB.n82 18.8175
+R174 NB.n26 NB.t27 18.2505
+R175 NB.n25 NB.t26 18.2505
+R176 NB.n24 NB.t25 18.2505
+R177 NB.n23 NB.t24 18.2505
+R178 NB.n22 NB.t23 18.2505
+R179 NB.n21 NB.t22 18.2505
+R180 NB.n20 NB.t21 18.2505
+R181 NB.n19 NB.t20 18.2505
+R182 NB.n18 NB.t19 18.2505
+R183 NB.n17 NB.t18 18.2505
+R184 NB.n16 NB.t17 18.2505
+R185 NB.n15 NB.t16 18.2505
+R186 NB.n14 NB.t15 18.2505
+R187 NB.n13 NB.t14 18.2505
+R188 NB.n12 NB.t13 18.2505
+R189 NB.n11 NB.t12 18.2505
+R190 NB.n10 NB.t11 18.2505
+R191 NB.n9 NB.t10 18.2505
+R192 NB.n8 NB.t9 18.2505
+R193 NB.n7 NB.t8 18.2505
+R194 NB.n6 NB.t7 18.2505
+R195 NB.n5 NB.t6 18.2505
+R196 NB.n4 NB.t5 18.2505
+R197 NB.n3 NB.t4 18.2505
+R198 NB.n2 NB.t3 18.2505
+R199 NB.n1 NB.t2 18.2505
+R200 NB.n0 NB.t1 18.2505
+R201 NB.n53 NB.t28 18.2505
+R202 NB.n52 NB.t29 18.2505
+R203 NB.n51 NB.t30 18.2505
+R204 NB.n50 NB.t31 18.2505
+R205 NB.n49 NB.t32 18.2505
+R206 NB.n48 NB.t33 18.2505
+R207 NB.n47 NB.t34 18.2505
+R208 NB.n46 NB.t35 18.2505
+R209 NB.n45 NB.t36 18.2505
+R210 NB.n44 NB.t37 18.2505
+R211 NB.n43 NB.t38 18.2505
+R212 NB.n42 NB.t39 18.2505
+R213 NB.n41 NB.t40 18.2505
+R214 NB.n40 NB.t41 18.2505
+R215 NB.n39 NB.t42 18.2505
+R216 NB.n38 NB.t43 18.2505
+R217 NB.n37 NB.t44 18.2505
+R218 NB.n36 NB.t45 18.2505
+R219 NB.n35 NB.t46 18.2505
+R220 NB.n34 NB.t47 18.2505
+R221 NB.n33 NB.t48 18.2505
+R222 NB.n32 NB.t49 18.2505
+R223 NB.n31 NB.t50 18.2505
+R224 NB.n30 NB.t51 18.2505
+R225 NB.n29 NB.t52 18.2505
+R226 NB.n28 NB.t53 18.2505
+R227 NB.n27 NB.t54 18.2505
+R228 NB.n81 NB.t83 18.2505
+R229 NB.n80 NB.t82 18.2505
+R230 NB.n79 NB.t81 18.2505
+R231 NB.n78 NB.t80 18.2505
+R232 NB.n77 NB.t79 18.2505
+R233 NB.n76 NB.t78 18.2505
+R234 NB.n75 NB.t77 18.2505
+R235 NB.n74 NB.t76 18.2505
+R236 NB.n73 NB.t75 18.2505
+R237 NB.n72 NB.t74 18.2505
+R238 NB.n71 NB.t73 18.2505
+R239 NB.n70 NB.t72 18.2505
+R240 NB.n69 NB.t71 18.2505
+R241 NB.n68 NB.t70 18.2505
+R242 NB.n67 NB.t69 18.2505
+R243 NB.n66 NB.t68 18.2505
+R244 NB.n65 NB.t67 18.2505
+R245 NB.n64 NB.t66 18.2505
+R246 NB.n63 NB.t65 18.2505
+R247 NB.n62 NB.t64 18.2505
+R248 NB.n61 NB.t63 18.2505
+R249 NB.n60 NB.t62 18.2505
+R250 NB.n59 NB.t61 18.2505
+R251 NB.n58 NB.t60 18.2505
+R252 NB.n57 NB.t59 18.2505
+R253 NB.n56 NB.t58 18.2505
+R254 NB.n55 NB.t57 18.2505
+R255 NB.n108 NB.t84 18.2505
+R256 NB.n107 NB.t85 18.2505
+R257 NB.n106 NB.t86 18.2505
+R258 NB.n105 NB.t87 18.2505
+R259 NB.n104 NB.t88 18.2505
+R260 NB.n103 NB.t89 18.2505
+R261 NB.n102 NB.t90 18.2505
+R262 NB.n101 NB.t91 18.2505
+R263 NB.n100 NB.t92 18.2505
+R264 NB.n99 NB.t93 18.2505
+R265 NB.n98 NB.t94 18.2505
+R266 NB.n97 NB.t95 18.2505
+R267 NB.n96 NB.t96 18.2505
+R268 NB.n95 NB.t97 18.2505
+R269 NB.n94 NB.t98 18.2505
+R270 NB.n93 NB.t99 18.2505
+R271 NB.n92 NB.t100 18.2505
+R272 NB.n91 NB.t101 18.2505
+R273 NB.n90 NB.t102 18.2505
+R274 NB.n89 NB.t103 18.2505
+R275 NB.n88 NB.t104 18.2505
+R276 NB.n87 NB.t105 18.2505
+R277 NB.n86 NB.t106 18.2505
+R278 NB.n85 NB.t107 18.2505
+R279 NB.n84 NB.t108 18.2505
+R280 NB.n83 NB.t109 18.2505
+R281 NB.n82 NB.t110 18.2505
+R282 NB.n54 NB.n26 10.114
+R283 NB.n54 NB.n53 10.114
+R284 NB.n109 NB.n81 9.40902
+R285 NB.n109 NB.n108 9.40902
+R286 OUTP OUTP.n13 15.3682
+R287 OUTP.n11 OUTP.t8 13.0001
+R288 OUTP.n12 OUTP.t66 11.3571
+R289 OUTP.n11 OUTP.t69 10.6313
+R290 OUTP.n6 OUTP.t68 10.5667
+R291 OUTP.n6 OUTP.t65 9.51262
+R292 OUTP.n6 OUTP.t67 9.48177
+R293 OUTP.n6 OUTP.n4 5.05026
+R294 OUTP.n1 OUTP.t0 3.88433
+R295 OUTP.n0 OUTP.t7 3.88433
+R296 OUTP.n8 OUTP.t37 3.25483
+R297 OUTP.n3 OUTP.t50 3.25483
+R298 OUTP.n2 OUTP.t23 3.25483
+R299 OUTP.n4 OUTP.t36 3.25483
+R300 OUTP.n7 OUTP.t9 3.25483
+R301 OUTP.n10 OUTP.t22 3.25483
+R302 OUTP.n1 OUTP.t1 3.23183
+R303 OUTP.n1 OUTP.t2 3.23183
+R304 OUTP.n1 OUTP.t3 3.23183
+R305 OUTP.n1 OUTP.t4 3.23183
+R306 OUTP.n0 OUTP.t5 3.23183
+R307 OUTP.n0 OUTP.t6 3.23183
+R308 OUTP.n9 OUTP.t51 3.19809
+R309 OUTP.n5 OUTP.t64 3.19809
+R310 OUTP.n8 OUTP.t38 3.12465
+R311 OUTP.n8 OUTP.t39 3.12465
+R312 OUTP.n8 OUTP.t40 3.12465
+R313 OUTP.n8 OUTP.t41 3.12465
+R314 OUTP.n8 OUTP.t42 3.12465
+R315 OUTP.n8 OUTP.t43 3.12465
+R316 OUTP.n8 OUTP.t44 3.12465
+R317 OUTP.n3 OUTP.t45 3.12465
+R318 OUTP.n3 OUTP.t46 3.12465
+R319 OUTP.n3 OUTP.t47 3.12465
+R320 OUTP.n3 OUTP.t48 3.12465
+R321 OUTP.n3 OUTP.t49 3.12465
+R322 OUTP.n2 OUTP.t24 3.12465
+R323 OUTP.n2 OUTP.t25 3.12465
+R324 OUTP.n2 OUTP.t26 3.12465
+R325 OUTP.n2 OUTP.t27 3.12465
+R326 OUTP.n2 OUTP.t28 3.12465
+R327 OUTP.n2 OUTP.t29 3.12465
+R328 OUTP.n2 OUTP.t30 3.12465
+R329 OUTP.n4 OUTP.t31 3.12465
+R330 OUTP.n4 OUTP.t32 3.12465
+R331 OUTP.n4 OUTP.t33 3.12465
+R332 OUTP.n4 OUTP.t34 3.12465
+R333 OUTP.n4 OUTP.t35 3.12465
+R334 OUTP.n7 OUTP.t10 3.12465
+R335 OUTP.n7 OUTP.t11 3.12465
+R336 OUTP.n7 OUTP.t12 3.12465
+R337 OUTP.n7 OUTP.t13 3.12465
+R338 OUTP.n7 OUTP.t14 3.12465
+R339 OUTP.n7 OUTP.t15 3.12465
+R340 OUTP.n7 OUTP.t16 3.12465
+R341 OUTP.n10 OUTP.t17 3.12465
+R342 OUTP.n10 OUTP.t18 3.12465
+R343 OUTP.n10 OUTP.t19 3.12465
+R344 OUTP.n10 OUTP.t20 3.12465
+R345 OUTP.n10 OUTP.t21 3.12465
+R346 OUTP.n9 OUTP.t52 3.06791
+R347 OUTP.n9 OUTP.t53 3.06791
+R348 OUTP.n9 OUTP.t54 3.06791
+R349 OUTP.n9 OUTP.t55 3.06791
+R350 OUTP.n9 OUTP.t56 3.06791
+R351 OUTP.n9 OUTP.t57 3.06791
+R352 OUTP.n9 OUTP.t58 3.06791
+R353 OUTP.n5 OUTP.t59 3.06791
+R354 OUTP.n5 OUTP.t60 3.06791
+R355 OUTP.n5 OUTP.t61 3.06791
+R356 OUTP.n5 OUTP.t62 3.06791
+R357 OUTP.n5 OUTP.t63 3.06791
+R358 OUTP.n13 OUTP.n6 2.46038
+R359 OUTP.n1 OUTP.n0 2.28425
+R360 OUTP.n6 OUTP.n12 1.96272
+R361 OUTP.n13 OUTP.n1 1.50918
+R362 OUTP.n4 OUTP.n3 1.5005
+R363 OUTP.n4 OUTP.n5 1.48321
+R364 OUTP.n12 OUTP.n11 1.4714
+R365 OUTP.n5 OUTP.n9 1.43246
+R366 OUTP.n3 OUTP.n8 1.43246
+R367 OUTP.n4 OUTP.n2 1.43246
+R368 OUTP.n10 OUTP.n7 1.43246
+R369 OUTP.n4 OUTP.n10 1.11685
+R370 OUTN OUTN.t0 12.3223
+R371 OUTN.n4 OUTN.t1 10.0386
+R372 OUTN.n4 OUTN.t10 9.69285
+R373 OUTN.t0 OUTN.n0 7.91765
+R374 OUTN.n3 OUTN.t9 3.423
+R375 OUTN.n0 OUTN.t2 3.04291
+R376 OUTN.n0 OUTN.t3 2.7705
+R377 OUTN.n2 OUTN.t4 2.7705
+R378 OUTN.n2 OUTN.t5 2.7705
+R379 OUTN.n1 OUTN.t6 2.7705
+R380 OUTN.n3 OUTN.t7 2.7705
+R381 OUTN.n3 OUTN.t8 2.7705
+R382 OUTN.n0 OUTN.n4 2.51045
+R383 OUTN.n0 OUTN.n2 1.78309
+R384 OUTN.n2 OUTN.n1 1.63175
+R385 OUTN.n1 OUTN.n3 1.3055
+R386 a_8329_7200.t4 a_8329_7200.n2 63.8525
+R387 a_8329_7200.t3 a_8329_7200.t2 3.53199
+R388 a_8329_7200.n2 a_8329_7200.t5 3.53199
+R389 a_8329_7200.n2 a_8329_7200.t7 3.50789
+R390 a_8329_7200.n1 a_8329_7200.t16 3.42411
+R391 a_8329_7200.n2 a_8329_7200.t6 3.09202
+R392 a_8329_7200.t10 a_8329_7200.t11 2.61089
+R393 a_8329_7200.n0 a_8329_7200.t12 2.61089
+R394 a_8329_7200.n0 a_8329_7200.t13 2.61089
+R395 a_8329_7200.n1 a_8329_7200.t14 2.61089
+R396 a_8329_7200.n1 a_8329_7200.t15 2.61089
+R397 a_8329_7200.t8 a_8329_7200.t9 2.59443
+R398 a_8329_7200.t18 a_8329_7200.t17 2.19875
+R399 a_8329_7200.t17 a_8329_7200.t8 2.19406
+R400 a_8329_7200.t9 a_8329_7200.t10 2.03354
+R401 a_8329_7200.t17 a_8329_7200.t4 1.79642
+R402 a_8329_7200.n0 a_8329_7200.n1 1.62693
+R403 a_8329_7200.t10 a_8329_7200.n0 1.62693
+R404 a_8329_7200.t0 a_8329_7200.t18 1.49262
+R405 a_8329_7200.t1 a_8329_7200.t0 1.12604
+R406 a_8329_7200.t2 a_8329_7200.t1 1.04193
+C145 INN VSS 59.8635f
+C146 INP VSS 55.718f
+C147 GB VSS 21.1744f
+C148 PC VSS 21.67425f
+C149 NB VSS 0.16196p
+C150 OUTP VSS 28.41551f
+C151 GA VSS 13.2933f
+C152 OUTN VSS 21.80083f
+C153 VDD VSS 0.15698p
+C154 a_37408_1120# VSS 0.83216f
+C155 a_35864_1120# VSS 0.83216f
+C156 a_34264_1120# VSS 0.14993f
+C157 a_20780_1120# VSS 0.14993f
+C158 a_18800_1886# VSS 3.3592f ; **FLOATING
+C159 a_13760_1364# VSS 2.28257f ; **FLOATING
+C160 a_12920_1364# VSS 0.70189f ; **FLOATING
+C161 a_12500_3153# VSS 0.74236f ; **FLOATING
+C162 a_10540_3186# VSS 0.68901f ; **FLOATING
+C163 a_10120_1364# VSS 0.69578f ; **FLOATING
+C164 a_9700_3186# VSS 0.68804f ; **FLOATING
+C165 a_8440_3486# VSS 0.87586f ; **FLOATING
+C166 a_8020_3486# VSS 0.85051f ; **FLOATING
+C167 a_7600_1364# VSS 0.85052f ; **FLOATING
+C168 a_7180_1364# VSS 0.85293f ; **FLOATING
+C169 a_6760_3486# VSS 0.85871f ; **FLOATING
+C170 a_6340_3486# VSS 0.85051f ; **FLOATING
+C171 a_5920_1364# VSS 0.8637f ; **FLOATING
+C172 a_5500_1364# VSS 0.85197f ; **FLOATING
+C173 a_5080_3486# VSS 0.85871f ; **FLOATING
+C174 a_4660_3486# VSS 0.85051f ; **FLOATING
+C175 a_4240_1364# VSS 0.86578f ; **FLOATING
+C176 a_3820_1364# VSS 0.851f ; **FLOATING
+C177 a_3400_3486# VSS 0.85871f ; **FLOATING
+C178 a_2980_3486# VSS 0.85051f ; **FLOATING
+C179 a_2560_1364# VSS 0.86484f ; **FLOATING
+C180 a_2140_1364# VSS 0.85048f ; **FLOATING
+C181 a_1720_3486# VSS 0.85871f ; **FLOATING
+C182 a_1300_1364# VSS 38.6872f ; **FLOATING
+C183 a_1300_3486# VSS 0.8665f ; **FLOATING
+C184 a_36308_7140# VSS 4.30174f
+C185 a_7380_7140# VSS 4.30174f
+C186 a_36308_9491# VSS 4.24431f
+C187 a_7380_9491# VSS 4.24431f
+C188 a_6068_7140# VSS 0.82594f
+C189 a_1284_7140# VSS 0.82594f
+C190 a_6068_8511# VSS 0.81049f
+C191 a_1284_8511# VSS 0.81049f
+C192 a_6068_9911# VSS 0.81079f
+C193 a_1284_9911# VSS 0.81079f
+C194 a_6068_11311# VSS 0.81505f
+C195 a_1400_7200# VSS 44.08f ; **FLOATING
+C196 a_1284_11311# VSS 0.81597f
+C197 a_1469_8349# VSS 49.4289f ; **FLOATING
+C198 a_37320_15960# VSS 0.83216f ; **FLOATING
+C199 a_36424_15960# VSS 0.83216f
+C200 a_35188_15960# VSS 0.82356f ; **FLOATING
+C201 a_30404_15960# VSS 0.82355f ; **FLOATING
+C202 a_35188_17331# VSS 0.81049f
+C203 a_30404_17331# VSS 0.81049f ; **FLOATING
+C204 a_35188_18731# VSS 0.81079f
+C205 a_30404_18731# VSS 0.81079f ; **FLOATING
+C206 a_35188_20131# VSS 0.81597f ; **FLOATING
+C207 a_30404_20131# VSS 0.81597f ; **FLOATING
+C208 a_8860_1364# VSS 56.4094f ; **FLOATING
+C209 a_8329_7200.t9 VSS 3.62389f ; **FLOATING
+C210 a_8329_7200.n0 VSS 1.60278f ; **FLOATING
+C211 a_8329_7200.t10 VSS 2.31057f ; **FLOATING
+C212 a_8329_7200.n1 VSS 1.92763f ; **FLOATING
+C213 a_8329_7200.t17 VSS 31.7227f ; **FLOATING
+C214 a_8329_7200.t6 VSS 0.25149f ; **FLOATING
+C215 a_8329_7200.t16 VSS 0.614f ; **FLOATING
+C216 a_8329_7200.t15 VSS 0.5128f ; **FLOATING
+C217 a_8329_7200.t14 VSS 0.5128f ; **FLOATING
+C218 a_8329_7200.t13 VSS 0.5128f ; **FLOATING
+C219 a_8329_7200.t12 VSS 0.5128f ; **FLOATING
+C220 a_8329_7200.t11 VSS 0.5128f ; **FLOATING
+C221 a_8329_7200.t0 VSS 31.9248f ; **FLOATING
+C222 a_8329_7200.t4 VSS 5.65788f ; **FLOATING
+C223 a_8329_7200.n2 VSS 2.09862f ; **FLOATING
+C224 a_8329_7200.t1 VSS 3.04459f ; **FLOATING
+C225 a_8329_7200.t2 VSS 1.90056f ; **FLOATING
+C226 a_8329_7200.t8 VSS 7.21032f ; **FLOATING
+C227 a_8329_7200.t7 VSS 0.20805f ; **FLOATING
+C228 a_8329_7200.t5 VSS 0.20917f ; **FLOATING
+C229 a_8329_7200.t18 VSS 22.3607f ; **FLOATING
+C230 a_8329_7200.t3 VSS 0.20917f ; **FLOATING
+C231 OUTN.n0 VSS 13.2841f ; **FLOATING
+C232 OUTN.n1 VSS 1.05189f ; **FLOATING
+C233 OUTN.n2 VSS 1.89787f ; **FLOATING
+C234 OUTN.n3 VSS 2.05894f ; **FLOATING
+C235 OUTN.t0 VSS 48.1193f ; **FLOATING
+C236 OUTN.t9 VSS 0.42307f ; **FLOATING
+C237 OUTN.t8 VSS 0.33662f ; **FLOATING
+C238 OUTN.t7 VSS 0.33662f ; **FLOATING
+C239 OUTN.t6 VSS 0.33662f ; **FLOATING
+C240 OUTN.t5 VSS 0.33662f ; **FLOATING
+C241 OUTN.t4 VSS 0.33662f ; **FLOATING
+C242 OUTN.t3 VSS 0.33662f ; **FLOATING
+C243 OUTN.t2 VSS 0.35574f ; **FLOATING
+C244 OUTN.t1 VSS 0.10946f ; **FLOATING
+C245 OUTN.t10 VSS 0.09663f ; **FLOATING
+C246 OUTN.n4 VSS 5.35509f ; **FLOATING
+C247 OUTP.n0 VSS 2.01844f ; **FLOATING
+C248 OUTP.n1 VSS 3.29944f ; **FLOATING
+C249 OUTP.n2 VSS 1.42946f ; **FLOATING
+C250 OUTP.n3 VSS 1.05559f ; **FLOATING
+C251 OUTP.n4 VSS 10.5439f ; **FLOATING
+C252 OUTP.n5 VSS 1.0526f ; **FLOATING
+C253 OUTP.n6 VSS 12.7282f ; **FLOATING
+C254 OUTP.n7 VSS 1.42946f ; **FLOATING
+C255 OUTP.n8 VSS 1.42946f ; **FLOATING
+C256 OUTP.n9 VSS 1.4255f ; **FLOATING
+C257 OUTP.n10 VSS 1.27477f ; **FLOATING
+C258 OUTP.t7 VSS 0.39673f ; **FLOATING
+C259 OUTP.t6 VSS 0.32215f ; **FLOATING
+C260 OUTP.t5 VSS 0.32215f ; **FLOATING
+C261 OUTP.t4 VSS 0.32215f ; **FLOATING
+C262 OUTP.t3 VSS 0.32215f ; **FLOATING
+C263 OUTP.t2 VSS 0.32215f ; **FLOATING
+C264 OUTP.t1 VSS 0.32215f ; **FLOATING
+C265 OUTP.t0 VSS 0.39673f ; **FLOATING
+C266 OUTP.t22 VSS 0.3255f ; **FLOATING
+C267 OUTP.t21 VSS 0.32046f ; **FLOATING
+C268 OUTP.t20 VSS 0.32046f ; **FLOATING
+C269 OUTP.t19 VSS 0.32046f ; **FLOATING
+C270 OUTP.t18 VSS 0.32046f ; **FLOATING
+C271 OUTP.t17 VSS 0.32046f ; **FLOATING
+C272 OUTP.t16 VSS 0.32046f ; **FLOATING
+C273 OUTP.t15 VSS 0.32046f ; **FLOATING
+C274 OUTP.t14 VSS 0.32046f ; **FLOATING
+C275 OUTP.t13 VSS 0.32046f ; **FLOATING
+C276 OUTP.t12 VSS 0.32046f ; **FLOATING
+C277 OUTP.t11 VSS 0.32046f ; **FLOATING
+C278 OUTP.t10 VSS 0.32046f ; **FLOATING
+C279 OUTP.t9 VSS 0.3255f ; **FLOATING
+C280 OUTP.t36 VSS 0.3255f ; **FLOATING
+C281 OUTP.t35 VSS 0.32046f ; **FLOATING
+C282 OUTP.t34 VSS 0.32046f ; **FLOATING
+C283 OUTP.t33 VSS 0.32046f ; **FLOATING
+C284 OUTP.t32 VSS 0.32046f ; **FLOATING
+C285 OUTP.t31 VSS 0.32046f ; **FLOATING
+C286 OUTP.t30 VSS 0.32046f ; **FLOATING
+C287 OUTP.t29 VSS 0.32046f ; **FLOATING
+C288 OUTP.t28 VSS 0.32046f ; **FLOATING
+C289 OUTP.t27 VSS 0.32046f ; **FLOATING
+C290 OUTP.t26 VSS 0.32046f ; **FLOATING
+C291 OUTP.t25 VSS 0.32046f ; **FLOATING
+C292 OUTP.t24 VSS 0.32046f ; **FLOATING
+C293 OUTP.t23 VSS 0.3255f ; **FLOATING
+C294 OUTP.t50 VSS 0.3255f ; **FLOATING
+C295 OUTP.t49 VSS 0.32046f ; **FLOATING
+C296 OUTP.t48 VSS 0.32046f ; **FLOATING
+C297 OUTP.t47 VSS 0.32046f ; **FLOATING
+C298 OUTP.t46 VSS 0.32046f ; **FLOATING
+C299 OUTP.t45 VSS 0.32046f ; **FLOATING
+C300 OUTP.t44 VSS 0.32046f ; **FLOATING
+C301 OUTP.t43 VSS 0.32046f ; **FLOATING
+C302 OUTP.t42 VSS 0.32046f ; **FLOATING
+C303 OUTP.t41 VSS 0.32046f ; **FLOATING
+C304 OUTP.t40 VSS 0.32046f ; **FLOATING
+C305 OUTP.t39 VSS 0.32046f ; **FLOATING
+C306 OUTP.t38 VSS 0.32046f ; **FLOATING
+C307 OUTP.t37 VSS 0.3255f ; **FLOATING
+C308 OUTP.t64 VSS 0.32605f ; **FLOATING
+C309 OUTP.t63 VSS 0.32095f ; **FLOATING
+C310 OUTP.t62 VSS 0.32095f ; **FLOATING
+C311 OUTP.t61 VSS 0.32095f ; **FLOATING
+C312 OUTP.t60 VSS 0.32095f ; **FLOATING
+C313 OUTP.t59 VSS 0.32095f ; **FLOATING
+C314 OUTP.t58 VSS 0.32095f ; **FLOATING
+C315 OUTP.t57 VSS 0.32095f ; **FLOATING
+C316 OUTP.t56 VSS 0.32095f ; **FLOATING
+C317 OUTP.t55 VSS 0.32095f ; **FLOATING
+C318 OUTP.t54 VSS 0.32095f ; **FLOATING
+C319 OUTP.t53 VSS 0.32095f ; **FLOATING
+C320 OUTP.t52 VSS 0.32095f ; **FLOATING
+C321 OUTP.t51 VSS 0.32605f ; **FLOATING
+C322 OUTP.t67 VSS 0.07795f ; **FLOATING
+C323 OUTP.t65 VSS 0.08153f ; **FLOATING
+C324 OUTP.t69 VSS 0.09538f ; **FLOATING
+C325 OUTP.t8 VSS 0.17555f ; **FLOATING
+C326 OUTP.n11 VSS 0.9894f ; **FLOATING
+C327 OUTP.t66 VSS 0.11657f ; **FLOATING
+C328 OUTP.n12 VSS 0.84497f ; **FLOATING
+C329 OUTP.t68 VSS 0.09394f ; **FLOATING
+C330 OUTP.n13 VSS 16.0398f ; **FLOATING
+C331 NB.t27 VSS 0.34112f ; **FLOATING
+C332 NB.t26 VSS 0.34112f ; **FLOATING
+C333 NB.t25 VSS 0.34112f ; **FLOATING
+C334 NB.t24 VSS 0.34112f ; **FLOATING
+C335 NB.t23 VSS 0.34112f ; **FLOATING
+C336 NB.t22 VSS 0.34112f ; **FLOATING
+C337 NB.t21 VSS 0.34112f ; **FLOATING
+C338 NB.t20 VSS 0.34112f ; **FLOATING
+C339 NB.t19 VSS 0.34112f ; **FLOATING
+C340 NB.t18 VSS 0.34112f ; **FLOATING
+C341 NB.t17 VSS 0.34112f ; **FLOATING
+C342 NB.t16 VSS 0.34112f ; **FLOATING
+C343 NB.t15 VSS 0.34112f ; **FLOATING
+C344 NB.t14 VSS 0.34112f ; **FLOATING
+C345 NB.t13 VSS 0.34112f ; **FLOATING
+C346 NB.t12 VSS 0.34112f ; **FLOATING
+C347 NB.t11 VSS 0.34112f ; **FLOATING
+C348 NB.t10 VSS 0.34112f ; **FLOATING
+C349 NB.t9 VSS 0.34112f ; **FLOATING
+C350 NB.t8 VSS 0.34112f ; **FLOATING
+C351 NB.t7 VSS 0.34112f ; **FLOATING
+C352 NB.t6 VSS 0.34112f ; **FLOATING
+C353 NB.t5 VSS 0.34112f ; **FLOATING
+C354 NB.t4 VSS 0.34112f ; **FLOATING
+C355 NB.t3 VSS 0.34112f ; **FLOATING
+C356 NB.t2 VSS 0.34112f ; **FLOATING
+C357 NB.t1 VSS 0.34112f ; **FLOATING
+C358 NB.t0 VSS 0.42729f ; **FLOATING
+C359 NB.n0 VSS 0.2435f ; **FLOATING
+C360 NB.n1 VSS 0.16576f ; **FLOATING
+C361 NB.n2 VSS 0.16576f ; **FLOATING
+C362 NB.n3 VSS 0.16576f ; **FLOATING
+C363 NB.n4 VSS 0.16576f ; **FLOATING
+C364 NB.n5 VSS 0.16576f ; **FLOATING
+C365 NB.n6 VSS 0.16576f ; **FLOATING
+C366 NB.n7 VSS 0.16576f ; **FLOATING
+C367 NB.n8 VSS 0.16576f ; **FLOATING
+C368 NB.n9 VSS 0.16576f ; **FLOATING
+C369 NB.n10 VSS 0.16576f ; **FLOATING
+C370 NB.n11 VSS 0.16576f ; **FLOATING
+C371 NB.n12 VSS 0.16576f ; **FLOATING
+C372 NB.n13 VSS 0.16576f ; **FLOATING
+C373 NB.n14 VSS 0.16576f ; **FLOATING
+C374 NB.n15 VSS 0.16576f ; **FLOATING
+C375 NB.n16 VSS 0.16576f ; **FLOATING
+C376 NB.n17 VSS 0.16576f ; **FLOATING
+C377 NB.n18 VSS 0.16576f ; **FLOATING
+C378 NB.n19 VSS 0.16576f ; **FLOATING
+C379 NB.n20 VSS 0.16576f ; **FLOATING
+C380 NB.n21 VSS 0.16576f ; **FLOATING
+C381 NB.n22 VSS 0.16576f ; **FLOATING
+C382 NB.n23 VSS 0.16576f ; **FLOATING
+C383 NB.n24 VSS 0.16576f ; **FLOATING
+C384 NB.n25 VSS 0.16576f ; **FLOATING
+C385 NB.n26 VSS 0.15546f ; **FLOATING
+C386 NB.t28 VSS 0.34112f ; **FLOATING
+C387 NB.t29 VSS 0.34112f ; **FLOATING
+C388 NB.t30 VSS 0.34112f ; **FLOATING
+C389 NB.t31 VSS 0.34112f ; **FLOATING
+C390 NB.t32 VSS 0.34112f ; **FLOATING
+C391 NB.t33 VSS 0.34112f ; **FLOATING
+C392 NB.t34 VSS 0.34112f ; **FLOATING
+C393 NB.t35 VSS 0.34112f ; **FLOATING
+C394 NB.t36 VSS 0.34112f ; **FLOATING
+C395 NB.t37 VSS 0.34112f ; **FLOATING
+C396 NB.t38 VSS 0.34112f ; **FLOATING
+C397 NB.t39 VSS 0.34112f ; **FLOATING
+C398 NB.t40 VSS 0.34112f ; **FLOATING
+C399 NB.t41 VSS 0.34112f ; **FLOATING
+C400 NB.t42 VSS 0.34112f ; **FLOATING
+C401 NB.t43 VSS 0.34112f ; **FLOATING
+C402 NB.t44 VSS 0.34112f ; **FLOATING
+C403 NB.t45 VSS 0.34112f ; **FLOATING
+C404 NB.t46 VSS 0.34112f ; **FLOATING
+C405 NB.t47 VSS 0.34112f ; **FLOATING
+C406 NB.t48 VSS 0.34112f ; **FLOATING
+C407 NB.t49 VSS 0.34112f ; **FLOATING
+C408 NB.t50 VSS 0.34112f ; **FLOATING
+C409 NB.t51 VSS 0.34112f ; **FLOATING
+C410 NB.t52 VSS 0.34112f ; **FLOATING
+C411 NB.t53 VSS 0.34112f ; **FLOATING
+C412 NB.t54 VSS 0.34112f ; **FLOATING
+C413 NB.t55 VSS 0.42729f ; **FLOATING
+C414 NB.n27 VSS 0.2435f ; **FLOATING
+C415 NB.n28 VSS 0.16576f ; **FLOATING
+C416 NB.n29 VSS 0.16576f ; **FLOATING
+C417 NB.n30 VSS 0.16576f ; **FLOATING
+C418 NB.n31 VSS 0.16576f ; **FLOATING
+C419 NB.n32 VSS 0.16576f ; **FLOATING
+C420 NB.n33 VSS 0.16576f ; **FLOATING
+C421 NB.n34 VSS 0.16576f ; **FLOATING
+C422 NB.n35 VSS 0.16576f ; **FLOATING
+C423 NB.n36 VSS 0.16576f ; **FLOATING
+C424 NB.n37 VSS 0.16576f ; **FLOATING
+C425 NB.n38 VSS 0.16576f ; **FLOATING
+C426 NB.n39 VSS 0.16576f ; **FLOATING
+C427 NB.n40 VSS 0.16576f ; **FLOATING
+C428 NB.n41 VSS 0.16576f ; **FLOATING
+C429 NB.n42 VSS 0.16576f ; **FLOATING
+C430 NB.n43 VSS 0.16576f ; **FLOATING
+C431 NB.n44 VSS 0.16576f ; **FLOATING
+C432 NB.n45 VSS 0.16576f ; **FLOATING
+C433 NB.n46 VSS 0.16576f ; **FLOATING
+C434 NB.n47 VSS 0.16576f ; **FLOATING
+C435 NB.n48 VSS 0.16576f ; **FLOATING
+C436 NB.n49 VSS 0.16576f ; **FLOATING
+C437 NB.n50 VSS 0.16576f ; **FLOATING
+C438 NB.n51 VSS 0.16576f ; **FLOATING
+C439 NB.n52 VSS 0.16576f ; **FLOATING
+C440 NB.n53 VSS 0.15546f ; **FLOATING
+C441 NB.n54 VSS 2.17266f ; **FLOATING
+C442 NB.t83 VSS 0.34112f ; **FLOATING
+C443 NB.t82 VSS 0.34112f ; **FLOATING
+C444 NB.t81 VSS 0.34112f ; **FLOATING
+C445 NB.t80 VSS 0.34112f ; **FLOATING
+C446 NB.t79 VSS 0.34112f ; **FLOATING
+C447 NB.t78 VSS 0.34112f ; **FLOATING
+C448 NB.t77 VSS 0.34112f ; **FLOATING
+C449 NB.t76 VSS 0.34112f ; **FLOATING
+C450 NB.t75 VSS 0.34112f ; **FLOATING
+C451 NB.t74 VSS 0.34112f ; **FLOATING
+C452 NB.t73 VSS 0.34112f ; **FLOATING
+C453 NB.t72 VSS 0.34112f ; **FLOATING
+C454 NB.t71 VSS 0.34112f ; **FLOATING
+C455 NB.t70 VSS 0.34112f ; **FLOATING
+C456 NB.t69 VSS 0.34112f ; **FLOATING
+C457 NB.t68 VSS 0.34112f ; **FLOATING
+C458 NB.t67 VSS 0.34112f ; **FLOATING
+C459 NB.t66 VSS 0.34112f ; **FLOATING
+C460 NB.t65 VSS 0.34112f ; **FLOATING
+C461 NB.t64 VSS 0.34112f ; **FLOATING
+C462 NB.t63 VSS 0.34112f ; **FLOATING
+C463 NB.t62 VSS 0.34112f ; **FLOATING
+C464 NB.t61 VSS 0.34112f ; **FLOATING
+C465 NB.t60 VSS 0.34112f ; **FLOATING
+C466 NB.t59 VSS 0.34112f ; **FLOATING
+C467 NB.t58 VSS 0.34112f ; **FLOATING
+C468 NB.t57 VSS 0.34112f ; **FLOATING
+C469 NB.t56 VSS 0.42755f ; **FLOATING
+C470 NB.n55 VSS 0.25592f ; **FLOATING
+C471 NB.n56 VSS 0.1721f ; **FLOATING
+C472 NB.n57 VSS 0.1721f ; **FLOATING
+C473 NB.n58 VSS 0.1721f ; **FLOATING
+C474 NB.n59 VSS 0.1721f ; **FLOATING
+C475 NB.n60 VSS 0.1721f ; **FLOATING
+C476 NB.n61 VSS 0.1721f ; **FLOATING
+C477 NB.n62 VSS 0.1721f ; **FLOATING
+C478 NB.n63 VSS 0.1721f ; **FLOATING
+C479 NB.n64 VSS 0.1721f ; **FLOATING
+C480 NB.n65 VSS 0.1721f ; **FLOATING
+C481 NB.n66 VSS 0.1721f ; **FLOATING
+C482 NB.n67 VSS 0.1721f ; **FLOATING
+C483 NB.n68 VSS 0.1721f ; **FLOATING
+C484 NB.n69 VSS 0.1721f ; **FLOATING
+C485 NB.n70 VSS 0.1721f ; **FLOATING
+C486 NB.n71 VSS 0.1721f ; **FLOATING
+C487 NB.n72 VSS 0.1721f ; **FLOATING
+C488 NB.n73 VSS 0.1721f ; **FLOATING
+C489 NB.n74 VSS 0.1721f ; **FLOATING
+C490 NB.n75 VSS 0.1721f ; **FLOATING
+C491 NB.n76 VSS 0.1721f ; **FLOATING
+C492 NB.n77 VSS 0.1721f ; **FLOATING
+C493 NB.n78 VSS 0.1721f ; **FLOATING
+C494 NB.n79 VSS 0.1721f ; **FLOATING
+C495 NB.n80 VSS 0.1721f ; **FLOATING
+C496 NB.n81 VSS 0.16125f ; **FLOATING
+C497 NB.t84 VSS 0.34112f ; **FLOATING
+C498 NB.t85 VSS 0.34112f ; **FLOATING
+C499 NB.t86 VSS 0.34112f ; **FLOATING
+C500 NB.t87 VSS 0.34112f ; **FLOATING
+C501 NB.t88 VSS 0.34112f ; **FLOATING
+C502 NB.t89 VSS 0.34112f ; **FLOATING
+C503 NB.t90 VSS 0.34112f ; **FLOATING
+C504 NB.t91 VSS 0.34112f ; **FLOATING
+C505 NB.t92 VSS 0.34112f ; **FLOATING
+C506 NB.t93 VSS 0.34112f ; **FLOATING
+C507 NB.t94 VSS 0.34112f ; **FLOATING
+C508 NB.t95 VSS 0.34112f ; **FLOATING
+C509 NB.t96 VSS 0.34112f ; **FLOATING
+C510 NB.t97 VSS 0.34112f ; **FLOATING
+C511 NB.t98 VSS 0.34112f ; **FLOATING
+C512 NB.t99 VSS 0.34112f ; **FLOATING
+C513 NB.t100 VSS 0.34112f ; **FLOATING
+C514 NB.t101 VSS 0.34112f ; **FLOATING
+C515 NB.t102 VSS 0.34112f ; **FLOATING
+C516 NB.t103 VSS 0.34112f ; **FLOATING
+C517 NB.t104 VSS 0.34112f ; **FLOATING
+C518 NB.t105 VSS 0.34112f ; **FLOATING
+C519 NB.t106 VSS 0.34112f ; **FLOATING
+C520 NB.t107 VSS 0.34112f ; **FLOATING
+C521 NB.t108 VSS 0.34112f ; **FLOATING
+C522 NB.t109 VSS 0.34112f ; **FLOATING
+C523 NB.t110 VSS 0.34112f ; **FLOATING
+C524 NB.t111 VSS 0.42755f ; **FLOATING
+C525 NB.n82 VSS 0.25592f ; **FLOATING
+C526 NB.n83 VSS 0.1721f ; **FLOATING
+C527 NB.n84 VSS 0.1721f ; **FLOATING
+C528 NB.n85 VSS 0.1721f ; **FLOATING
+C529 NB.n86 VSS 0.1721f ; **FLOATING
+C530 NB.n87 VSS 0.1721f ; **FLOATING
+C531 NB.n88 VSS 0.1721f ; **FLOATING
+C532 NB.n89 VSS 0.1721f ; **FLOATING
+C533 NB.n90 VSS 0.1721f ; **FLOATING
+C534 NB.n91 VSS 0.1721f ; **FLOATING
+C535 NB.n92 VSS 0.1721f ; **FLOATING
+C536 NB.n93 VSS 0.1721f ; **FLOATING
+C537 NB.n94 VSS 0.1721f ; **FLOATING
+C538 NB.n95 VSS 0.1721f ; **FLOATING
+C539 NB.n96 VSS 0.1721f ; **FLOATING
+C540 NB.n97 VSS 0.1721f ; **FLOATING
+C541 NB.n98 VSS 0.1721f ; **FLOATING
+C542 NB.n99 VSS 0.1721f ; **FLOATING
+C543 NB.n100 VSS 0.1721f ; **FLOATING
+C544 NB.n101 VSS 0.1721f ; **FLOATING
+C545 NB.n102 VSS 0.1721f ; **FLOATING
+C546 NB.n103 VSS 0.1721f ; **FLOATING
+C547 NB.n104 VSS 0.1721f ; **FLOATING
+C548 NB.n105 VSS 0.1721f ; **FLOATING
+C549 NB.n106 VSS 0.1721f ; **FLOATING
+C550 NB.n107 VSS 0.1721f ; **FLOATING
+C551 NB.n108 VSS 0.16125f ; **FLOATING
+C552 NB.n109 VSS 2.13417f ; **FLOATING
+C553 NB.n110 VSS 0.83406f ; **FLOATING
+C554 PC.t15 VSS 0.65198f ; **FLOATING
+C555 PC.t14 VSS 0.65198f ; **FLOATING
+C556 PC.t13 VSS 0.65198f ; **FLOATING
+C557 PC.t12 VSS 0.65198f ; **FLOATING
+C558 PC.t11 VSS 0.65198f ; **FLOATING
+C559 PC.t10 VSS 0.65198f ; **FLOATING
+C560 PC.t9 VSS 0.65198f ; **FLOATING
+C561 PC.t8 VSS 0.65198f ; **FLOATING
+C562 PC.t7 VSS 0.65198f ; **FLOATING
+C563 PC.t6 VSS 0.65198f ; **FLOATING
+C564 PC.t5 VSS 0.65198f ; **FLOATING
+C565 PC.t4 VSS 0.65198f ; **FLOATING
+C566 PC.t3 VSS 0.65198f ; **FLOATING
+C567 PC.t2 VSS 0.65198f ; **FLOATING
+C568 PC.t1 VSS 0.65198f ; **FLOATING
+C569 PC.t0 VSS 0.89441f ; **FLOATING
+C570 PC.n0 VSS 0.61309f ; **FLOATING
+C571 PC.n1 VSS 0.43227f ; **FLOATING
+C572 PC.n2 VSS 0.43227f ; **FLOATING
+C573 PC.n3 VSS 0.43227f ; **FLOATING
+C574 PC.n4 VSS 0.43227f ; **FLOATING
+C575 PC.n5 VSS 0.43227f ; **FLOATING
+C576 PC.n6 VSS 0.43227f ; **FLOATING
+C577 PC.n7 VSS 0.43227f ; **FLOATING
+C578 PC.n8 VSS 0.43227f ; **FLOATING
+C579 PC.n9 VSS 0.43227f ; **FLOATING
+C580 PC.n10 VSS 0.43227f ; **FLOATING
+C581 PC.n11 VSS 0.43227f ; **FLOATING
+C582 PC.n12 VSS 0.43227f ; **FLOATING
+C583 PC.n13 VSS 0.43227f ; **FLOATING
+C584 PC.n14 VSS 0.39413f ; **FLOATING
+C585 PC.t16 VSS 0.65198f ; **FLOATING
+C586 PC.t17 VSS 0.65198f ; **FLOATING
+C587 PC.t18 VSS 0.65198f ; **FLOATING
+C588 PC.t19 VSS 0.65198f ; **FLOATING
+C589 PC.t20 VSS 0.65198f ; **FLOATING
+C590 PC.t21 VSS 0.65198f ; **FLOATING
+C591 PC.t22 VSS 0.65198f ; **FLOATING
+C592 PC.t23 VSS 0.65198f ; **FLOATING
+C593 PC.t24 VSS 0.65198f ; **FLOATING
+C594 PC.t25 VSS 0.65198f ; **FLOATING
+C595 PC.t26 VSS 0.65198f ; **FLOATING
+C596 PC.t27 VSS 0.65198f ; **FLOATING
+C597 PC.t28 VSS 0.65198f ; **FLOATING
+C598 PC.t29 VSS 0.65198f ; **FLOATING
+C599 PC.t30 VSS 0.65198f ; **FLOATING
+C600 PC.t31 VSS 0.89441f ; **FLOATING
+C601 PC.n15 VSS 0.61309f ; **FLOATING
+C602 PC.n16 VSS 0.43227f ; **FLOATING
+C603 PC.n17 VSS 0.43227f ; **FLOATING
+C604 PC.n18 VSS 0.43227f ; **FLOATING
+C605 PC.n19 VSS 0.43227f ; **FLOATING
+C606 PC.n20 VSS 0.43227f ; **FLOATING
+C607 PC.n21 VSS 0.43227f ; **FLOATING
+C608 PC.n22 VSS 0.43227f ; **FLOATING
+C609 PC.n23 VSS 0.43227f ; **FLOATING
+C610 PC.n24 VSS 0.43227f ; **FLOATING
+C611 PC.n25 VSS 0.43227f ; **FLOATING
+C612 PC.n26 VSS 0.43227f ; **FLOATING
+C613 PC.n27 VSS 0.43227f ; **FLOATING
+C614 PC.n28 VSS 0.43227f ; **FLOATING
+C615 PC.n29 VSS 0.39413f ; **FLOATING
+C616 PC.n30 VSS 8.63095f ; **FLOATING
+.ends

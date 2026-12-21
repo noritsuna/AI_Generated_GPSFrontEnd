@@ -1,0 +1,65 @@
+* rfgm 22u ffm40
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice ff
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_ff
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_ff
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_ff
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_ff
+.temp -40
+.option gmin=1e-12 reltol=1e-4
+
+.subckt rf_gm INP INN IREF OUTP OUTN VDD VSS
+XMN_LOC IREF IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMN_R1 pbr IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMP_R1 pbr pbr VDD VDD pfet_03v3 L=2u W=32u nf=4   m=1
+XMP_NR vbn_gm pbr VDD VDD pfet_03v3 L=2u W=80u nf=10   m=1
+XMN_NR vbn_gm vbn_gm VSS VSS nfet_03v3 L=0.35u W=3u nf=1   m=1
+XCBN vbn_gm VSS cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6 m=1
+XRBN_P vbn_gm gnp VSS ppolyf_u_1k r_width=1u r_length=20u
+XRBN_N vbn_gm gnn VSS ppolyf_u_1k r_width=1u r_length=20u
+XRBP_P vbp_gm gpp VSS ppolyf_u_1k r_width=1u r_length=20u
+XRBP_N vbp_gm gpn VSS ppolyf_u_1k r_width=1u r_length=20u
+XCN_P gnp INP cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6 m=1
+XCN_N gnn INN cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6 m=1
+XCP_P gpp INP cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6 m=1
+XCP_N gpn INN cap_mim_2f0_m4m5_noshield c_width=25e-6 c_length=25e-6 m=1
+XMN_P on_i gnp VSS VSS nfet_03v3 L=0.35u W=48u nf=12   m=1
+XMP_P on_i gpp VDD VDD pfet_03v3 L=0.35u W=128u nf=32   m=1
+XMN_N op_i gnn VSS VSS nfet_03v3 L=0.35u W=48u nf=12   m=1
+XMP_N op_i gpn VDD VDD pfet_03v3 L=0.35u W=128u nf=32   m=1
+XRCM1 vcm_o op_i VSS ppolyf_u_1k r_width=1u r_length=20u
+XRCM2 vcm_o on_i VSS ppolyf_u_1k r_width=1u r_length=20u
+XRVH vcm_ref VDD VSS ppolyf_u_1k r_width=1u r_length=50u
+XRVL VSS vcm_ref VSS ppolyf_u_1k r_width=1u r_length=50u
+XMCMT cmt IREF VSS VSS nfet_03v3 L=2u W=16u nf=2   m=1
+XMCM1 cmoa vcm_inj cmt VSS nfet_03v3 L=1u W=8u nf=2   m=1
+XMCM2 vbp_gm vcm_ref cmt VSS nfet_03v3 L=1u W=8u nf=2   m=1
+XMPCM1 cmoa cmoa VDD VDD pfet_03v3 L=1u W=16u nf=4   m=1
+XMPCM2 vbp_gm cmoa VDD VDD pfet_03v3 L=1u W=16u nf=4   m=1
+XRM_P mil_p on_i VSS ppolyf_u_1k r_width=1u r_length=22u
+XRM_N mil_n op_i VSS ppolyf_u_1k r_width=1u r_length=22u
+XCM_P mil_p vbp_gm cap_mim_2f0_m4m5_noshield c_width=35e-6 c_length=35e-6 m=1
+XCM_N mil_n vbp_gm cap_mim_2f0_m4m5_noshield c_width=35e-6 c_length=35e-6 m=1
+XCMIXP OUTP op_i cap_mim_2f0_m4m5_noshield c_width=32.01e-6 c_length=32.01e-6 m=1
+XCMIXN OUTN on_i cap_mim_2f0_m4m5_noshield c_width=32.01e-6 c_length=32.01e-6 m=1
+L_BRK vcm_o vcm_inj 1g
+C_BRK vcm_inj vac_in 1g
+VAC vac_in 0 dc 0 ac 1
+.ends
+VDD vdd 0 3.465
+VSS vss 0 0
+IB vdd iref 47u
+VIP inp 0 2.0
+VIN inn 0 2.0
+RLP op 0 200
+RLN on 0 200
+XDUT inp inn iref op on vdd vss rf_gm
+.control
+set num_threads=1
+set width=250
+ac dec 25 1k 1g
+echo "===AC==="
+print v(xdut.vcm_o)
+quit
+.endc
+.end

@@ -1,0 +1,619 @@
+{
+  "top_cell": "ind_teg_top",
+  "top_gds": "/home/noritsuna/GPS/inductor/teg/ind_teg_top.gds",
+  "total_bbox_um": [
+    0.0,
+    0.0,
+    1012.0,
+    2219.0
+  ],
+  "total_size_um": [
+    1012.0,
+    2219.0
+  ],
+  "slot_0p5x1_south_core_um": [
+    1052.0,
+    2333.0
+  ],
+  "fits_slot_0p5x1_south": true,
+  "array_grid": {
+    "columns": 2,
+    "rows": 5,
+    "col_pitch_x_um": 520.0,
+    "row_pitch_y_um": 450.0,
+    "gsg_pitch_y_um": 100.0,
+    "probe_pitch_x_um": 420.0,
+    "pad_m5_um": 56.0,
+    "pad_open_um": 50.0
+  },
+  "cells": [
+    {
+      "id": "OP",
+      "name": "teg_cal_open",
+      "kind": "open",
+      "col": 0,
+      "row": 0,
+      "desc": "Open de-embedding standard (GSG pads + feedlines open at ref plane)",
+      "bbox_um": [
+        -246.0,
+        -136.0,
+        246.0,
+        177.3
+      ],
+      "size_um": [
+        492.0,
+        313.3
+      ],
+      "gsg_pitch_um": 100.0,
+      "probe_pitch_x_um": 420.0,
+      "pad_open_um": 50.0,
+      "connectivity": {
+        "ok": true,
+        "s1_eq_s2": false,
+        "s1_eq_gnd": false,
+        "s2_eq_gnd": false,
+        "all_4_gnd_pads_tied": true,
+        "all_m1_shield_guard_tied_gnd": true,
+        "total_nets": 5
+      },
+      "origin_um": [
+        246.0,
+        136.0
+      ],
+      "probe_west_S1_um": [
+        36.0,
+        136.0
+      ],
+      "probe_east_S2_um": [
+        456.0,
+        136.0
+      ]
+    },
+    {
+      "id": "SH",
+      "name": "teg_cal_short",
+      "kind": "short",
+      "col": 1,
+      "row": 0,
+      "desc": "Short de-embedding standard (GSG pads + feedlines shorted to GND bus at ref plane)",
+      "bbox_um": [
+        -246.0,
+        -136.0,
+        246.0,
+        177.3
+      ],
+      "size_um": [
+        492.0,
+        313.3
+      ],
+      "gsg_pitch_um": 100.0,
+      "probe_pitch_x_um": 420.0,
+      "pad_open_um": 50.0,
+      "connectivity": {
+        "ok": true,
+        "s1_eq_s2": true,
+        "s1_eq_gnd": true,
+        "s2_eq_gnd": true,
+        "all_4_gnd_pads_tied": true,
+        "all_m1_shield_guard_tied_gnd": true,
+        "total_nets": 3
+      },
+      "origin_um": [
+        766.0,
+        136.0
+      ],
+      "probe_west_S1_um": [
+        556.0,
+        136.0
+      ],
+      "probe_east_S2_um": [
+        976.0,
+        136.0
+      ]
+    },
+    {
+      "id": "TH",
+      "name": "teg_cal_thru",
+      "kind": "thru",
+      "col": 0,
+      "row": 1,
+      "desc": "Thru verification standard (direct M5 S1-S2 line for VNA/Rsh check)",
+      "bbox_um": [
+        -246.0,
+        -136.0,
+        246.0,
+        177.3
+      ],
+      "size_um": [
+        492.0,
+        313.3
+      ],
+      "gsg_pitch_um": 100.0,
+      "probe_pitch_x_um": 420.0,
+      "pad_open_um": 50.0,
+      "connectivity": {
+        "ok": true,
+        "s1_eq_s2": true,
+        "s1_eq_gnd": false,
+        "s2_eq_gnd": false,
+        "all_4_gnd_pads_tied": true,
+        "all_m1_shield_guard_tied_gnd": true,
+        "total_nets": 4
+      },
+      "origin_um": [
+        246.0,
+        586.0
+      ],
+      "probe_west_S1_um": [
+        36.0,
+        586.0
+      ],
+      "probe_east_S2_um": [
+        456.0,
+        586.0
+      ]
+    },
+    {
+      "id": "L1",
+      "name": "teg_dut1_oct_3t_w10_d120",
+      "kind": "dut",
+      "col": 1,
+      "row": 1,
+      "desc": "Baseline 3.14 GHz LC-VCO ref (oct, N=3, W=10, Din=120, L~2.18 nH)",
+      "bbox_um": [
+        -246.0,
+        -136.0,
+        246.0,
+        253.0
+      ],
+      "size_um": [
+        492.0,
+        389.0
+      ],
+      "gsg_pitch_um": 100.0,
+      "probe_pitch_x_um": 420.0,
+      "pad_open_um": 50.0,
+      "coil": {
+        "shape": "oct",
+        "turns": 3,
+        "width_um": 10.0,
+        "space_um": 3.0,
+        "inner_diam_um": 120.0,
+        "outer_diam_um": 192.0,
+        "coil_center_um": [
+          0.0,
+          120.0
+        ],
+        "center_tap": true,
+        "guard_ring": "open",
+        "analytical_estimate": {
+          "L_mohan_nH": 2.176,
+          "d_in_um": 120.0,
+          "d_out_um": 192.0,
+          "d_avg_um": 156.0,
+          "fill_ratio": 0.231,
+          "total_len_um": 1550.8,
+          "Rdc_est_30k_ohm": 1.706,
+          "Rdc_est_9k_ohm": 6.203
+        }
+      },
+      "connectivity": {
+        "ok": true,
+        "s1_eq_s2": true,
+        "s1_eq_gnd": false,
+        "s2_eq_gnd": false,
+        "all_4_gnd_pads_tied": true,
+        "all_m1_shield_guard_tied_gnd": true,
+        "total_nets": 4
+      },
+      "origin_um": [
+        766.0,
+        586.0
+      ],
+      "probe_west_S1_um": [
+        556.0,
+        586.0
+      ],
+      "probe_east_S2_um": [
+        976.0,
+        586.0
+      ]
+    },
+    {
+      "id": "L2",
+      "name": "teg_dut2_oct_3t_w12_d140",
+      "kind": "dut",
+      "col": 0,
+      "row": 2,
+      "desc": "3.14 GHz sweet spot C=1.0pF (oct, N=3, W=12, Din=140, L~2.54 nH)",
+      "bbox_um": [
+        -246.0,
+        -136.0,
+        246.0,
+        285.0
+      ],
+      "size_um": [
+        492.0,
+        421.0
+      ],
+      "gsg_pitch_um": 100.0,
+      "probe_pitch_x_um": 420.0,
+      "pad_open_um": 50.0,
+      "coil": {
+        "shape": "oct",
+        "turns": 3,
+        "width_um": 12.0,
+        "space_um": 3.0,
+        "inner_diam_um": 140.0,
+        "outer_diam_um": 224.0,
+        "coil_center_um": [
+          0.0,
+          136.0
+        ],
+        "center_tap": true,
+        "guard_ring": "open",
+        "analytical_estimate": {
+          "L_mohan_nH": 2.538,
+          "d_in_um": 140.0,
+          "d_out_um": 224.0,
+          "d_avg_um": 182.0,
+          "fill_ratio": 0.231,
+          "total_len_um": 1809.3,
+          "Rdc_est_30k_ohm": 1.659,
+          "Rdc_est_9k_ohm": 6.031
+        }
+      },
+      "connectivity": {
+        "ok": true,
+        "s1_eq_s2": true,
+        "s1_eq_gnd": false,
+        "s2_eq_gnd": false,
+        "all_4_gnd_pads_tied": true,
+        "all_m1_shield_guard_tied_gnd": true,
+        "total_nets": 4
+      },
+      "origin_um": [
+        246.0,
+        1036.0
+      ],
+      "probe_west_S1_um": [
+        36.0,
+        1036.0
+      ],
+      "probe_east_S2_um": [
+        456.0,
+        1036.0
+      ]
+    },
+    {
+      "id": "L3",
+      "name": "teg_dut3_oct_3t_w14_d160",
+      "kind": "dut",
+      "col": 1,
+      "row": 2,
+      "desc": "High-Q wide-trace 11kA LC-VCO primary (oct, N=3, W=14, Din=160, L~2.90 nH)",
+      "bbox_um": [
+        -246.0,
+        -136.0,
+        246.0,
+        317.0
+      ],
+      "size_um": [
+        492.0,
+        453.0
+      ],
+      "gsg_pitch_um": 100.0,
+      "probe_pitch_x_um": 420.0,
+      "pad_open_um": 50.0,
+      "coil": {
+        "shape": "oct",
+        "turns": 3,
+        "width_um": 14.0,
+        "space_um": 3.0,
+        "inner_diam_um": 160.0,
+        "outer_diam_um": 256.0,
+        "coil_center_um": [
+          0.0,
+          152.0
+        ],
+        "center_tap": true,
+        "guard_ring": "open",
+        "analytical_estimate": {
+          "L_mohan_nH": 2.901,
+          "d_in_um": 160.0,
+          "d_out_um": 256.0,
+          "d_avg_um": 208.0,
+          "fill_ratio": 0.231,
+          "total_len_um": 2067.8,
+          "Rdc_est_30k_ohm": 1.625,
+          "Rdc_est_9k_ohm": 5.908
+        }
+      },
+      "connectivity": {
+        "ok": true,
+        "s1_eq_s2": true,
+        "s1_eq_gnd": false,
+        "s2_eq_gnd": false,
+        "all_4_gnd_pads_tied": true,
+        "all_m1_shield_guard_tied_gnd": true,
+        "total_nets": 4
+      },
+      "origin_um": [
+        766.0,
+        1036.0
+      ],
+      "probe_west_S1_um": [
+        556.0,
+        1036.0
+      ],
+      "probe_east_S2_um": [
+        976.0,
+        1036.0
+      ]
+    },
+    {
+      "id": "L4",
+      "name": "teg_dut4_oct_2t_w14_d160",
+      "kind": "dut",
+      "col": 0,
+      "row": 3,
+      "desc": "N=2 sweep vs L3 (oct, N=2, W=14, Din=160, L~1.36 nH, high-swing/high-fSRF)",
+      "bbox_um": [
+        -246.0,
+        -136.0,
+        246.0,
+        283.0
+      ],
+      "size_um": [
+        492.0,
+        419.0
+      ],
+      "gsg_pitch_um": 100.0,
+      "probe_pitch_x_um": 420.0,
+      "pad_open_um": 50.0,
+      "coil": {
+        "shape": "oct",
+        "turns": 2,
+        "width_um": 14.0,
+        "space_um": 3.0,
+        "inner_diam_um": 160.0,
+        "outer_diam_um": 222.0,
+        "coil_center_um": [
+          0.0,
+          135.0
+        ],
+        "center_tap": true,
+        "guard_ring": "open",
+        "analytical_estimate": {
+          "L_mohan_nH": 1.362,
+          "d_in_um": 160.0,
+          "d_out_um": 222.0,
+          "d_avg_um": 191.0,
+          "fill_ratio": 0.162,
+          "total_len_um": 1265.8,
+          "Rdc_est_30k_ohm": 0.995,
+          "Rdc_est_9k_ohm": 3.617
+        }
+      },
+      "connectivity": {
+        "ok": true,
+        "s1_eq_s2": true,
+        "s1_eq_gnd": false,
+        "s2_eq_gnd": false,
+        "all_4_gnd_pads_tied": true,
+        "all_m1_shield_guard_tied_gnd": true,
+        "total_nets": 4
+      },
+      "origin_um": [
+        246.0,
+        1486.0
+      ],
+      "probe_west_S1_um": [
+        36.0,
+        1486.0
+      ],
+      "probe_east_S2_um": [
+        456.0,
+        1486.0
+      ]
+    },
+    {
+      "id": "L5",
+      "name": "teg_dut5_oct_4t_w10_d120",
+      "kind": "dut",
+      "col": 1,
+      "row": 3,
+      "desc": "N=4 sweep vs L1 (oct, N=4, W=10, Din=120, L~3.79 nH, low-power 3.14G / 1.57G)",
+      "bbox_um": [
+        -246.0,
+        -136.0,
+        246.0,
+        279.0
+      ],
+      "size_um": [
+        492.0,
+        415.0
+      ],
+      "gsg_pitch_um": 100.0,
+      "probe_pitch_x_um": 420.0,
+      "pad_open_um": 50.0,
+      "coil": {
+        "shape": "oct",
+        "turns": 4,
+        "width_um": 10.0,
+        "space_um": 3.0,
+        "inner_diam_um": 120.0,
+        "outer_diam_um": 218.0,
+        "coil_center_um": [
+          0.0,
+          133.0
+        ],
+        "center_tap": true,
+        "guard_ring": "open",
+        "analytical_estimate": {
+          "L_mohan_nH": 3.786,
+          "d_in_um": 120.0,
+          "d_out_um": 218.0,
+          "d_avg_um": 169.0,
+          "fill_ratio": 0.29,
+          "total_len_um": 2240.1,
+          "Rdc_est_30k_ohm": 2.464,
+          "Rdc_est_9k_ohm": 8.96
+        }
+      },
+      "connectivity": {
+        "ok": true,
+        "s1_eq_s2": true,
+        "s1_eq_gnd": false,
+        "s2_eq_gnd": false,
+        "all_4_gnd_pads_tied": true,
+        "all_m1_shield_guard_tied_gnd": true,
+        "total_nets": 4
+      },
+      "origin_um": [
+        766.0,
+        1486.0
+      ],
+      "probe_west_S1_um": [
+        556.0,
+        1486.0
+      ],
+      "probe_east_S2_um": [
+        976.0,
+        1486.0
+      ]
+    },
+    {
+      "id": "L6",
+      "name": "teg_dut6_oct_3t_w10_d150",
+      "kind": "dut",
+      "col": 0,
+      "row": 4,
+      "desc": "Din/W isolation vs L1 & L3 (oct, N=3, W=10, Din=150, L~2.79 nH)",
+      "bbox_um": [
+        -246.0,
+        -136.0,
+        246.0,
+        283.0
+      ],
+      "size_um": [
+        492.0,
+        419.0
+      ],
+      "gsg_pitch_um": 100.0,
+      "probe_pitch_x_um": 420.0,
+      "pad_open_um": 50.0,
+      "coil": {
+        "shape": "oct",
+        "turns": 3,
+        "width_um": 10.0,
+        "space_um": 3.0,
+        "inner_diam_um": 150.0,
+        "outer_diam_um": 222.0,
+        "coil_center_um": [
+          0.0,
+          135.0
+        ],
+        "center_tap": true,
+        "guard_ring": "open",
+        "analytical_estimate": {
+          "L_mohan_nH": 2.789,
+          "d_in_um": 150.0,
+          "d_out_um": 222.0,
+          "d_avg_um": 186.0,
+          "fill_ratio": 0.194,
+          "total_len_um": 1849.0,
+          "Rdc_est_30k_ohm": 2.034,
+          "Rdc_est_9k_ohm": 7.396
+        }
+      },
+      "connectivity": {
+        "ok": true,
+        "s1_eq_s2": true,
+        "s1_eq_gnd": false,
+        "s2_eq_gnd": false,
+        "all_4_gnd_pads_tied": true,
+        "all_m1_shield_guard_tied_gnd": true,
+        "total_nets": 4
+      },
+      "origin_um": [
+        246.0,
+        1936.0
+      ],
+      "probe_west_S1_um": [
+        36.0,
+        1936.0
+      ],
+      "probe_east_S2_um": [
+        456.0,
+        1936.0
+      ]
+    },
+    {
+      "id": "L7",
+      "name": "teg_dut7_sq_3t_w14_d100",
+      "kind": "dut",
+      "col": 1,
+      "row": 4,
+      "desc": "Square vs Octagon L1 same area/L (sq, N=3, W=14, Din=100, L~2.05 nH)",
+      "bbox_um": [
+        -246.0,
+        -136.0,
+        246.0,
+        257.0
+      ],
+      "size_um": [
+        492.0,
+        393.0
+      ],
+      "gsg_pitch_um": 100.0,
+      "probe_pitch_x_um": 420.0,
+      "pad_open_um": 50.0,
+      "coil": {
+        "shape": "sq",
+        "turns": 3,
+        "width_um": 14.0,
+        "space_um": 3.0,
+        "inner_diam_um": 100.0,
+        "outer_diam_um": 196.0,
+        "coil_center_um": [
+          0.0,
+          122.0
+        ],
+        "center_tap": true,
+        "guard_ring": "open",
+        "analytical_estimate": {
+          "L_mohan_nH": 2.047,
+          "d_in_um": 100.0,
+          "d_out_um": 196.0,
+          "d_avg_um": 148.0,
+          "fill_ratio": 0.324,
+          "total_len_um": 1776.0,
+          "Rdc_est_30k_ohm": 1.395,
+          "Rdc_est_9k_ohm": 5.074
+        }
+      },
+      "connectivity": {
+        "ok": true,
+        "s1_eq_s2": true,
+        "s1_eq_gnd": false,
+        "s2_eq_gnd": false,
+        "all_4_gnd_pads_tied": true,
+        "all_m1_shield_guard_tied_gnd": true,
+        "total_nets": 4
+      },
+      "origin_um": [
+        766.0,
+        1936.0
+      ],
+      "probe_west_S1_um": [
+        556.0,
+        1936.0
+      ],
+      "probe_east_S2_um": [
+        976.0,
+        1936.0
+      ]
+    }
+  ]
+}

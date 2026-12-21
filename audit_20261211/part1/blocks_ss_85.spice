@@ -1,0 +1,87 @@
+* Analog Blocks True-Bias DC Audit (ss_85)
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice ss
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_ss
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_ss
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_ss
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_ss
+.include /home/noritsuna/GPS/rev5_hybrid_gmfix/layout/mag/gnss_afe_analog_r5.ref.spice
+.temp 85
+.option gmin=1e-12 reltol=1e-4
+
+VDD vdd 0 3.135
+VSS vss 0 0
+* 1. BGR
+XBGR i_lna i_gm i_tia i_cbpf i_vga i_vco i_cp i_aux vcm_bg vbg_mon vdd vss bgr_bias
+* Auxiliary bias distribution (exact copy of top-level)
+XMAUX_N i_aux i_aux vss vss nfet_03v3 L=2u W=16u nf=2 m=1
+XMAUX_P pb_aux i_aux vss vss nfet_03v3 L=2u W=16u nf=2 m=1
+XMPAUX0 pb_aux pb_aux vdd vdd pfet_03v3 L=2u W=32u nf=4 m=1
+XMPAUX_RB i_rb pb_aux vdd vdd pfet_03v3 L=2u W=32u nf=4 m=1
+XMPAUX_VM i_vm pb_aux vdd vdd pfet_03v3 L=2u W=32u nf=4 m=1
+XMPAUX_WN i_win pb_aux vdd vdd pfet_03v3 L=2u W=32u nf=4 m=1
+XMPAUX_AI i_ai pb_aux vdd vdd pfet_03v3 L=2u W=32u nf=4 m=1
+XMPAUX_AM i_am pb_aux vdd vdd pfet_03v3 L=2u W=32u nf=4 m=1
+XMTIA_N i_tia i_tia vss vss nfet_03v3 L=2u W=16u nf=2 m=1
+XMTIA_P pb_tia i_tia vss vss nfet_03v3 L=2u W=16u nf=2 m=1
+XMPTIA0 pb_tia pb_tia vdd vdd pfet_03v3 L=2u W=32u nf=4 m=1
+XMPTIA_I i_tiai pb_tia vdd vdd pfet_03v3 L=2u W=32u nf=4 m=1
+VCBPF i_cbpf 0 1.0
+
+* 2. LNA (AC-coupled RFIN) + RF_GM
+RRFIN rfin 0 10G
+XLNA rfin i_lna lna_p lna_n vdd vss lna_nc_r5
+XRFGM lna_p lna_n i_gm gm_p gm_n vdd vss rf_gm
+
+* 3. TIA (inputs DC-biased at vcm_bg through 10k)
+RMIXP mix_ip vcm_bg 10k
+RMIXN mix_in vcm_bg 10k
+XTIA mix_ip mix_in i_tiai vcm_bg tia_ip tia_in vdd vss tia_if
+
+* 4. IF_PRE + CBPF biquad1/2 (exact if_complex_r5 mirror)
+XRGM_H vcm_gm vdd vss ppolyf_u_1k r_width=1u r_length=41u
+XRGM_L vss vcm_gm vss ppolyf_u_1k r_width=1u r_length=50u
+VVTN vtn 0 1.16
+XM_VGA_N i_vga i_vga vss vss nfet_03v3 L=2u W=16u nf=2 m=1
+XM_VGA_P pb_v i_vga vss vss nfet_03v3 L=2u W=16u nf=2 m=1
+XMP_V0 pb_v pb_v vdd vdd pfet_03v3 L=2u W=32u nf=4 m=1
+XMP_PRE ivga_pre pb_v vdd vdd pfet_03v3 L=2u W=32u nf=4 m=1
+XMP_V1 ivga_min pb_v vdd vdd pfet_03v3 L=2u W=32u nf=4 m=1
+XMP_V2 ivga_max pb_v vdd vdd pfet_03v3 L=2u W=32u nf=4 m=1
+XPRE tia_ip tia_in ivga_pre pre_p pre_n vdd vss if_pre_r5
+XBF1 vcm_gm vcm_gm vcm_gm vcm_gm vtn vcm_gm b1ip b1in b1qp b1qn vdd vss cbpf_biquad1
+XBF2 b1ip b1in b1qp b1qn vtn vcm_gm b2ip b2in b2qp b2qn vdd vss cbpf_biquad2
+
+* 5. VGA_CHAIN at BOTH min gain (000000) and max gain (111111)
+XVGA_MIN b2ip b2in vss vss vss vss vss vss ivga_min vo_min_p vo_min_n vdd vss vga_chain_r5
+XVGA_MAX b2ip b2in vdd vdd vdd vdd vdd vdd ivga_max vo_max_p vo_max_n vdd vss vga_chain_r5
+
+* 6. VCO replica at real corner VBP
+VVBP vbp 0 0.7
+XVCO_REP vbp i_vco vbn_rep vdd vss vco_replica
+
+* 7. R2R buffer at VBP and VCM_BG
+XR2R_VBP vbp i_vm r2r_vbp_o vdd vss r2r_buf
+XR2R_VCM vcm_bg i_am r2r_vcm_o vdd vss r2r_buf
+
+* 8. REFBUF (DC bias at VDD/2)
+VREFIN refin 0 1.5675
+XREFBUF refin i_rb ref_out vdd vss refbuf_r5
+
+* 9. VC_WIN at VBP
+XWIN vbp i_win vchi vclo vdd vss vc_win_r5
+
+* 10. CP_R5 in static UP=0 (UPB=VDD), DN=0 (DN=VSS, DNB=VDD), HI=0, OUT=VBP
+VCP_OUT cp_out 0 0.7
+XCP vdd vss vdd i_cp vss cp_out vdd vss cp_r5
+
+.control
+set num_threads=1
+set width=80
+set nomoremode
+op
+print v(vbg_mon) v(vcm_bg) v(vcm_gm) v(rfin) v(lna_p) v(lna_n) v(xlna.d2r) v(xlna.on_i) v(gm_p) v(gm_n) v(tia_ip) v(pre_p) v(b1ip) v(b2ip) v(vo_min_p) v(vo_max_p) v(vbn_rep) v(r2r_vbp_o) v(r2r_vcm_o) i(vdd)
+show m : id vgs vds vth vdsat gm gds
+quit
+.endc
+.end

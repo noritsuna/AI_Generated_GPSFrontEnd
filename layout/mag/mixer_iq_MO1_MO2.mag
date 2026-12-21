@@ -1,0 +1,96 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 0
+<< nwell >>
+rect -448 -188 1744 2759
+<< pdiff >>
+rect 0 299 1296 2299
+<< nsubdiff >>
+rect -424 -164 1720 -60
+rect -424 2631 1720 2735
+rect -424 -60 -320 2631
+rect 1616 -60 1720 2631
+<< pmos >>
+rect 89 299 289 2299
+rect 395 299 595 2299
+rect 701 299 901 2299
+rect 1007 299 1207 2299
+<< polysilicon >>
+rect 89 2299 289 2469
+rect 395 2299 595 2469
+rect 69 2469 615 2571
+rect 701 191 901 299
+rect 1007 191 1207 299
+rect 681 89 1227 191
+rect 89 239 289 299
+rect 395 239 595 299
+rect 701 2299 901 2359
+rect 1007 2299 1207 2359
+rect -260 239 -60 2359
+rect 1356 239 1556 2359
+<< pdiffc >>
+rect 13 312 59 2286
+rect 319 312 365 2286
+rect 625 312 671 2286
+rect 931 312 977 2286
+rect 1237 312 1283 2286
+<< nsubdiffcont >>
+rect -411 -140 -333 2711
+rect 1629 -140 1707 2711
+rect -273 2644 1569 2722
+rect -273 -151 1569 -73
+<< polycontact >>
+rect 82 2482 602 2558
+rect 694 102 1214 178
+<< metal1 >>
+rect 13 301 59 2297
+rect 319 301 365 2297
+rect 625 301 671 2297
+rect 931 301 977 2297
+rect 1237 301 1283 2297
+rect -2 868 74 1092
+rect 610 868 686 1092
+rect 1222 868 1298 1092
+rect 304 1148 380 1372
+rect 916 1428 992 1652
+rect 71 2482 613 2558
+rect 683 102 1225 178
+rect -411 -151 1707 -73
+rect -411 2644 1707 2722
+rect -411 -151 -333 2722
+rect 1629 -151 1707 2722
+rect -411 -151 1707 -73
+rect -411 2644 1707 2722
+<< metal2 >>
+rect -2 868 1298 1092
+rect 304 1148 380 1372
+rect 916 1428 992 1652
+rect 82 2482 602 2558
+rect 694 102 1214 178
+rect -411 -151 1707 -73
+rect -411 2644 1707 2722
+<< via1 >>
+rect 10 880 62 1080
+rect 622 880 674 1080
+rect 1234 880 1286 1080
+rect 316 1160 368 1360
+rect 928 1440 980 1640
+rect 94 2494 590 2546
+rect 706 114 1202 166
+rect -399 -139 1695 -85
+rect -399 2656 1695 2710
+<< labels >>
+flabel metal2 s -2 868 1298 1092 0 FreeSans 80 0 0 0 ot
+port 1 nsew signal bidirectional
+flabel metal2 s 304 1148 380 1372 0 FreeSans 80 0 0 0 o1
+port 2 nsew signal bidirectional
+flabel metal2 s 916 1428 992 1652 0 FreeSans 80 0 0 0 nbm
+port 3 nsew signal bidirectional
+flabel metal2 s 82 2482 602 2558 0 FreeSans 80 0 0 0 rr0
+port 4 nsew signal bidirectional
+flabel metal2 s 694 102 1214 178 0 FreeSans 80 0 0 0 vrf
+port 5 nsew signal bidirectional
+flabel metal2 s -411 -151 1707 -73 0 FreeSans 80 0 0 0 VDD
+port 6 nsew signal bidirectional
+<< end >>

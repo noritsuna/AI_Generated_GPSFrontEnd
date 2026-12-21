@@ -1,0 +1,32 @@
+s9_tt_min_par_mm2.txt T 1.1000000085914508e-05 rows 440001
+  fs 8.0-9.5u: 16.36801 MHz, period std 1.66 ps
+  fb 8.0-9.5u: 16.36802 MHz, period std 1.77 ps
+  refck 8.0-9.5u: 16.36793 MHz, period std 9.11 ps
+  p0-p2: 785.6651 MHz  swing -3.27..3.32
+  p0 single: 785.6650 MHz mean 1.847
+  fs 9.5-11.0u: 16.36800 MHz, period std 1.49 ps
+  fb 9.5-11.0u: 16.36799 MHz, period std 1.65 ps
+  refck 9.5-11.0u: 16.36801 MHz, period std 8.11 ps
+  p0-p2: 785.6615 MHz  swing -3.27..3.32
+  p0 single: 785.6603 MHz mean 1.846
+  vbp: mean 1.2996 min 1.2897 max 1.3171 std 4.08 mV
+  vtn: mean 0.9397 min 0.9293 max 0.9511 std 4.03 mV
+  vcm_gm: mean 1.8097 min 1.7986 max 1.8192 std 3.83 mV
+  VC_HI: mean 0.0023 min -0.0083 max 0.0138 std 4.10 mV
+  VC_LO: mean 0.0023 min -0.0159 max 0.0139 std 4.21 mV
+  VCTRL: mean 1.3025 min 1.3023 max 1.3027 std 0.08 mV
+  VSS: mean 0.0023 min -0.0081 max 0.0140 std 4.09 mV
+  VDD: mean 3.2958 min 3.2788 max 3.3160 std 9.07 mV
+  VDDV: mean 3.2974 min 3.2826 max 3.3166 std 5.69 mV
+   VC_HI max after 4u 0.015046278014779091  at 1..T: [0.0, 0.0, 0.01, 0.01, -0.0, -0.0, -0.0, 0.01, 0.01, 0.0, -0.0]
+   VC_LO max after 4u 0.015101405791938305  at 1..T: [3.3, 0.0, 0.01, 0.01, -0.0, -0.0, -0.0, 0.01, 0.01, 0.0, -0.0]
+fif=4.092M 4.092
+  TIA: gain +36.51 dB I 3.41 Q 3.29 mV, Q/I -0.31 dB ph -90.2, image 34.9 dB, off +8.7/+12.5 mV, resid rms 4.32 mV, pk-pk I -4..23 mV
+     residual peaks: 15.7MHz 1.2mV, 16.4MHz 2.3mV, 17.0MHz 1.2mV, 23.2MHz 2.1mV, 23.9MHz 5.3mV, 24.6MHz 3.3mV
+  ADC: gain +72.21 dB I 202.82 Q 205.26 mV, Q/I +0.10 dB ph -90.0, image 44.5 dB, off +18.8/+14.8 mV, resid rms 2.83 mV, pk-pk I -190..229 mV
+     residual peaks: 4.1MHz 1.3mV, 4.8MHz 1.6mV, 388.7MHz 2.0mV, 389.4MHz 1.0mV, 396.9MHz 2.0mV, 397.6MHz 1.0mV
+fif from fs*48 4.09226555485797
+  TIA: gain +36.51 dB I 3.41 Q 3.29 mV, Q/I -0.31 dB ph -90.2, image 35.0 dB, off +8.7/+12.5 mV, resid rms 4.32 mV, pk-pk I -4..23 mV
+     residual peaks: 15.7MHz 1.2mV, 16.4MHz 2.3mV, 17.1MHz 1.2mV, 23.2MHz 2.1mV, 23.9MHz 5.3mV, 24.6MHz 3.2mV
+  ADC: gain +72.21 dB I 202.81 Q 205.26 mV, Q/I +0.10 dB ph -90.0, image 44.4 dB, off +18.8/+14.8 mV, resid rms 2.84 mV, pk-pk I -190..229 mV
+     residual peaks: 4.1MHz 1.3mV, 4.8MHz 1.6mV, 388.1MHz 1.1mV, 388.8MHz 2.0mV, 396.3MHz 1.0mV, 396.9MHz 2.0mV

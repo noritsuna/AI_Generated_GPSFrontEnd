@@ -1,0 +1,191 @@
+[
+  {
+    "cell": "bare_dut1_oct_3t_w10_d120",
+    "metal_option": "11k",
+    "mode": "2port",
+    "L_mohan_nH": 2.176,
+    "at_1p575GHz": {
+      "f_GHz": 1.602,
+      "L_diff_nH": 2.076,
+      "R_diff_ohm": 7.101,
+      "Q_diff": 2.94,
+      "L_se1_nH": 2.091,
+      "Q_se1": 2.9
+    },
+    "at_target": {
+      "f_GHz": 3.128,
+      "L_diff_nH": 2.12,
+      "R_diff_ohm": 7.964,
+      "Q_diff": 5.23,
+      "L_se1_nH": 2.175,
+      "Q_se1": 4.8
+    },
+    "Q_diff_peak": 8.14,
+    "f_Q_peak_GHz": 7.707,
+    "f_SRF_diff_GHz": 16.692,
+    "s2p_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut1_oct_3t_w10_d120_11k_2port.s2p",
+    "pi_spice_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut1_oct_3t_w10_d120_11k_2port_pi.spice"
+  },
+  {
+    "cell": "bare_dut2_oct_3t_w12_d140",
+    "metal_option": "11k",
+    "mode": "2port",
+    "L_mohan_nH": 2.538,
+    "at_1p575GHz": {
+      "f_GHz": 1.602,
+      "L_diff_nH": 2.417,
+      "R_diff_ohm": 6.899,
+      "Q_diff": 3.53,
+      "L_se1_nH": 2.442,
+      "Q_se1": 3.44
+    },
+    "at_target": {
+      "f_GHz": 3.128,
+      "L_diff_nH": 2.488,
+      "R_diff_ohm": 8.172,
+      "Q_diff": 5.98,
+      "L_se1_nH": 2.584,
+      "Q_se1": 5.2
+    },
+    "Q_diff_peak": 7.94,
+    "f_Q_peak_GHz": 6.265,
+    "f_SRF_diff_GHz": 14.129,
+    "s2p_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut2_oct_3t_w12_d140_11k_2port.s2p",
+    "pi_spice_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut2_oct_3t_w12_d140_11k_2port_pi.spice"
+  },
+  {
+    "cell": "bare_dut3_oct_3t_w14_d160",
+    "metal_option": "11k",
+    "mode": "2port",
+    "L_mohan_nH": 2.901,
+    "at_1p575GHz": {
+      "f_GHz": 1.602,
+      "L_diff_nH": 2.767,
+      "R_diff_ohm": 6.983,
+      "Q_diff": 3.99,
+      "L_se1_nH": 2.81,
+      "Q_se1": 3.84
+    },
+    "at_target": {
+      "f_GHz": 3.128,
+      "L_diff_nH": 2.885,
+      "R_diff_ohm": 8.67,
+      "Q_diff": 6.54,
+      "L_se1_nH": 3.046,
+      "Q_se1": 5.24
+    },
+    "Q_diff_peak": 7.86,
+    "f_Q_peak_GHz": 5.248,
+    "f_SRF_diff_GHz": 12.052,
+    "s2p_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut3_oct_3t_w14_d160_11k_2port.s2p",
+    "pi_spice_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut3_oct_3t_w14_d160_11k_2port_pi.spice"
+  },
+  {
+    "cell": "bare_dut4_oct_2t_w14_d160",
+    "metal_option": "11k",
+    "mode": "2port",
+    "L_mohan_nH": 1.362,
+    "at_1p575GHz": {
+      "f_GHz": 1.602,
+      "L_diff_nH": 1.285,
+      "R_diff_ohm": 4.103,
+      "Q_diff": 3.15,
+      "L_se1_nH": 1.292,
+      "Q_se1": 3.11
+    },
+    "at_target": {
+      "f_GHz": 3.128,
+      "L_diff_nH": 1.29,
+      "R_diff_ohm": 4.603,
+      "Q_diff": 5.51,
+      "L_se1_nH": 1.316,
+      "Q_se1": 5.14
+    },
+    "Q_diff_peak": 9.38,
+    "f_Q_peak_GHz": 9.402,
+    "f_SRF_diff_GHz": null,
+    "s2p_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut4_oct_2t_w14_d160_11k_2port.s2p",
+    "pi_spice_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut4_oct_2t_w14_d160_11k_2port_pi.spice"
+  },
+  {
+    "cell": "bare_dut5_oct_4t_w10_d120",
+    "metal_option": "11k",
+    "mode": "2port",
+    "L_mohan_nH": 3.786,
+    "at_1p575GHz": {
+      "f_GHz": 1.602,
+      "L_diff_nH": 3.681,
+      "R_diff_ohm": 10.562,
+      "Q_diff": 3.51,
+      "L_se1_nH": 3.744,
+      "Q_se1": 3.36
+    },
+    "at_target": {
+      "f_GHz": 3.128,
+      "L_diff_nH": 3.968,
+      "R_diff_ohm": 13.702,
+      "Q_diff": 5.69,
+      "L_se1_nH": 4.22,
+      "Q_se1": 4.42
+    },
+    "Q_diff_peak": 6.38,
+    "f_Q_peak_GHz": 4.57,
+    "f_SRF_diff_GHz": 9.482,
+    "s2p_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut5_oct_4t_w10_d120_11k_2port.s2p",
+    "pi_spice_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut5_oct_4t_w10_d120_11k_2port_pi.spice"
+  },
+  {
+    "cell": "bare_dut6_oct_3t_w10_d150",
+    "metal_option": "11k",
+    "mode": "2port",
+    "L_mohan_nH": 2.789,
+    "at_1p575GHz": {
+      "f_GHz": 1.602,
+      "L_diff_nH": 2.654,
+      "R_diff_ohm": 8.396,
+      "Q_diff": 3.18,
+      "L_se1_nH": 2.681,
+      "Q_se1": 3.11
+    },
+    "at_target": {
+      "f_GHz": 3.128,
+      "L_diff_nH": 2.741,
+      "R_diff_ohm": 9.727,
+      "Q_diff": 5.54,
+      "L_se1_nH": 2.85,
+      "Q_se1": 4.85
+    },
+    "Q_diff_peak": 7.56,
+    "f_Q_peak_GHz": 6.35,
+    "f_SRF_diff_GHz": 13.873,
+    "s2p_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut6_oct_3t_w10_d150_11k_2port.s2p",
+    "pi_spice_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut6_oct_3t_w10_d150_11k_2port_pi.spice"
+  },
+  {
+    "cell": "bare_dut7_sq_3t_w14_d100",
+    "metal_option": "11k",
+    "mode": "2port",
+    "L_mohan_nH": 2.047,
+    "at_1p575GHz": {
+      "f_GHz": 1.602,
+      "L_diff_nH": 1.939,
+      "R_diff_ohm": 5.795,
+      "Q_diff": 3.37,
+      "L_se1_nH": 1.956,
+      "Q_se1": 3.3
+    },
+    "at_target": {
+      "f_GHz": 3.128,
+      "L_diff_nH": 1.973,
+      "R_diff_ohm": 6.992,
+      "Q_diff": 5.55,
+      "L_se1_nH": 2.036,
+      "Q_se1": 4.94
+    },
+    "Q_diff_peak": 7.5,
+    "f_Q_peak_GHz": 6.774,
+    "f_SRF_diff_GHz": 15.578,
+    "s2p_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut7_sq_3t_w14_d100_11k_2port.s2p",
+    "pi_spice_path": "/home/noritsuna/GPS/inductor/teg/bare/bare_dut7_sq_3t_w14_d100_11k_2port_pi.spice"
+  }
+]

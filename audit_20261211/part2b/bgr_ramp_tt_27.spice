@@ -1,0 +1,30 @@
+* BGR ramp tt_27
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.temp 27
+.option gmin=1e-12 reltol=1e-4
+
+.include /home/noritsuna/GPS/rev5_hybrid_gmfix/layout/mag/gnss_afe_analog_r5.ref.spice
+VDD vdd 0 pwl(0 0 1m 3.3 1.2m 3.3)
+VSS vss 0 0
+R1 i1 0 20k
+R2 i2 0 20k
+R3 i3 0 20k
+R4 i4 0 20k
+R5 i5 0 20k
+R6 i6 0 20k
+R7 i7 0 20k
+R8 i8 0 20k
+XBGR i1 i2 i3 i4 i5 i6 i7 i8 vcm vbg vdd vss bgr_bias
+.control
+set num_threads=1
+tran 2u 1.2m uic
+meas tran vbg_end find v(vbg) at=1.19m
+meas tran vcm_end find v(vcm) at=1.19m
+quit
+.endc
+.end

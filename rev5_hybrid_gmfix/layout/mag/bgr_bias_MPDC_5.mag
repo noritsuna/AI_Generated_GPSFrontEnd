@@ -1,0 +1,86 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 0
+<< nwell >>
+rect -448 -188 1744 2059
+<< pdiff >>
+rect 0 60 1296 1660
+<< nsubdiff >>
+rect -424 -164 1720 -60
+rect -424 1931 1720 2035
+rect -424 -60 -320 1931
+rect 1616 -60 1720 1931
+<< pmos >>
+rect 89 60 289 1660
+rect 395 60 595 1660
+rect 701 60 901 1660
+rect 1007 60 1207 1660
+<< polysilicon >>
+rect 89 1660 289 1769
+rect 395 1660 595 1769
+rect 701 1660 901 1769
+rect 1007 1660 1207 1769
+rect 69 1769 1227 1871
+rect 89 0 289 60
+rect 395 0 595 60
+rect 701 0 901 60
+rect 1007 0 1207 60
+rect -260 0 -60 1720
+rect 1356 0 1556 1720
+<< pdiffc >>
+rect 13 73 59 1647
+rect 319 73 365 1647
+rect 625 73 671 1647
+rect 931 73 977 1647
+rect 1237 73 1283 1647
+<< nsubdiffcont >>
+rect -411 -140 -333 2011
+rect 1629 -140 1707 2011
+rect -273 1944 1569 2022
+rect -273 -151 1569 -73
+<< polycontact >>
+rect 82 1782 1214 1858
+<< metal1 >>
+rect 13 62 59 1658
+rect 319 62 365 1658
+rect 625 62 671 1658
+rect 931 62 977 1658
+rect 1237 62 1283 1658
+rect -2 588 74 812
+rect 610 588 686 812
+rect 1222 588 1298 812
+rect 304 868 380 1092
+rect 916 868 992 1092
+rect 71 1782 1225 1858
+rect -411 -151 1707 -73
+rect -411 1944 1707 2022
+rect -411 -151 -333 2022
+rect 1629 -151 1707 2022
+rect -411 -151 1707 -73
+rect -411 1944 1707 2022
+<< metal2 >>
+rect -2 588 1298 812
+rect 304 868 992 1092
+rect 82 1782 1214 1858
+rect -411 -151 1707 -73
+rect -411 1944 1707 2022
+<< via1 >>
+rect 10 600 62 800
+rect 622 600 674 800
+rect 1234 600 1286 800
+rect 316 880 368 1080
+rect 928 880 980 1080
+rect 94 1794 1202 1846
+rect -399 -139 1695 -85
+rect -399 1956 1695 2010
+<< labels >>
+flabel metal2 s -2 588 1298 812 0 FreeSans 80 0 0 0 pd_5
+port 1 nsew signal bidirectional
+flabel metal2 s 304 868 992 1092 0 FreeSans 80 0 0 0 I_VCO
+port 2 nsew signal bidirectional
+flabel metal2 s 82 1782 1214 1858 0 FreeSans 80 0 0 0 pbc_bg
+port 3 nsew signal bidirectional
+flabel metal2 s -411 -151 1707 -73 0 FreeSans 80 0 0 0 VDD
+port 4 nsew signal bidirectional
+<< end >>

@@ -1,0 +1,11 @@
+.subckt cbank A B T0 T1 T2 T3 VSS
+XCF A B cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=56
+XC0 n0 B cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=4
+XMS0 n0 T0 A VSS nfet_03v3 L=0.28u W=4u nf=1  m=1
+XC1 n1 B cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=8
+XMS1 n1 T1 A VSS nfet_03v3 L=0.28u W=8u nf=2  m=1
+XC2 n2 B cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=16
+XMS2 n2 T2 A VSS nfet_03v3 L=0.28u W=16u nf=4  m=1
+XC3 n3 B cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=32
+XMS3 n3 T3 A VSS nfet_03v3 L=0.28u W=32u nf=8  m=1
+.ends

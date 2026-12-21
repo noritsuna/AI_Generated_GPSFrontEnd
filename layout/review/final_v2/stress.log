@@ -1,0 +1,45 @@
+== tb_full, ff, -20 C, VDD = VDDV = 3.63 V, 300-340 ns (8001 points, 1505 vectors)
+== nodes outside -0.3 .. VDD + 0.3 V: 13
+  xdut.xpll.xdiv.xd5.q1b                    -0.145 ..  3.988 V
+  xdut.xpll.xdiv.xd5.q2b                    -0.129 ..  3.982 V
+  xdut.xpll.xdiv.xd6.xf.a1                   0.932 ..  4.013 V
+  xdut.xpll.xdiv.xd5.xf1.a1                  0.974 ..  3.975 V
+  xdut.xpll.xdiv.xd3.xf.a1                   0.992 ..  3.989 V
+  xdut.xpll.xdiv.xd2.xf.a1                   1.019 ..  3.993 V
+  xdut.xpll.xdiv.xd1.xf.a1                   1.083 ..  3.992 V
+  xdut.xadi.xcl.xs2.n1                       3.011 ..  3.946 V
+  xdut.xadq.xcl.xs2.n1                       3.012 ..  3.946 V
+  xdut.xadq.xcs.xs2.n1                       3.385 ..  3.946 V
+  xdut.xadq.xch.xs1.n1                       3.462 ..  3.995 V
+  xdut.xadi.xch.xs1.n1                       3.465 ..  3.995 V
+  xdut.xadi.xcs.xs1.n1                       3.465 ..  3.994 V
+== FETs: 1591 checked (2 without node data); terminal pairs above VDD: 319; above VDD + 0.3 V: 20
+  xdut.xpll.xdiv.xd5.xf1.xmn4                  nfet_03v3  |Vgd| max 4.017 V
+  xdut.xpll.xdiv.xd6.xf.xmp2                   pfet_03v3  |Vds| max 4.013 V
+  xdut.xpll.xdiv.xd5.xf2.xmn4                  nfet_03v3  |Vgd| max 4.012 V
+  xdut.xadi.xch.xs1.xmp2                       pfet_03v3  |Vds| max 3.994 V
+  xdut.xadq.xch.xs1.xmp2                       pfet_03v3  |Vds| max 3.994 V
+  xdut.xadi.xcs.xs1.xmp2                       pfet_03v3  |Vds| max 3.993 V
+  xdut.xpll.xdiv.xd2.xf.xmp2                   pfet_03v3  |Vds| max 3.993 V
+  xdut.xpll.xdiv.xd1.xf.xmp2                   pfet_03v3  |Vds| max 3.992 V
+  xdut.xpll.xdiv.xd3.xf.xmp2                   pfet_03v3  |Vds| max 3.989 V
+  xdut.xpll.xdiv.xd5.xf1.xmn6                  nfet_03v3  |Vgs| max 3.988 V
+  xdut.xpll.xdiv.xd5.xf1.xmp5                  pfet_03v3  |Vgd| max 3.984 V
+  xdut.xpll.xdiv.xd5.xf2.xmn6                  nfet_03v3  |Vgs| max 3.982 V
+  xdut.xpll.xdiv.xd5.xf2.xmp5                  pfet_03v3  |Vgd| max 3.982 V
+  xdut.xpll.xdiv.xd2.xf.xmn4                   nfet_03v3  |Vgd| max 3.975 V
+  xdut.xpll.xdiv.xd5.xf1.xmp2                  pfet_03v3  |Vds| max 3.975 V
+  xdut.xpll.xdiv.xd3.xf.xmn4                   nfet_03v3  |Vgd| max 3.968 V
+  xdut.xpll.xdiv.xd1.xf.xmn2                   nfet_03v3  |Vgd| max 3.967 V
+  xdut.xadq.xcl.xs2.xmp2                       pfet_03v3  |Vds| max 3.946 V
+  xdut.xadq.xcs.xs2.xmp2                       pfet_03v3  |Vds| max 3.946 V
+  xdut.xadi.xcl.xs2.xmp2                       pfet_03v3  |Vds| max 3.946 V
+  xdut.xpll.xdiv.xd1.xf.xmn6                   nfet_03v3  |Vgs| max 3.930 V
+  xdut.xpll.xdiv.xd1.xf.xmn1                   nfet_03v3  |Vgs| max 3.930 V
+  xdut.xpll.xdiv.xd1.xf.xmp5                   pfet_03v3  |Vgd| max 3.929 V
+  xdut.xpll.xdiv.xd2.xf.xmn6                   nfet_03v3  |Vgs| max 3.927 V
+  xdut.xpll.xdiv.xd2.xf.xmn1                   nfet_03v3  |Vgs| max 3.927 V
+== last log lines
+Note: Simulation executed from .control section 
+
+   Please check line .ic v(xdut.vctrl)=1.7 v(xdut.xpll.xlf.z)=1.7 v(xdut.xpll.vcp)=1.7 v(xdut.xvco.xcore.p4)=0 v(xdut.xvco.xcore.n4)=1

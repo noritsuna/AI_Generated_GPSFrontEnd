@@ -1,0 +1,138 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 0
+<< pwell >>
+rect -1268 -464 12468 836
+<< psubdiff >>
+rect -1244 -440 12444 -336
+rect -1244 708 12444 812
+rect -1244 -336 -1140 708
+rect 12340 -336 12444 708
+<< polysilicon >>
+rect -1000 286 1000 408
+rect -1000 -36 1000 86
+rect 1240 286 3240 408
+rect 1240 -36 3240 86
+rect 3480 286 5480 408
+rect 3480 -36 5480 86
+rect 5720 286 7720 408
+rect 5720 -36 7720 86
+rect 7960 286 9960 408
+rect 7960 -36 9960 86
+rect 10200 286 12200 408
+rect 10200 -36 12200 86
+<< nhighres >>
+rect -1000 86 1000 286
+rect 1240 86 3240 286
+rect 3480 86 5480 286
+rect 5720 86 7720 286
+rect 7960 86 9960 286
+rect 10200 86 12200 286
+<< psubdiffcont >>
+rect -1231 -416 -1153 788
+rect 12353 -416 12431 788
+rect -1093 721 12293 799
+rect -1093 -427 12293 -349
+<< polycontact >>
+rect -987 349 987 395
+rect -987 -23 987 23
+rect 1253 349 3227 395
+rect 1253 -23 3227 23
+rect 3493 349 5467 395
+rect 3493 -23 5467 23
+rect 5733 349 7707 395
+rect 5733 -23 7707 23
+rect 7973 349 9947 395
+rect 7973 -23 9947 23
+rect 10213 349 12187 395
+rect 10213 -23 12187 23
+<< metal1 >>
+rect -998 349 998 395
+rect -998 -23 998 23
+rect 1242 349 3238 395
+rect 1242 -23 3238 23
+rect 3482 349 5478 395
+rect 3482 -23 5478 23
+rect 5722 349 7718 395
+rect 5722 -23 7718 23
+rect 7962 349 9958 395
+rect 7962 -23 9958 23
+rect 10202 349 12198 395
+rect 10202 -23 12198 23
+rect -998 -38 998 38
+rect -998 334 998 410
+rect 1242 -38 3238 38
+rect 1242 334 3238 410
+rect 3482 -38 5478 38
+rect 3482 334 5478 410
+rect 5722 -38 7718 38
+rect 5722 334 7718 410
+rect 7962 -38 9958 38
+rect 7962 334 9958 410
+rect 10202 -38 12198 38
+rect 10202 334 12198 410
+rect -1231 -427 12431 -349
+rect -1231 721 12431 799
+rect -1231 -427 -1153 799
+rect 12353 -427 12431 799
+rect -1231 -427 12431 -349
+rect -1231 721 12431 799
+<< metal2 >>
+rect -998 -38 998 38
+rect -998 334 998 410
+rect 1242 -38 3238 38
+rect 1242 334 3238 410
+rect 3482 -38 5478 38
+rect 3482 334 5478 410
+rect 5722 -38 7718 38
+rect 5722 334 7718 410
+rect 7962 -38 9958 38
+rect 7962 334 9958 410
+rect 10202 -38 12198 38
+rect 10202 334 12198 410
+rect -1231 -427 12431 -349
+rect -1231 721 12431 799
+<< via1 >>
+rect -986 -26 986 26
+rect -986 346 986 398
+rect 1254 -26 3226 26
+rect 1254 346 3226 398
+rect 3494 -26 5466 26
+rect 3494 346 5466 398
+rect 5734 -26 7706 26
+rect 5734 346 7706 398
+rect 7974 -26 9946 26
+rect 7974 346 9946 398
+rect 10214 -26 12186 26
+rect 10214 346 12186 398
+rect -1219 -415 12419 -361
+rect -1219 733 12419 787
+<< labels >>
+flabel metal2 s -998 -38 998 38 0 FreeSans 80 0 0 0 PIP
+port 1 nsew signal bidirectional
+flabel metal2 s -998 334 998 410 0 FreeSans 80 0 0 0 LIP
+port 2 nsew signal bidirectional
+flabel metal2 s 1242 -38 3238 38 0 FreeSans 80 0 0 0 PIN
+port 3 nsew signal bidirectional
+flabel metal2 s 1242 334 3238 410 0 FreeSans 80 0 0 0 LIN
+port 4 nsew signal bidirectional
+flabel metal2 s 3482 -38 5478 38 0 FreeSans 80 0 0 0 PQP
+port 5 nsew signal bidirectional
+flabel metal2 s 3482 334 5478 410 0 FreeSans 80 0 0 0 LQP
+port 6 nsew signal bidirectional
+flabel metal2 s 5722 -38 7718 38 0 FreeSans 80 0 0 0 PQN
+port 7 nsew signal bidirectional
+flabel metal2 s 5722 334 7718 410 0 FreeSans 80 0 0 0 LQN
+port 8 nsew signal bidirectional
+flabel metal2 s 7962 -38 9958 38 0 FreeSans 80 0 0 0 BI
+port 9 nsew signal bidirectional
+flabel metal2 s 7962 334 9958 410 0 FreeSans 80 0 0 0 sIP
+port 10 nsew signal bidirectional
+flabel metal2 s 10202 -38 12198 38 0 FreeSans 80 0 0 0 BQ
+port 11 nsew signal bidirectional
+flabel metal2 s 10202 334 12198 410 0 FreeSans 80 0 0 0 sQP
+port 12 nsew signal bidirectional
+flabel metal2 s -1231 -427 12431 -349 0 FreeSans 80 0 0 0 VSS
+port 13 nsew signal bidirectional
+<< end >>

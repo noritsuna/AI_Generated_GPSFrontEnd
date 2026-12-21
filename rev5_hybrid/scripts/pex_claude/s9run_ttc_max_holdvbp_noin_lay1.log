@@ -1,0 +1,10 @@
+ttc band 0 gain max, RF 0 uV: I(VDD) 39.7 mA, I(VDDV) 25.6 mA; VBG 1.198 V, VCM_BG 0.785, VCM_GM 1.811, VTN 0.9516 V, IBIAS 43.0 uA, VC_HI/VC_LO 0.0/0.0 V
+   VBP at 1u 3.300 2u 1.415 3u 1.415 4u 1.415 5u 1.415 6u 1.415 7u 1.415 8u 1.415 9u 1.415 V; f_VCO 785.639 MHz (-0.003 %), f_IF 4.143 MHz
+   fs: 16.3675 MHz
+   fb: 16.3675 MHz
+   refck: 16.3680 MHz
+/home/noritsuna/GPS/rev5_hybrid/scripts/pex_claude/s9post.py:21: RuntimeWarning: divide by zero encountered in scalar divide
+  print(f"   {nm}: gain from the RF input {20*np.log10(cp/amp):+.2f} dB, I {ai*1e3:.2f} mV / Q {aq*1e3:.2f} mV peak (Q/I {20*np.log10(aq/ai):+.2f} dB, phase {ph:+.1f} deg), "
+   TIA output: gain from the RF input +inf dB, I 0.00 mV / Q 0.00 mV peak (Q/I +2.77 dB, phase -25.1 deg), image 3.7 dB, offset I -7.6 / Q +16.6 mV, common mode 0.789 V, residual rms (after removing the tone) I 0.62 mV
+   ADC input: gain from the RF input +inf dB, I 0.21 mV / Q 0.27 mV peak (Q/I +2.23 dB, phase -63.5 deg), image 11.5 dB, offset I +1.7 / Q +0.9 mV, common mode 2.189 V, residual rms (after removing the tone) I 1.40 mV
+   ADC codes (24 samples): I mean -1.00 |I|=3 0 %, Q mean -1.00 |Q|=3 0 %; tone in the codes: wanted 0.02, image 0.02 (code units)

@@ -1,0 +1,8 @@
+  27 C LNA: gain EMF -> mixer input 8.15 dB (RFIN pin 0.491 of the EMF), NF 1.61 dB, output noise 2.75 nV/rtHz; supply 20.48 mA, NB 0.960 V, PB 2.056 V, LNA outputs 2.61 / 2.32 V
+  85 C LNA: gain EMF -> mixer input 7.44 dB (RFIN pin 0.496 of the EMF), NF 2.45 dB, output noise 2.79 nV/rtHz; supply 27.93 mA, NB 1.032 V, PB 1.941 V, LNA outputs 2.36 / 2.04 V
+  27 C mixer: noise at one IF output pair 33.6 nV/rtHz (mean over 8 LO instants; 33.6 .. 33.6)
+  85 C mixer: noise at one IF output pair 33.1 nV/rtHz (mean over 8 LO instants; 33.1 .. 33.1)
+-- IF chain input noise (ifiq_ac.py tt_tt_tt_<T>_3.3_6_111): 27 C 13.34 nV/rtHz (gain 52.12 dB), 85 C 13.76 nV/rtHz (51.57 dB)
+-- estimate of the SNR loss behind an external LNA + SAW (-154 dBm/Hz = 8.92 nV/rtHz EMF), per mixer output pair, both sidebands of the source noise:
+   27 C: source 8.92 x 9.82 x sqrt(2) = 123.9 nV/rtHz, mixer + IF sqrt(33.6^2 + 13.34^2) = 36.2 -> 0.36 dB
+   85 C: source 8.92 x 3.48 x sqrt(2) = 43.9 nV/rtHz, mixer + IF sqrt(33.1^2 + 13.76^2) = 35.8 -> 2.2 dB   (mixer noise half / double: 1.0 / 5.2 dB)

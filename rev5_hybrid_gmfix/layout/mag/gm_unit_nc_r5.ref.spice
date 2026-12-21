@@ -1,0 +1,10 @@
+.subckt gm_unit_nc_r5 INP INN VTN PBL OUTP OUTN VDD VSS
+XMT1 s1 VTN VSS VSS nfet_03v3 L=2u W=20u nf=4   m=1
+XMT2 s2 VTN VSS VSS nfet_03v3 L=2u W=20u nf=4   m=1
+XM1 OUTN INP s1 VSS nfet_03v3 L=1u W=12u nf=2   m=1
+XM2 OUTP INN s2 VSS nfet_03v3 L=1u W=12u nf=2   m=1
+XMDEG1 s1 INP s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMDEG2 s1 INN s2 VSS nfet_03v3 L=2u W=1u nf=1   m=1
+XMP1 OUTN PBL VDD VDD pfet_03v3 L=2u W=20u nf=4   m=1
+XMP2 OUTP PBL VDD VDD pfet_03v3 L=2u W=20u nf=4   m=1
+.ends

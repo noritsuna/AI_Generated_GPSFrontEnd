@@ -1,0 +1,20 @@
+* NGSPICE file created from cdm_clamp.ext - technology: gf180mcuD
+
+.subckt cdm_clamp_DN OUT VSS
+D0 VSS OUT diode_nd2ps_03v3 pj=12u area=8p
+.ends
+
+.subckt cdm_clamp_DP OUT VDD
+D0 OUT VDD diode_pd2nw_03v3 pj=12u area=8p
+.ends
+
+.subckt cdm_clamp_R2u_0 OUT IN VSS
+X0 IN OUT VSS ppolyf_u_1k r_width=2u r_length=1u
+.ends
+
+.subckt cdm_clamp VSS VDD IN OUT
+XXDN OUT VSS cdm_clamp_DN
+XXDP OUT VDD cdm_clamp_DP
+XXR2u_0 OUT IN VSS cdm_clamp_R2u_0
+.ends
+

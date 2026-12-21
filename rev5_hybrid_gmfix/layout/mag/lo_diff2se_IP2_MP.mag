@@ -1,0 +1,79 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 0
+<< nwell >>
+rect -304 -188 862 1079
+<< pdiff >>
+rect 0 60 558 660
+<< nsubdiff >>
+rect -280 -164 838 -60
+rect -280 951 838 1055
+rect -280 -60 -176 951
+rect 734 -60 838 951
+<< pmos >>
+rect 89 60 145 660
+rect 251 60 307 660
+rect 413 60 469 660
+<< polysilicon >>
+rect 89 660 145 789
+rect 251 660 307 789
+rect 413 660 469 789
+rect 69 789 489 891
+rect 89 0 145 60
+rect 251 0 307 60
+rect 413 0 469 60
+rect -116 0 -60 720
+rect 618 0 674 720
+<< pdiffc >>
+rect 13 73 59 647
+rect 175 73 221 647
+rect 337 73 383 647
+rect 499 73 545 647
+<< nsubdiffcont >>
+rect -267 -140 -189 1031
+rect 747 -140 825 1031
+rect -129 964 687 1042
+rect -129 -151 687 -73
+<< polycontact >>
+rect 82 802 476 878
+<< metal1 >>
+rect 13 62 59 658
+rect 175 62 221 658
+rect 337 62 383 658
+rect 499 62 545 658
+rect -2 238 74 322
+rect 322 238 398 322
+rect 160 378 236 462
+rect 484 378 560 462
+rect 71 802 487 878
+rect -267 -151 825 -73
+rect -267 964 825 1042
+rect -267 -151 -189 1042
+rect 747 -151 825 1042
+rect -267 -151 825 -73
+rect -267 964 825 1042
+<< metal2 >>
+rect 160 378 560 462
+rect 82 802 476 878
+rect -267 -151 825 -73
+rect -267 964 825 1042
+rect -267 238 825 322
+<< via1 >>
+rect 10 250 62 310
+rect 334 250 386 310
+rect 172 390 224 450
+rect 496 390 548 450
+rect 94 814 464 866
+rect -255 -139 813 -85
+rect -255 976 813 1030
+rect -254 250 -202 310
+rect 760 250 812 310
+<< labels >>
+flabel metal2 s 160 378 560 462 0 FreeSans 80 0 0 0 cp
+port 1 nsew signal bidirectional
+flabel metal2 s 82 802 476 878 0 FreeSans 80 0 0 0 bp
+port 2 nsew signal bidirectional
+flabel metal2 s -267 -151 825 -73 0 FreeSans 80 0 0 0 VDD
+port 3 nsew signal bidirectional
+<< end >>

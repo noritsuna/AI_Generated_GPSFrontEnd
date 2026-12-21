@@ -1,0 +1,95 @@
+* NGSPICE file created from maneatis_cell.ext - technology: gf180mcuD
+
+.subckt maneatis_cell_MP1B_MP2B OUTN OUTP VBP VDD
+X0 VDD VBP OUTN VDD pfet_03v3 ad=0.9275p pd=4.03u as=0.9275p ps=4.03u w=3.5u l=0.28u
+X1 OUTN VBP VDD VDD pfet_03v3 ad=0.9275p pd=4.03u as=1.5575p ps=7.89u w=3.5u l=0.28u
+X2 VDD VBP OUTP VDD pfet_03v3 ad=1.5575p pd=7.89u as=0.9275p ps=4.03u w=3.5u l=0.28u
+X3 OUTP VBP VDD VDD pfet_03v3 ad=0.9275p pd=4.03u as=0.9275p ps=4.03u w=3.5u l=0.28u
+.ends
+
+.subckt maneatis_cell_CB1A OUTP c1a
+X0 OUTP c1a cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X1 OUTP c1a cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+.ends
+
+.subckt maneatis_cell_CB1B c1b OUTN
+X0 c1b OUTN cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X1 c1b OUTN cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+.ends
+
+.subckt maneatis_cell_CB0A OUTP c0a
+X0 OUTP c0a cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+.ends
+
+.subckt maneatis_cell_CB0B c0b OUTN
+X0 c0b OUTN cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+.ends
+
+.subckt maneatis_cell_SWB0 c0b c0a B0N VSS
+X0 c0b B0N c0a VSS nfet_03v3 ad=0.795p pd=3.53u as=0.795p ps=3.53u w=3u l=0.28u
+X1 c0a B0N c0b VSS nfet_03v3 ad=0.795p pd=3.53u as=1.335p ps=6.89u w=3u l=0.28u
+X2 c0b B0N c0a VSS nfet_03v3 ad=1.335p pd=6.89u as=0.795p ps=3.53u w=3u l=0.28u
+X3 c0a B0N c0b VSS nfet_03v3 ad=0.795p pd=3.53u as=0.795p ps=3.53u w=3u l=0.28u
+.ends
+
+.subckt maneatis_cell_SWB1 c1b c1a B1N VSS
+X0 c1b B1N c1a VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 c1a B1N c1b VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X2 c1b B1N c1a VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X3 c1a B1N c1b VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt maneatis_cell_MN1_MN2 t OUTN OUTP INP INN VSS
+X0 t INN OUTP VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 t INN OUTP VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X2 OUTN INP t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X3 OUTP INN t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X4 t INN OUTP VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X5 t INP OUTN VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X6 OUTN INP t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X7 OUTP INN t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X8 OUTP INN t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X9 t INP OUTN VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X10 t INP OUTN VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X11 OUTN INP t VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt maneatis_cell_MTAIL t VBN VSS
+X0 t VBN VSS VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X1 t VBN VSS VSS nfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X2 VSS VBN t VSS nfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+X3 t VBN VSS VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X4 t VBN VSS VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X5 VSS VBN t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X6 VSS VBN t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X7 t VBN VSS VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X8 VSS VBN t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X9 t VBN VSS VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X10 VSS VBN t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X11 VSS VBN t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X12 VSS VBN t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X13 t VBN VSS VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X14 t VBN VSS VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X15 VSS VBN t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt maneatis_cell_MP1D_MP2D OUTN OUTP VDD
+X0 VDD OUTP OUTP VDD pfet_03v3 ad=1.5575p pd=7.89u as=0.9275p ps=4.03u w=3.5u l=0.28u
+X1 OUTN OUTN VDD VDD pfet_03v3 ad=0.9275p pd=4.03u as=1.5575p ps=7.89u w=3.5u l=0.28u
+X2 OUTP OUTP VDD VDD pfet_03v3 ad=0.9275p pd=4.03u as=0.9275p ps=4.03u w=3.5u l=0.28u
+X3 VDD OUTN OUTN VDD pfet_03v3 ad=0.9275p pd=4.03u as=0.9275p ps=4.03u w=3.5u l=0.28u
+.ends
+
+.subckt maneatis_cell VSS VDD INP INN VBP VBN B0N B1N OUTP OUTN
+XXMP1B_MP2B OUTN OUTP VBP VDD maneatis_cell_MP1B_MP2B
+XXCB1A OUTP XSWB1/c1a maneatis_cell_CB1A
+XXCB1B XSWB1/c1b OUTN maneatis_cell_CB1B
+XXCB0A OUTP XSWB0/c0a maneatis_cell_CB0A
+XXCB0B XSWB0/c0b OUTN maneatis_cell_CB0B
+XXSWB0 XSWB0/c0b XSWB0/c0a B0N VSS maneatis_cell_SWB0
+XXSWB1 XSWB1/c1b XSWB1/c1a B1N VSS maneatis_cell_SWB1
+XXMN1_MN2 XMTAIL/t OUTN OUTP INP INN VSS maneatis_cell_MN1_MN2
+XXMTAIL XMTAIL/t VBN VSS maneatis_cell_MTAIL
+XXMP1D_MP2D OUTN OUTP VDD maneatis_cell_MP1D_MP2D
+.ends
+

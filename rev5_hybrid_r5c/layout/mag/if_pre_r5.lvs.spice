@@ -1,0 +1,163 @@
+* NGSPICE file created from if_pre_r5.ext - technology: gf180mcuD
+
+.subckt if_pre_r5_MPR pbv VDD
+X0 pbv pbv VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X1 VDD pbv pbv VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt if_pre_r5_MN_LOC_MTR IREF pbv VSS
+X0 IREF IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X1 VSS IREF pbv VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X2 pbv IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 VSS IREF IREF VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt vga_fix_r5_MT t NB VSS
+X0 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X1 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X2 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X4 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X5 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X6 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X7 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X8 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X9 VSS NB t VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X10 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X11 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X12 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X13 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X14 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X15 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X16 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X17 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X18 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X19 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X20 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X21 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X22 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X23 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X24 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X25 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X26 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X27 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X28 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X29 VSS NB t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X30 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X31 t NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt vga_fix_r5_M1_M2 t OUTN OUTP INP INN VSS
+X0 t INN OUTP VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X1 OUTP INN t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X2 t INP OUTN VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X3 OUTN INP t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X4 OUTP INN t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X5 OUTP INN t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X6 t INN OUTP VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X7 OUTN INP t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X8 OUTN INP t VSS nfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.5u
+X9 t INP OUTN VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X10 OUTP INN t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X11 t INN OUTP VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X12 t INP OUTN VSS nfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.5u
+X13 t INN OUTP VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X14 t INP OUTN VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X15 OUTN INP t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+.ends
+
+.subckt vga_fix_r5_MPDN_MPDP OUTN OUTP VDD
+X0 VDD OUTP OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X1 VDD OUTP OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X2 OUTP OUTP VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X3 OUTN OUTN VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X4 VDD OUTN OUTN VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+X5 OUTP OUTP VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X6 OUTN OUTN VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X7 VDD OUTN OUTN VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt vga_fix_r5_MPCN_MPCP OUTN OUTP PBV VDD
+X0 OUTP PBV VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X1 VDD PBV OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X2 OUTN PBV VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X3 VDD PBV OUTN VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X4 OUTP PBV VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X5 OUTN PBV VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X6 VDD PBV OUTN VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X7 OUTN PBV VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X8 OUTN PBV VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X9 OUTN PBV VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X10 VDD PBV OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X11 VDD PBV OUTN VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+X12 VDD PBV OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X13 VDD PBV OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X14 OUTP PBV VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X15 OUTP PBV VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X16 VDD PBV OUTN VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X17 OUTP PBV VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X18 VDD PBV OUTN VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X19 VDD PBV OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X20 VDD PBV OUTN VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X21 OUTP PBV VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X22 OUTN PBV VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X23 VDD PBV OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt vga_fix_r5 VDD INP INN NB PBV OUTP OUTN VSS
+XXMT XMT/t NB VSS vga_fix_r5_MT
+XXM1_M2 XMT/t OUTN OUTP INP INN VSS vga_fix_r5_M1_M2
+XXMPDN_MPDP OUTN OUTP VDD vga_fix_r5_MPDN_MPDP
+XXMPCN_MPCP OUTN OUTP PBV VDD vga_fix_r5_MPCN_MPCP
+.ends
+
+.subckt if_pre_r5_R1u_0 pbv g1p g1n VSS
+X0 a_320_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X1 a_3260_2086# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X2 a_7040_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X3 a_3260_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X4 a_5360_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X5 a_1580_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X6 a_8300_2086# g1p VSS ppolyf_u_1k r_width=1u r_length=10u
+X7 a_5360_2086# a_4520_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X8 a_8300_2086# a_7460_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X9 a_1580_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X10 a_3680_2086# a_4520_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X11 a_320_2086# pbv VSS ppolyf_u_1k r_width=1u r_length=10u
+X12 a_6620_2086# a_7460_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X13 a_3680_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X14 a_6620_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X15 a_2000_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X16 a_8720_2086# g1n VSS ppolyf_u_1k r_width=1u r_length=10u
+X17 a_4940_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X18 a_8720_2086# a_7880_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X19 a_4940_2086# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X20 a_n100_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X21 a_7040_2086# a_7880_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X22 a_2000_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X23 a_n100_2086# pbv VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt if_pre_r5_CPBV pbv VDD
+X0 pbv VDD cap_mim_2f0_m4m5_noshield c_width=35u c_length=35u
+.ends
+
+.subckt if_pre_r5_CC1 g1p INP
+X0 g1p INP cap_mim_2f0_m4m5_noshield c_width=45u c_length=45u
+.ends
+
+.subckt if_pre_r5_CC2 g1n INN
+X0 g1n INN cap_mim_2f0_m4m5_noshield c_width=45u c_length=45u
+.ends
+
+.subckt if_pre_r5 VSS VDD INP INN IREF OUTP OUTN
+XXMPR XP2/PBV VDD if_pre_r5_MPR
+XXMN_LOC_MTR IREF XP2/PBV VSS if_pre_r5_MN_LOC_MTR
+XXP1 VDD XP1/INP XP1/INN IREF XP2/PBV XP2/INP XP2/INN VSS vga_fix_r5
+XXP2 VDD XP2/INP XP2/INN IREF XP2/PBV OUTP OUTN VSS vga_fix_r5
+XXR1u_0 XP2/PBV XP1/INP XP1/INN VSS if_pre_r5_R1u_0
+XXCPBV XP2/PBV VDD if_pre_r5_CPBV
+XXCC1 XP1/INP INP if_pre_r5_CC1
+XXCC2 XP1/INN INN if_pre_r5_CC2
+.ends
+

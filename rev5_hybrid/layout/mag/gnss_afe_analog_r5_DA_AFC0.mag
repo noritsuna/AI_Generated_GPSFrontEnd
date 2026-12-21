@@ -1,0 +1,44 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 0
+<< pwell >>
+rect -248 -248 1048 648
+<< psubdiff >>
+rect -224 -224 1024 -120
+rect -224 520 1024 624
+rect -224 -120 -120 520
+rect 920 -120 1024 520
+<< ndiode >>
+rect 0 0 800 400
+<< psubdiffcont >>
+rect -211 -200 -133 600
+rect 933 -200 1011 600
+rect -73 533 873 611
+rect -73 -211 873 -133
+<< ndiodec >>
+rect 13 13 787 387
+<< metal1 >>
+rect 0 0 800 400
+rect 0 0 800 400
+rect -211 -211 1011 -133
+rect -211 533 1011 611
+rect -211 -211 -133 611
+rect 933 -211 1011 611
+rect -211 -211 1011 -133
+rect -211 533 1011 611
+<< metal2 >>
+rect 0 0 800 400
+rect 0 0 800 400
+rect -211 -211 1011 -133
+rect -211 533 1011 611
+<< via1 >>
+rect 12 12 788 388
+rect -199 -199 999 -145
+rect -199 545 999 599
+<< labels >>
+flabel metal2 s 0 0 800 400 0 FreeSans 80 0 0 0 afc0_c
+port 1 nsew signal bidirectional
+flabel metal2 s -211 -211 1011 -133 0 FreeSans 80 0 0 0 VSS
+port 2 nsew signal bidirectional
+<< end >>

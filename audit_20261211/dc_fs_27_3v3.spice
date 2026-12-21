@@ -1,0 +1,60 @@
+* Full-chip DC Operating Point Audit (fs_27_3v3)
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice fs
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.include /home/noritsuna/GPS/rev5_hybrid_gmfix/layout/mag/gnss_afe_analog_r5.ref.spice
+.temp 27
+.option gmin=1e-12 reltol=1e-4
+
+VVDD  vdd  0 3.3
+VVDDV vddv 0 3.3
+VREF  refin 0 1.65
+* AC-coupled RFIN: DC open (10G bleed) so XRS sets natural self-bias
+RRFIN rfin 0 10G
+* Nominal operating mode after reset: min gain 000000, band 00, AFC=0x80, SC nominal (BWK=1,BWN=0), AM0=1 (VCM_BG)
+VG1A ig1a 0 0
+VG1B ig1b 0 0
+VG2A ig2a 0 0
+VG2B ig2b 0 0
+VG3A ig3a 0 0
+VG3B ig3b 0 0
+VB0  b0   0 0
+VB1  b1   0 0
+VA0  afc0 0 0
+VA1  afc1 0 0
+VA2  afc2 0 0
+VA3  afc3 0 0
+VA4  afc4 0 0
+VA5  afc5 0 0
+VA6  afc6 0 0
+VA7  afc7 0 3.3
+VICP icp2 0 0
+VBWK bwk  0 3.3
+VBWN bwn  0 0
+VTA0 ta0  0 0
+VTA1 ta1  0 0
+VTA2 ta2  0 0
+VAM0 am0  0 3.3
+VAM1 am1  0 0
+VAM2 am2  0 0
+VAM3 am3  0 0
+RIB  ibias 0 10k
+
+XDUT rfin refin ig1a ig1b ig2a ig2b ig3a ig3b b0 b1
++ afc0 afc1 afc2 afc3 afc4 afc5 afc6 afc7 icp2 bwk bwn
++ ta0 ta1 ta2 am0 am1 am2 am3
++ i_sign i_mag q_sign q_mag clkout afcout vctrl vc_hi vc_lo
++ ati atq amux vbgt ibias fbt reft vddv vdd 0 gnss_afe_analog_r5
+
+.control
+set width=250
+set nomoremode
+op
+print v(vbgt) v(ibias) v(rfin) v(vctrl) v(afcout) v(xdut.vcm_bg) v(xdut.vcm_gm) v(xdut.vbp) v(xdut.vtn) v(xdut.lna_p) v(xdut.lna_n) v(xdut.gm_p) v(xdut.gm_n) v(xdut.tia_ip) v(xdut.aip) i(vvdd) i(vvddv)
+show m : id vgs vds vth vdsat gm gds
+quit
+.endc
+.end

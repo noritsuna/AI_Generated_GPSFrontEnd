@@ -1,0 +1,12 @@
+fix load Lbw 1.5 Lg 0.0 C 1.8 L 3.6 tt: S11 -29.95 dB (min -30.5 at nan GHz), Zin  48.3  +2.6j, LNA out +11.86 dB
+fix load Lbw 1.5 Lg 0.0 C 1.8 L 3.6 ss: S11 -18.68 dB (min -20.8 at 1.68 GHz), Zin  40.8  +5.2j, LNA out +11.35 dB
+fix load Lbw 1.5 Lg 0.0 C 1.8 L 3.6 ff: S11 -23.43 dB (min -45.9 at 1.45 GHz), Zin  57.2  +0.6j, LNA out +11.89 dB
+fix load Lbw 1.5 Lg 0.5 C 1.8 L 3.3 tt: S11 -26.12 dB (min -26.3 at nan GHz), Zin  47.7  +4.2j, LNA out +11.94 dB
+fix load Lbw 1.5 Lg 0.5 C 1.8 L 3.3 ss: S11 -17.86 dB (min -19.0 at 1.66 GHz), Zin  40.7  +7.0j, LNA out +11.46 dB
+fix load Lbw 1.5 Lg 0.5 C 1.8 L 3.3 ff: S11 -25.32 dB (min -38.3 at nan GHz), Zin  55.4  +1.8j, LNA out +11.97 dB
+fix load Lbw 1.0 Lg 0.5 C 1.8 L 3.9 tt: S11 -26.68 dB (min -26.8 at nan GHz), Zin  49.6  +4.6j, LNA out +11.93 dB
+fix load Lbw 1.0 Lg 0.5 C 1.8 L 3.9 ss: S11 -18.68 dB (min -19.3 at 1.63 GHz), Zin  42.4  +7.7j, LNA out +11.46 dB
+fix load Lbw 1.0 Lg 0.5 C 1.8 L 3.9 ff: S11 -22.77 dB (min -38.8 at nan GHz), Zin  57.6  +1.8j, LNA out +11.94 dB
+fix load Lbw 2.0 Lg 0.5 C 2.0 L 2.7 tt: S11 -28.47 dB (min -56.2 at 1.63 GHz), Zin  46.4  -0.4j, LNA out +11.95 dB
+fix load Lbw 2.0 Lg 0.5 C 2.0 L 2.7 ss: S11 -18.69 dB (min -24.1 at 1.69 GHz), Zin  40.0  +3.2j, LNA out +11.47 dB
+fix load Lbw 2.0 Lg 0.5 C 2.0 L 2.7 ff: S11 -25.84 dB (min -29.2 at 1.51 GHz), Zin  53.5  -4.0j, LNA out +11.97 dB

@@ -1,0 +1,147 @@
+* NGSPICE file created from r2r_buf_flat.ext - technology: gf180mcuD
+
+.subckt r2r_buf_flat VSS VDD IN IREF OUT
+X0 a_2169_6220# IN a_5949_2049# VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X1 VSS a_5949_2049# a_5949_2049# VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X2 OUT.t0 a_5949_2049# VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X3 a_1540_1419# IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X4 VDD a_1829_1419# a_1829_1419# VDD pfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=1u
+X5 VDD a_1749_7929# a_2169_6220# VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X6 OUT.t0 a_5949_2049# VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X7 VDD a_1829_1419# a_1829_1419# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X8 VDD a_1749_7929# a_1749_7929# VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X9 OUT.t0 a_1829_1419# VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X10 VSS IREF IREF VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X11 a_2169_6220# a_1749_7929# VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X12 a_1540_1419# IN a_1829_1419# VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X13 OUT.t0 a_1829_1419# VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X14 a_1749_7929# a_1749_7929# VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X15 VDD a_1749_7929# a_2169_6220# VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X16 a_1829_1419# IN a_1540_1419# VSS nfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=1u
+X17 a_1829_1419# a_1829_1419# VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X18 VDD a_1829_1419# a_1829_1419# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X19 a_1749_7929# a_1749_7929# VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X20 a_1540_1419# OUT.t0 OUT.t0 VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X21 OUT.t0 OUT.t0 a_1540_1419# VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X22 a_1829_1419# a_1829_1419# VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=1u
+X23 VDD a_1829_1419# a_1829_1419# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X24 OUT.t0 a_1829_1419# VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X25 VDD a_1829_1419# OUT.t0 VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X26 a_1829_1419# a_1829_1419# VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X27 a_1540_1419# IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X28 a_2169_6220# a_1749_7929# VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X29 a_5949_2049# IN a_2169_6220# VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X30 a_1540_1419# OUT.t0 OUT.t0 VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X31 a_1829_1419# IN a_1540_1419# VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X32 a_1540_1419# IN a_1829_1419# VSS nfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=1u
+X33 VDD a_1829_1419# OUT.t0 VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X34 a_1829_1419# a_1829_1419# VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X35 a_2169_6220# a_1749_7929# VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X36 a_2169_6220# OUT.t0 OUT.t0 VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X37 VSS IREF a_1540_1419# VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X38 OUT.t0 a_1829_1419# VDD VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X39 VDD a_1829_1419# OUT.t0 VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X40 a_2169_6220# OUT.t0 OUT.t0 VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X41 a_2169_6220# IN a_5949_2049# VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=1u
+X42 VDD a_1829_1419# OUT.t0 VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X43 VSS IREF a_1749_7929# VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X44 OUT.t0 OUT.t0 a_2169_6220# VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X45 OUT.t13 VSS cap_mim_2f0_m4m5_noshield c_width=25u c_length=25u
+X46 IREF IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X47 a_2169_6220# IN a_5949_2049# VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X48 OUT.t0 OUT.t0 a_1540_1419# VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X49 a_5949_2049# a_5949_2049# VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X50 a_2169_6220# OUT.t0 OUT.t0 VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X51 OUT.t0 OUT.t0 a_2169_6220# VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X52 a_5949_2049# a_5949_2049# VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=1u
+X53 a_2169_6220# IN a_5949_2049# VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X54 OUT.t0 OUT.t0 a_2169_6220# VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X55 VSS IREF a_1540_1419# VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X56 a_1749_7929# IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X57 VDD a_1749_7929# a_2169_6220# VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X58 OUT.t0 OUT.t0 a_2169_6220# VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X59 a_5949_2049# IN a_2169_6220# VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X60 VSS a_5949_2049# OUT.t0 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X61 a_5949_2049# IN a_2169_6220# VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X62 VSS a_5949_2049# OUT.t0 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X63 VDD a_1749_7929# a_1749_7929# VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X64 a_5949_2049# IN a_2169_6220# VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=1u
+X65 a_2169_6220# OUT.t0 OUT.t0 VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=1u
+X66 VSS a_5949_2049# a_5949_2049# VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=1u
+X67 a_2169_6220# a_1749_7929# VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X68 VDD a_1749_7929# a_2169_6220# VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+C0 a_2169_6220# a_1749_7929# 3.7068f
+C1 a_2169_6220# a_14828_6399# 0.13273f
+C2 VDD OUT 9.94854f
+C3 IN a_1540_1419# 0.85965f
+C4 a_1829_1419# a_1540_1419# 1.41817f
+C5 IREF a_1749_7929# 0.96799f
+C6 a_5620_1120# OUT 0.01349f
+C7 VDD a_9960_1120# 1.21522f
+C8 OUT a_1540_1419# 1.81128f
+C9 IN a_5949_2049# 1.47754f
+C10 a_1829_1419# a_5949_2049# 0.18353f
+C11 a_1829_1419# IN 0.66944f
+C12 a_2169_6220# a_7884_6160# 0.05556f
+C13 OUT a_5949_2049# 2.49028f
+C14 IN OUT 1.30315f
+C15 a_1829_1419# OUT 3.46949f
+C16 a_1829_1419# a_9960_1120# 0.01168f
+C17 a_2169_6220# VDD 6.13912f
+C18 a_1749_7929# a_7884_6160# 0.03008f
+C19 OUT a_9960_1120# 0.01349f
+C20 IREF a_7240_11340# 0.07184f
+C21 a_2169_6220# a_1540_1419# 0.11172f
+C22 a_4120_1359# a_1540_1419# 0.15638f
+C23 VDD a_9540_6399# 1.49682f
+C24 a_1749_7929# VDD 18.6073f
+C25 IREF a_1540_1419# 1.66993f
+C26 a_14828_6399# VDD 1.49682f
+C27 a_15248_1120# VDD 1.21522f
+C28 OUT a_8460_1120# 0.01349f
+C29 a_1749_7929# a_1540_1419# 0.59707f
+C30 a_2169_6220# a_5949_2049# 3.03572f
+C31 a_2169_6220# IN 1.66558f
+C32 a_4120_1359# a_1829_1419# 0.01798f
+C33 a_2169_6220# OUT 3.50105f
+C34 VDD a_1220_6160# 3.38049f
+C35 a_9540_6399# a_5949_2049# 0.01489f
+C36 a_4120_1359# OUT 0.01324f
+C37 a_1749_7929# a_5949_2049# 0.09357f
+C38 IN a_9540_6399# 0.01476f
+C39 IREF OUT 0.70398f
+C40 VDD a_7884_6160# 3.35075f
+C41 a_1749_7929# OUT 0.03932f
+C42 VDD a_1540_1419# 1.01008f
+C43 a_7884_6160# a_5949_2049# 0.01785f
+C44 a_1280_1359# a_1540_1419# 0.13273f
+C45 VDD a_5949_2049# 1.34713f
+C46 VDD IN 8.28456f
+C47 a_1829_1419# VDD 14.0103f
+C48 a_2169_6220# a_9540_6399# 0.17741f
+R0 OUT.t0 OUT.t13 34.021
+R1 OUT OUT.t0 18.5195
+C49 OUT VSS 32.85863f
+C50 IN VSS 11.4259f
+C51 IREF VSS 15.5724f
+C52 VDD VSS 0.16558p
+C53 a_15248_1120# VSS 0.1192f
+C54 a_9960_1120# VSS 0.1192f
+C55 a_8460_1120# VSS 1.33475f
+C56 a_5620_1120# VSS 1.33475f
+C57 a_4120_1359# VSS 1.65005f
+C58 a_1829_1419# VSS 2.83729f ; **FLOATING
+C59 a_1280_1359# VSS 1.65005f
+C60 a_14828_6399# VSS 0.15365f
+C61 a_5949_2049# VSS 9.88811f ; **FLOATING
+C62 a_9540_6399# VSS 0.15365f
+C63 a_7884_6160# VSS 0.22758f
+C64 a_2169_6220# VSS 2.2863f ; **FLOATING
+C65 a_1220_6160# VSS 0.22758f
+C66 a_11880_11340# VSS 3.60235f ; **FLOATING
+C67 a_1749_7929# VSS 5.45632f ; **FLOATING
+C68 a_1540_1419# VSS 8.20538f ; **FLOATING
+C69 a_7240_11340# VSS 3.60234f
+C70 OUT.t13 VSS 19.3576f ; **FLOATING
+C71 OUT.t0 VSS 3.9003f ; **FLOATING
+.ends

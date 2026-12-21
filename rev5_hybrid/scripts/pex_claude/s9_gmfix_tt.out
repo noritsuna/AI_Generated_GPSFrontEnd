@@ -1,0 +1,24 @@
+== fixed Gm (schematic Gm + 10k/35um), VBP held, no input
+s9_ttc_max_gmfix_holdvbp_noin.txt
+  TIA 0.3-10 MHz: +5.074 MHz 0.6 uV, +7.858 MHz 0.5 uV, -8.621 MHz 0.4 uV, +9.995 MHz 0.4 uV, +8.907 MHz 0.3 uV, +0.381 MHz 0.3 uV
+  TIA 10-30 MHz: +24.147 MHz 1.1 uV, +16.365 MHz 0.9 uV, -16.365 MHz 0.9 uV, +19.169 MHz 0.4 uV, +10.071 MHz 0.4 uV
+  ADC 0.3-10 MHz: -0.305 MHz 2.07 mV, +0.401 MHz 1.72 mV, +5.074 MHz 1.61 mV, +4.101 MHz 0.76 mV, +2.823 MHz 0.52 mV, +1.907 MHz 0.38 mV
+  band sums (complex, amplitude): TIA 1.5-3 0.3 uV, 3-5 0.5 uV, 5-7 0.6 uV; ADC 1.5-3 0.6 mV, 3-5 1.4 mV, 5-7 1.3 mV
+== fixed Gm, PLL closed, RF 1 uV
+s9_ttc_max_gmfix.txt
+  TIA 0.3-10 MHz: +4.082 MHz 155.1 uV, +3.319 MHz 6.6 uV, +4.864 MHz 3.8 uV, -3.643 MHz 3.1 uV, -7.210 MHz 1.7 uV, -0.305 MHz 1.6 uV
+  TIA 10-30 MHz: +19.989 MHz 5.2 uV, -20.027 MHz 4.1 uV, -12.741 MHz 3.6 uV, +12.722 MHz 3.1 uV, -12.035 MHz 1.4 uV
+  ADC 0.3-10 MHz: +4.082 MHz 686.71 mV, +8.163 MHz 166.04 mV, -8.163 MHz 115.41 mV, +2.041 MHz 73.09 mV, +6.104 MHz 72.17 mV, -2.022 MHz 34.62 mV
+  band sums (complex, amplitude): TIA 1.5-3 1.2 uV, 3-5 154.5 uV, 5-7 1.6 uV; ADC 1.5-3 81.9 mV, 3-5 686.0 mV, 5-7 75.2 mV
+   VBP at 1u 2.162 2u 1.711 3u 1.397 4u 1.421 5u 1.414 6u 1.415 7u 1.415 8u 1.416 9u 1.415 V; f_VCO 785.669 MHz (+0.001 %), f_IF 4.081 MHz
+   TIA output: gain from the RF input +43.86 dB, I 0.16 mV / Q 0.16 mV peak (Q/I +0.03 dB, phase -90.2 deg), image 52.1 dB, offset I -9.1 / Q +14.7 mV, common mode 0.789 V, residual rms (after removing the tone) I 0.62 mV
+   ADC input: gain from the RF input +116.78 dB, I 669.83 mV / Q 711.40 mV peak (Q/I +0.52 dB, phase -87.9 deg), image 29.1 dB, offset I -1.5 / Q +3.6 mV, common mode 2.299 V, residual rms (after removing the tone) I 187.93 mV
+   ADC codes (24 samples): I mean -0.42 |I|=3 62 %, Q mean -0.50 |Q|=3 62 %; tone in the codes: wanted 3.19, image 0.08 (code units)
+== fixed Gm, PLL closed, no input (baseline s9_ttc_max_noin: ADC tone 48.05 mV, residual rms 130.35 mV)
+s9_ttc_max_gmfix_noin.txt
+  TIA 0.3-10 MHz: +3.605 MHz 4.0 uV, -3.605 MHz 2.9 uV, -7.172 MHz 2.1 uV, -7.877 MHz 0.9 uV, +2.899 MHz 0.8 uV, +9.270 MHz 0.8 uV
+  TIA 10-30 MHz: +20.027 MHz 5.4 uV, -20.008 MHz 4.1 uV, -12.703 MHz 3.8 uV, +12.722 MHz 3.3 uV, +20.733 MHz 1.2 uV
+  ADC 0.3-10 MHz: +3.681 MHz 10.13 mV, +0.305 MHz 4.53 mV, -0.401 MHz 3.60 mV, +2.975 MHz 2.81 mV, +4.406 MHz 2.30 mV, +2.213 MHz 0.97 mV
+  band sums (complex, amplitude): TIA 1.5-3 0.8 uV, 3-5 5.5 uV, 5-7 1.8 uV; ADC 1.5-3 2.1 mV, 3-5 11.5 mV, 5-7 0.9 mV
+   ADC input: gain from the RF input +inf dB, I 1.78 mV / Q 2.03 mV peak (Q/I +1.12 dB, phase -86.4 deg), image 22.9 dB, offset I -2.0 / Q +2.1 mV, common mode 2.189 V, residual rms (after removing the tone) I 9.93 mV
+   ADC codes (24 samples): I mean -1.00 |I|=3 0 %, Q mean -1.00 |Q|=3 0 %; tone in the codes: wanted 0.00, image 0.00 (code units)

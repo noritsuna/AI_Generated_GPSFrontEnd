@@ -1,0 +1,38 @@
+s9_ttc_max_par_holdvbp_noin_lay1.txt
+  TIA 0.3-10 MHz: +3.796 MHz 994.4 uV, -3.891 MHz 108.1 uV, +5.760 MHz 104.9 uV, +4.501 MHz 98.7 uV, +1.907 MHz 55.8 uV, +2.747 MHz 48.1 uV
+  TIA 10-30 MHz: +16.327 MHz 2127.0 uV, -16.327 MHz 2043.7 uV, -28.973 MHz 351.4 uV, -28.267 MHz 296.6 uV, -12.531 MHz 225.9 uV
+  ADC 0.3-10 MHz: +3.815 MHz 1864.89 mV, +4.520 MHz 118.16 mV, +3.109 MHz 109.12 mV, +5.741 MHz 86.54 mV, +1.831 MHz 81.63 mV, -9.480 MHz 62.47 mV
+  band sums (complex, amplitude): TIA 1.5-3 71.7 uV, 3-5 980.6 uV, 5-7 119.4 uV; ADC 1.5-3 88.1 mV, 3-5 1876.2 mV, 5-7 85.8 mV
+  per node (real signals, amplitude) at 3.815 MHz and 16.327 MHz; mean
+    vbp: 0.0 uV, 0.0 uV; mean 1.4151
+    vtn: 38.2 uV, 143.3 uV; mean 0.9532
+    vcm_bg: 6655.0 uV, 143.0 uV; mean 0.7802
+    vbg_mon: 41.5 uV, 36.3 uV; mean 1.1892
+    vcm_gm: 15.0 uV, 2444.9 uV; mean 1.8101
+    fs: 81.2 uV, 2092459.1 uV; mean 1.6490
+    fb: 12.4 uV, 2096092.4 uV; mean 1.6485
+    refck: 26.7 uV, 2096290.8 uV; mean 1.6603
+    tia_ip: 5273.0 uV, 1302.4 uV; mean 0.7910
+    tia_in: 5891.5 uV, 1533.2 uV; mean 0.7765
+    tia_qp: 5913.3 uV, 1395.9 uV; mean 0.7918
+    tia_qn: 5178.8 uV, 1677.1 uV; mean 0.7757
+    aip: 925912.0 uV, 7317.7 uV; mean 2.5466
+    ain: 937658.1 uV, 12758.0 uV; mean 2.4862
+    aqp: 927472.2 uV, 4481.9 uV; mean 2.5221
+    aqn: 938839.8 uV, 8714.1 uV; mean 2.5099
+    I_SIGN: 1912623.0 uV, 2720.7 uV; mean 1.7251
+    I_MAG: 231520.5 uV, 8842.9 uV; mean 3.1609
+    Q_SIGN: 1898194.4 uV, 2032.0 uV; mean 1.6580
+    Q_MAG: 131983.8 uV, 3056.0 uV; mean 3.0261
+    p0: 30.9 uV, 39.7 uV; mean 1.7884
+    p2: 22.4 uV, 217.0 uV; mean 1.7811
+    VCTRL: 0.2 uV, 0.7 uV; mean 1.4157
+    VC_HI: 0.4 uV, 9.9 uV; mean 0.0022
+    VC_LO: 0.4 uV, 154.6 uV; mean 0.0022
+    IBIAS: 91.1 uV, 1.6 uV; mean 0.4265
+    VBGT: 9.7 uV, 1.6 uV; mean 1.1892
+    i(VVDD): 11.1 uV, 133.8 uV; mean -0.0395
+    i(VVDDV): 1.1 uV, 60.6 uV; mean -0.0258
+    VSS: 0.4 uV, 9.9 uV; mean 0.0022
+    VDD: 1.2 uV, 24.6 uV; mean 3.2961
+    VDDV: 0.1 uV, 11.1 uV; mean 3.2974

@@ -1,0 +1,38 @@
+s9_ttc_max_par_dadc_lay1.txt
+  TIA 0.3-10 MHz: +3.948 MHz 172.7 uV, -3.967 MHz 83.1 uV, -4.845 MHz 75.9 uV, +4.807 MHz 72.8 uV, -0.343 MHz 63.5 uV, +0.420 MHz 45.8 uV
+  TIA 10-30 MHz: +16.365 MHz 2026.5 uV, -16.365 MHz 1923.0 uV, -11.482 MHz 84.3 uV, +17.147 MHz 67.2 uV, -12.360 MHz 64.1 uV
+  ADC 0.3-10 MHz: +4.005 MHz 739.44 mV, +4.749 MHz 395.46 mV, +5.455 MHz 222.61 mV, +3.300 MHz 153.69 mV, +7.877 MHz 99.36 mV, +8.793 MHz 98.37 mV
+  band sums (complex, amplitude): TIA 1.5-3 46.4 uV, 3-5 226.0 uV, 5-7 83.2 uV; ADC 1.5-3 137.4 mV, 3-5 819.3 mV, 5-7 251.4 mV
+  per node (real signals, amplitude) at 4.005 MHz and 16.365 MHz; mean
+    vbp: 17.3 uV, 221.3 uV; mean 1.4126
+    vtn: 23.0 uV, 150.9 uV; mean 0.9536
+    vcm_bg: 48.3 uV, 42.1 uV; mean 0.7806
+    vbg_mon: 38.8 uV, 131.8 uV; mean 1.1898
+    vcm_gm: 13.7 uV, 2908.9 uV; mean 1.8101
+    fs: 149.9 uV, 2096580.7 uV; mean 1.6457
+    fb: 20.5 uV, 2096166.7 uV; mean 1.6448
+    refck: 9.2 uV, 2096134.5 uV; mean 1.6608
+    tia_ip: 47.3 uV, 1136.8 uV; mean 0.7913
+    tia_in: 76.1 uV, 1379.5 uV; mean 0.7772
+    tia_qp: 93.7 uV, 1393.6 uV; mean 0.7920
+    tia_qn: 157.9 uV, 1654.2 uV; mean 0.7763
+    aip: 363303.0 uV, 23202.3 uV; mean 2.3711
+    ain: 365405.9 uV, 11956.2 uV; mean 2.3488
+    aqp: 386562.7 uV, 35326.1 uV; mean 2.3692
+    aqn: 373920.0 uV, 17687.3 uV; mean 2.3571
+    I_SIGN: 1580498.3 uV, 2158.7 uV; mean 1.5413
+    I_MAG: 413114.4 uV, 9751.4 uV; mean 2.2102
+    Q_SIGN: 1552616.7 uV, 771.1 uV; mean 1.5413
+    Q_MAG: 392653.6 uV, 7125.7 uV; mean 2.2205
+    p0: 1.0 uV, 33.5 uV; mean 1.7880
+    p2: 8.0 uV, 116.6 uV; mean 1.7801
+    VCTRL: 5.1 uV, 16.8 uV; mean 1.4133
+    VC_HI: 0.1 uV, 9.7 uV; mean 0.0022
+    VC_LO: 0.1 uV, 152.2 uV; mean 0.0022
+    IBIAS: 16.9 uV, 35.5 uV; mean 0.4267
+    VBGT: 6.5 uV, 5.8 uV; mean 1.1898
+    i(VVDD): 4.2 uV, 149.8 uV; mean -0.0396
+    i(VVDDV): 0.5 uV, 26.8 uV; mean -0.0259
+    VSS: 0.1 uV, 9.7 uV; mean 0.0022
+    VDD: 0.5 uV, 27.5 uV; mean 3.2960
+    VDDV: 0.0 uV, 4.9 uV; mean 3.2974

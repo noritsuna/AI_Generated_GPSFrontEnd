@@ -1,0 +1,26 @@
+* gm_master tt_m40
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.temp -40
+.option gmin=1e-12 reltol=1e-4
+
+.include /home/noritsuna/GPS/rev5_hybrid_gmfix/layout/mag/gnss_afe_analog_r5.ref.spice
+VDD vdd 0 3.3
+VSS vss 0 0
+IB vdd iref 47u
+VVCM vcm 0 1.8132
+VCLK refck 0 pulse(0 3.3 5n 0.5n 0.5n 30n 61.095n)
+XGM refck iref vcm vdd vss vtn vdd vss gm_master_r5
+.ic v(vtn)=1.0
+.control
+set num_threads=1
+tran 1n 40u uic
+meas tran vtn_avg avg v(vtn) from=35u to=40u
+meas tran vtn_pp  pp  v(vtn) from=35u to=40u
+quit
+.endc
+.end

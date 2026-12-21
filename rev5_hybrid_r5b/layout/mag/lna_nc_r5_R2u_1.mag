@@ -1,0 +1,206 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 0
+<< pwell >>
+rect -468 -464 6768 1562
+<< psubdiff >>
+rect -444 -440 6744 -336
+rect -444 1434 6744 1538
+rect -444 -336 -340 1434
+rect 6640 -336 6744 1434
+<< polysilicon >>
+rect -200 1012 200 1134
+rect -200 -36 200 86
+rect 500 1012 900 1134
+rect 500 -36 900 86
+rect 1200 1012 1600 1134
+rect 1200 -36 1600 86
+rect 1900 1012 2300 1134
+rect 1900 -36 2300 86
+rect 2600 1012 3000 1134
+rect 2600 -36 3000 86
+rect 3300 1012 3700 1134
+rect 3300 -36 3700 86
+rect 4000 1012 4400 1134
+rect 4000 -36 4400 86
+rect 4700 1012 5100 1134
+rect 4700 -36 5100 86
+rect 5400 1012 5800 1134
+rect 5400 -36 5800 86
+rect 6100 1012 6500 1134
+rect 6100 -36 6500 86
+<< nhighres >>
+rect -200 86 200 1012
+rect 500 86 900 1012
+rect 1200 86 1600 1012
+rect 1900 86 2300 1012
+rect 2600 86 3000 1012
+rect 3300 86 3700 1012
+rect 4000 86 4400 1012
+rect 4700 86 5100 1012
+rect 5400 86 5800 1012
+rect 6100 86 6500 1012
+<< psubdiffcont >>
+rect -431 -416 -353 1514
+rect 6653 -416 6731 1514
+rect -293 1447 6593 1525
+rect -293 -427 6593 -349
+<< polycontact >>
+rect -187 1075 187 1121
+rect -187 -23 187 23
+rect 513 1075 887 1121
+rect 513 -23 887 23
+rect 1213 1075 1587 1121
+rect 1213 -23 1587 23
+rect 1913 1075 2287 1121
+rect 1913 -23 2287 23
+rect 2613 1075 2987 1121
+rect 2613 -23 2987 23
+rect 3313 1075 3687 1121
+rect 3313 -23 3687 23
+rect 4013 1075 4387 1121
+rect 4013 -23 4387 23
+rect 4713 1075 5087 1121
+rect 4713 -23 5087 23
+rect 5413 1075 5787 1121
+rect 5413 -23 5787 23
+rect 6113 1075 6487 1121
+rect 6113 -23 6487 23
+<< metal1 >>
+rect -198 1075 198 1121
+rect -198 -23 198 23
+rect 502 1075 898 1121
+rect 502 -23 898 23
+rect 1202 1075 1598 1121
+rect 1202 -23 1598 23
+rect 1902 1075 2298 1121
+rect 1902 -23 2298 23
+rect 2602 1075 2998 1121
+rect 2602 -23 2998 23
+rect 3302 1075 3698 1121
+rect 3302 -23 3698 23
+rect 4002 1075 4398 1121
+rect 4002 -23 4398 23
+rect 4702 1075 5098 1121
+rect 4702 -23 5098 23
+rect 5402 1075 5798 1121
+rect 5402 -23 5798 23
+rect 6102 1075 6498 1121
+rect 6102 -23 6498 23
+rect -198 -38 198 38
+rect -198 1060 198 1136
+rect 502 -38 898 38
+rect 502 1060 898 1136
+rect 1202 -38 1598 38
+rect 1202 1060 1598 1136
+rect 1902 -38 2298 38
+rect 1902 1060 2298 1136
+rect 2602 -38 2998 38
+rect 2602 1060 2998 1136
+rect 3302 -38 3698 38
+rect 3302 1060 3698 1136
+rect 4002 -38 4398 38
+rect 4002 1060 4398 1136
+rect 4702 -38 5098 38
+rect 4702 1060 5098 1136
+rect 5402 -38 5798 38
+rect 5402 1060 5798 1136
+rect 6102 -38 6498 38
+rect 6102 1060 6498 1136
+rect -431 -427 6731 -349
+rect -431 1447 6731 1525
+rect -431 -427 -353 1525
+rect 6653 -427 6731 1525
+rect -431 -427 6731 -349
+rect -431 1447 6731 1525
+<< metal2 >>
+rect -198 -38 198 38
+rect -198 1060 198 1136
+rect 502 -38 898 38
+rect 502 1060 898 1136
+rect 1202 -38 1598 38
+rect 1202 1060 1598 1136
+rect 1902 -38 2298 38
+rect 1902 1060 2298 1136
+rect 2602 -38 2998 38
+rect 2602 1060 2998 1136
+rect 3302 -38 3698 38
+rect 3302 1060 3698 1136
+rect 4002 -38 4398 38
+rect 4002 1060 4398 1136
+rect 4702 -38 5098 38
+rect 4702 1060 5098 1136
+rect 5402 -38 5798 38
+rect 5402 1060 5798 1136
+rect 6102 -38 6498 38
+rect 6102 1060 6498 1136
+rect -431 -427 6731 -349
+rect -431 1447 6731 1525
+<< via1 >>
+rect -186 -26 186 26
+rect -186 1072 186 1124
+rect 514 -26 886 26
+rect 514 1072 886 1124
+rect 1214 -26 1586 26
+rect 1214 1072 1586 1124
+rect 1914 -26 2286 26
+rect 1914 1072 2286 1124
+rect 2614 -26 2986 26
+rect 2614 1072 2986 1124
+rect 3314 -26 3686 26
+rect 3314 1072 3686 1124
+rect 4014 -26 4386 26
+rect 4014 1072 4386 1124
+rect 4714 -26 5086 26
+rect 4714 1072 5086 1124
+rect 5414 -26 5786 26
+rect 5414 1072 5786 1124
+rect 6114 -26 6486 26
+rect 6114 1072 6486 1124
+rect -419 -415 6719 -361
+rect -419 1459 6719 1513
+<< labels >>
+flabel metal2 s -198 -38 198 38 0 FreeSans 80 0 0 0 on_i
+port 1 nsew signal bidirectional
+flabel metal2 s -198 1060 198 1136 0 FreeSans 80 0 0 0 VDD
+port 2 nsew signal bidirectional
+flabel metal2 s 502 -38 898 38 0 FreeSans 80 0 0 0 on_i
+port 1 nsew signal bidirectional
+flabel metal2 s 502 1060 898 1136 0 FreeSans 80 0 0 0 VDD
+port 2 nsew signal bidirectional
+flabel metal2 s 1202 -38 1598 38 0 FreeSans 80 0 0 0 on_i
+port 1 nsew signal bidirectional
+flabel metal2 s 1202 1060 1598 1136 0 FreeSans 80 0 0 0 VDD
+port 2 nsew signal bidirectional
+flabel metal2 s 1902 -38 2298 38 0 FreeSans 80 0 0 0 on_i
+port 1 nsew signal bidirectional
+flabel metal2 s 1902 1060 2298 1136 0 FreeSans 80 0 0 0 VDD
+port 2 nsew signal bidirectional
+flabel metal2 s 2602 -38 2998 38 0 FreeSans 80 0 0 0 on_i
+port 1 nsew signal bidirectional
+flabel metal2 s 2602 1060 2998 1136 0 FreeSans 80 0 0 0 VDD
+port 2 nsew signal bidirectional
+flabel metal2 s 3302 -38 3698 38 0 FreeSans 80 0 0 0 on_i
+port 1 nsew signal bidirectional
+flabel metal2 s 3302 1060 3698 1136 0 FreeSans 80 0 0 0 VDD
+port 2 nsew signal bidirectional
+flabel metal2 s 4002 -38 4398 38 0 FreeSans 80 0 0 0 on_i
+port 1 nsew signal bidirectional
+flabel metal2 s 4002 1060 4398 1136 0 FreeSans 80 0 0 0 VDD
+port 2 nsew signal bidirectional
+flabel metal2 s 4702 -38 5098 38 0 FreeSans 80 0 0 0 on_i
+port 1 nsew signal bidirectional
+flabel metal2 s 4702 1060 5098 1136 0 FreeSans 80 0 0 0 VDD
+port 2 nsew signal bidirectional
+flabel metal2 s 5402 -38 5798 38 0 FreeSans 80 0 0 0 d2r
+port 3 nsew signal bidirectional
+flabel metal2 s 5402 1060 5798 1136 0 FreeSans 80 0 0 0 VDD
+port 2 nsew signal bidirectional
+flabel metal2 s 6102 -38 6498 38 0 FreeSans 80 0 0 0 rr
+port 4 nsew signal bidirectional
+flabel metal2 s 6102 1060 6498 1136 0 FreeSans 80 0 0 0 VDD
+port 2 nsew signal bidirectional
+flabel metal2 s -431 -427 6731 -349 0 FreeSans 80 0 0 0 VSS
+port 5 nsew signal bidirectional
+<< end >>

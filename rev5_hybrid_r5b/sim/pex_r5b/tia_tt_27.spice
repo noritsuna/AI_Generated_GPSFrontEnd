@@ -1,0 +1,1869 @@
+* TIA PEX tt_27
+.include /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice bjt_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice diode_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.lib /home/noritsuna/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+* NGSPICE file created from tia_if_flat.ext - technology: gf180mcuD
+
+.subckt tia_if_pex VSS VDD INP INN IREF VCM OUTP OUTN
+X0 a_24660_26186# a_22420_24464# VSS ppolyf_u_1k r_width=4u r_length=8u
+X1 OUTN.t36 a_17421_1180.t17 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X2 IREF IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X3 a_1549_9860.t4 a_1329_11569.t14 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X4 VDD a_1329_11569.t15 a_1549_9860.t4 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X5 VDD a_1329_11569.t27 a_1549_9860.t10 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X6 a_1549_9860.t11 a_1329_11569.t28 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X7 a_10281_17280.t2 INN.t12 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X8 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X9 VSS a_7621_1419.t35 a_9669_17280.t12 VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=1u
+X10 a_10281_17280.t8 INN.t25 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X11 a_6720_1419# a_4969_1909# a_7621_1419.t1 VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X12 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X13 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X14 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X15 VSS a_7621_1419.t9 a_9669_17280.t14 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X16 a_9669_17280.t9 a_7621_1419.t22 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X17 a_1549_9860.t1 INN.t13 a_10281_17280.t2 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X18 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X19 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X20 a_1549_9860.t17 a_1329_11569.t52 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X21 VDD a_1329_11569.t53 a_1549_9860.t17 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X22 VSS a_13169_1419# a_13169_1419# VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X23 a_13169_1419# a_13169_1419# VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=1u
+X24 a_20180_26186# OUTP.t36 VSS ppolyf_u_1k r_width=4u r_length=8u
+X25 a_9669_17280.t13 a_7621_1419.t4 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=1u
+X26 VSS a_7621_1419.t27 a_9669_17280.t10 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X27 a_1549_9860.t1 INP.t18 a_9669_17280.t2 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X28 a_1549_9860.t1 INN.t26 a_10281_17280.t8 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X29 a_10281_17280.t18 a_7621_1419.t14 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X30 VSS a_10281_17280.t21 OUTN.t28 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X31 VDD a_17421_1180.t16 OUTP.t30 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X32 a_1549_9860.t6 a_1329_11569.t18 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X33 a_1549_9860.t1 INP.t28 a_9669_17280.t4 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X34 a_13169_1419# a_12949_2329# a_10729_9860# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X35 a_9669_17280.t6 a_38960_17464# VSS ppolyf_u_1k r_width=1u r_length=10u
+X36 VDD a_1329_11569.t17 a_1549_9860.t5 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X37 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X38 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X39 VDD a_17421_1180.t8 OUTP.t28 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X40 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X41 a_6720_1419# a_6789_2329# a_7009_1419# VDD pfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=1u
+X42 a_7009_1419# a_6789_2329# a_6720_1419# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X43 VSS a_7621_1419.t21 a_10281_17280.t18 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X44 OUTN.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X45 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X46 a_6720_1419# a_4969_1909# a_7621_1419.t2 VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X47 a_9669_17280.t14 a_7621_1419.t8 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X48 VDD a_17421_1180.t22 OUTN.t37 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X49 OUTN.t40 a_17421_1180.t31 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X50 a_1549_9860.t19 a_1329_11569.t56 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X51 a_1549_9860.t1 INP.t32 a_9669_17280.t4 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X52 OUTN.t45 a_17940_24464# cap_mim_2f0_m4m5_noshield c_width=23.97u c_length=23.97u
+X53 OUTP.t39 a_9669_17280.t17 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X54 VDD a_1329_11569.t55 a_1549_9860.t18 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X55 VSS a_13169_1419# a_17421_1180.t0 VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=1u
+X56 a_9669_17280.t10 a_7621_1419.t26 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X57 VDD a_1329_11569.t9 a_1549_9860.t32 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X58 VSS a_7621_1419.t13 a_9669_17280.t7 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X59 a_17421_1180.t2 a_17421_1180.t1 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X60 a_9669_17280.t2 INP.t13 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X61 a_10281_17280.t13 INN.t33 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X62 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X63 a_24660_26186# INN.t0 VSS ppolyf_u_1k r_width=4u r_length=8u
+X64 a_1549_9860.t7 a_1329_11569.t20 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X65 VDD a_1329_11569.t21 a_1549_9860.t7 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X66 a_1549_9860.t0 INP.t4 a_9669_17280.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X67 OUTP.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X68 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X69 VDD a_1329_11569.t59 a_1549_9860.t20 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X70 VDD a_1329_11569.t45 a_10729_9860# VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X71 a_4969_1909# a_1329_11569.t46 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X72 a_1549_9860.t20 a_1329_11569.t58 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X73 VDD a_17421_1180.t20 OUTP.t31 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X74 VDD a_1329_11569.t57 a_1549_9860.t19 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X75 a_20180_26186# a_22420_24464# VSS ppolyf_u_1k r_width=4u r_length=8u
+X76 OUTP.t43 a_9669_17280.t25 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X77 a_1549_9860.t3 a_1329_11569.t12 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X78 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X79 a_13169_1419# a_12949_2329# a_10729_9860# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=1u
+X80 a_10281_17280.t14 INN.t6 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X81 a_4969_1909# a_4969_1909# VSS VSS nfet_03v3 ad=0.795p pd=3.53u as=1.335p ps=6.89u w=3u l=0.35u
+X82 VDD a_17421_1180.t12 OUTP.t29 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X83 VDD a_1329_11569.t23 a_1549_9860.t8 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X84 OUTN.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X85 a_7621_1419.t3 a_7009_1419# VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X86 VSS a_7621_1419.t25 a_10281_17280.t18 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X87 a_37700_19586# a_6789_2329# VSS ppolyf_u_1k r_width=1u r_length=10u
+X88 a_1549_9860.t1 INN.t11 a_10281_17280.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X89 a_1549_9860.t1 INP.t20 a_9669_17280.t3 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X90 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X91 a_19060_26186# OUTN.t42 VSS ppolyf_u_1k r_width=4u r_length=8u
+X92 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X93 a_9669_17280.t11 a_7621_1419.t30 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X94 VSS a_7621_1419.t17 a_9669_17280.t8 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X95 OUTN.t38 a_17421_1180.t23 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X96 VDD a_17421_1180.t36 OUTN.t41 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X97 VDD a_1329_11569.t49 a_1549_9860.t16 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X98 OUTP.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X99 OUTP.t31 a_17421_1180.t19 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X100 a_38120_19586# a_6789_2329# VSS ppolyf_u_1k r_width=1u r_length=10u
+X101 VDD a_1329_11569.t47 a_4969_1909# VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X102 a_1549_9860.t16 a_1329_11569.t48 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X103 a_1549_9860.t22 a_1329_11569.t60 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X104 OUTN.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X105 a_1549_9860.t1 INN.t15 a_10281_17280.t3 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X106 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X107 a_10729_9860# VCM VSS VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X108 VDD a_1329_11569.t13 a_1549_9860.t3 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X109 a_1549_9860.t10 a_1329_11569.t26 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X110 a_1549_9860.t1 INN.t28 a_10281_17280.t9 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X111 OUTP.t40 a_9669_17280.t19 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X112 a_9669_17280.t2 INP.t17 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X113 VDD a_17421_1180.t30 OUTP.t33 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X114 VDD a_17421_1180.t34 OUTP.t34 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X115 a_1329_11569.t2 a_1329_11569.t1 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X116 a_1549_9860.t1 INP.t8 a_9669_17280.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X117 a_9669_17280.t4 INP.t27 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X118 a_7621_1419.t1 a_4969_1909# a_6720_1419# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X119 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X120 OUTN.t41 a_17421_1180.t35 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X121 a_9669_17280.t3 INP.t19 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X122 a_6720_1419# a_6789_2329# a_7009_1419# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X123 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X124 a_9669_17280.t8 a_7621_1419.t16 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X125 OUTP.t38 a_9669_17280.t15 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.35u
+X126 OUTN.t28 a_10281_17280.t20 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X127 VDD a_17421_1180.t6 a_17421_1180.t5 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X128 VDD a_1329_11569.t51 a_10729_9860# VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X129 a_1549_9860.t21 a_1329_11569.t6 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X130 a_10729_9860# a_1329_11569.t50 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X131 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X132 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X133 a_1549_9860.t15 a_1329_11569.t4 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=1u
+X134 VDD a_1329_11569.t5 a_1549_9860.t15 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X135 OUTP.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X136 a_10729_9860# VCM VSS VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X137 OUTP.t41 a_9669_17280.t21 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X138 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X139 a_1549_9860.t5 a_1329_11569.t16 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X140 a_9669_17280.t3 INP.t23 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X141 a_9669_17280.t12 a_7621_1419.t34 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X142 VDD a_1329_11569.t43 a_6720_1419# VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X143 a_1329_11569.t0 IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X144 OUTN.t29 a_10281_17280.t22 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X145 a_41060_19586# OUTN.t43 VSS ppolyf_u_1k r_width=1u r_length=10u
+X146 a_6720_1419# a_1329_11569.t42 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X147 a_1549_9860.t1 INP.t24 a_9669_17280.t3 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X148 a_7621_1419.t2 a_4969_1909# a_6720_1419# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X149 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X150 a_1549_9860.t18 a_1329_11569.t54 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X151 a_17421_1180.t0 a_13169_1419# VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X152 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X153 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X154 OUTP.t42 a_9669_17280.t23 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X155 OUTP.t29 a_17421_1180.t11 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X156 OUTP.t30 a_17421_1180.t15 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X157 a_1549_9860.t32 a_1329_11569.t8 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X158 OUTN.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X159 a_23540_26186# INP.t0 VSS ppolyf_u_1k r_width=4u r_length=8u
+X160 VDD a_1329_11569.t7 a_1549_9860.t21 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X161 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X162 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X163 a_37700_19586# a_38540_17464# VSS ppolyf_u_1k r_width=1u r_length=10u
+X164 a_10729_9860# a_12949_2329# a_13169_1419# VDD pfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=1u
+X165 VSS a_7621_1419.t33 a_10281_17280.t19 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X166 a_10281_17280.t18 a_7621_1419.t20 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X167 OUTN.t30 a_10281_17280.t24 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X168 OUTN.t31 a_10281_17280.t26 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X169 VDD a_1329_11569.t79 a_1549_9860.t31 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X170 a_1549_9860.t1 INP.t12 a_9669_17280.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X171 VSS a_7621_1419.t7 a_10281_17280.t18 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X172 VDD a_17421_1180.t26 OUTP.t32 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X173 VDD a_1329_11569.t35 a_10729_9860# VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X174 a_1549_9860.t31 a_1329_11569.t78 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X175 a_1549_9860.t1 INN.t32 a_10281_17280.t12 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X176 a_10729_9860# a_1329_11569.t34 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X177 a_10729_9860# a_1329_11569.t44 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X178 a_10281_17280.t1 INN.t10 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X179 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X180 VDD a_1329_11569.t11 a_1549_9860.t2 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X181 a_9669_17280.t4 INP.t31 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X182 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X183 a_1549_9860.t2 a_1329_11569.t10 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X184 OUTN.t32 a_10281_17280.t28 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X185 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X186 a_9669_17280.t1 INP.t3 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=8.9p ps=40.89u w=20u l=0.5u
+X187 OUTP.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X188 OUTP.t32 a_17421_1180.t25 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X189 a_4969_1909# a_1329_11569.t38 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X190 VDD a_1329_11569.t81 a_1549_9860.t33 VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=1u
+X191 a_10281_17280.t3 INN.t14 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X192 a_10281_17280.t18 a_7621_1419.t6 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X193 VDD a_1329_11569.t37 a_1549_9860.t14 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X194 a_1549_9860.t33 a_1329_11569.t80 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X195 a_1549_9860.t1 INN.t4 a_10281_17280.t11 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X196 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X197 a_10281_17280.t5 INN.t18 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X198 OUTP.t45 a_16820_24464# cap_mim_2f0_m4m5_noshield c_width=23.97u c_length=23.97u
+X199 a_9669_17280.t1 INP.t7 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X200 a_9669_17280.t4 INP.t29 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X201 VSS VCM a_10729_9860# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X202 OUTP.t28 a_17421_1180.t7 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=1u
+X203 a_1549_9860.t1 INN.t19 a_10281_17280.t5 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X204 a_10729_9860# a_12949_2329# a_13169_1419# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X205 a_9669_17280.t5 a_16820_24464# VSS ppolyf_u_1k r_width=4u r_length=1.6u
+X206 a_10281_17280.t18 a_7621_1419.t24 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X207 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X208 a_7621_1419.t0 a_40220_17464# VSS ppolyf_u_1k r_width=1u r_length=8u
+X209 a_1549_9860.t28 a_1329_11569.t72 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X210 a_10281_17280.t15 INN.t8 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X211 a_1549_9860.t1 INP.t30 a_9669_17280.t4 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X212 VSS a_7621_1419.t29 a_10281_17280.t18 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X213 a_38120_19586# a_38960_17464# VSS ppolyf_u_1k r_width=1u r_length=10u
+X214 a_1549_9860.t13 a_1329_11569.t32 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X215 a_9669_17280.t7 a_7621_1419.t12 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X216 a_10729_9860# a_1329_11569.t40 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X217 VDD a_1329_11569.t41 a_10729_9860# VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X218 VDD a_17421_1180.t14 OUTN.t35 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X219 VDD a_17421_1180.t18 OUTN.t36 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X220 VDD a_1329_11569.t39 a_4969_1909# VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X221 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X222 a_1549_9860.t1 INN.t24 a_10281_17280.t7 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X223 OUTN.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X224 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X225 a_23540_26186# a_21300_24464# VSS ppolyf_u_1k r_width=4u r_length=8u
+X226 a_10281_17280.t17 a_38540_17464# VSS ppolyf_u_1k r_width=1u r_length=10u
+X227 a_1549_9860.t1 INP.t26 a_9669_17280.t3 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X228 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X229 VSS VCM a_10729_9860# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X230 VSS a_7621_1419.t23 a_9669_17280.t9 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X231 OUTP.t33 a_17421_1180.t29 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X232 a_1549_9860.t30 a_1329_11569.t76 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X233 OUTP.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X234 VDD a_1329_11569.t75 a_1549_9860.t29 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X235 a_10281_17280.t9 INN.t27 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X236 OUTN.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X237 OUTP.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X238 VSS a_7621_1419.t11 a_10281_17280.t18 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X239 a_17421_1180.t5 a_17421_1180.t4 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X240 VDD a_1329_11569.t3 a_1329_11569.t2 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X241 VSS a_10281_17280.t29 OUTN.t32 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X242 OUTN.t33 a_10281_17280.t30 VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X243 a_40220_17464# VSS cap_mim_2f0_m4m5_noshield c_width=25u c_length=25u
+X244 INN.t21 VSS cap_mim_2f0_m4m5_noshield c_width=45u c_length=45u
+X245 a_9669_17280.t1 INP.t11 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X246 a_10281_17280.t12 INN.t31 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X247 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X248 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X249 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X250 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X251 VDD a_1329_11569.t65 a_1549_9860.t24 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X252 a_1549_9860.t25 a_1329_11569.t66 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X253 a_9669_17280.t4 INP.t33 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X254 VSS a_4969_1909# a_4969_1909# VSS nfet_03v3 ad=0.795p pd=3.53u as=0.795p ps=3.53u w=3u l=0.35u
+X255 VSS a_10281_17280.t31 OUTN.t33 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X256 VDD a_1329_11569.t77 a_1549_9860.t30 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X257 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X258 a_40640_19586# a_12949_2329# VSS ppolyf_u_1k r_width=1u r_length=10u
+X259 VSS a_4969_1909# a_4969_1909# VSS nfet_03v3 ad=1.335p pd=6.89u as=0.795p ps=3.53u w=3u l=0.35u
+X260 VDD a_1329_11569.t33 a_1549_9860.t13 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X261 a_1549_9860.t1 INP.t34 a_9669_17280.t4 VDD pfet_03v3 ad=8.9p pd=40.89u as=5.3p ps=20.53u w=20u l=0.5u
+X262 VDD a_17421_1180.t10 OUTN.t34 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X263 a_9669_17280.t1 INP.t5 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X264 OUTP.t34 a_17421_1180.t33 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X265 a_1549_9860.t1 INP.t16 a_9669_17280.t2 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X266 a_1549_9860.t23 a_1329_11569.t62 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X267 a_10281_17280.t11 INN.t3 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X268 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X269 VSS a_7621_1419.t5 a_9669_17280.t13 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X270 a_10281_17280.t18 a_7621_1419.t28 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X271 a_10281_17280.t19 a_7621_1419.t32 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X272 a_41060_19586# a_12949_2329# VSS ppolyf_u_1k r_width=1u r_length=10u
+X273 a_1549_9860.t1 INP.t6 a_9669_17280.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X274 a_1549_9860.t1 INN.t17 a_10281_17280.t4 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X275 OUTN.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X276 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X277 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X278 VSS a_7621_1419.t15 a_10281_17280.t18 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X279 VSS a_7621_1419.t19 a_10281_17280.t18 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X280 VDD a_17421_1180.t38 OUTP.t35 VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=1u
+X281 VDD a_1329_11569.t29 a_1549_9860.t11 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X282 VDD a_1329_11569.t69 a_1549_9860.t26 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X283 VDD a_1329_11569.t67 a_1549_9860.t25 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X284 a_1549_9860.t26 a_1329_11569.t68 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X285 a_9669_17280.t0 INP.t9 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X286 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X287 a_1549_9860.t1 INN.t22 a_10281_17280.t6 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X288 a_1549_9860.t14 a_1329_11569.t36 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X289 a_1549_9860.t1 INP.t10 a_9669_17280.t0 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X290 VSS a_9669_17280.t20 OUTP.t40 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X291 OUTN.t34 a_17421_1180.t9 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X292 a_9669_17280.t3 INP.t21 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X293 a_1549_9860.t1 INP.t22 a_9669_17280.t3 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X294 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X295 VDD a_17421_1180.t32 OUTN.t40 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X296 a_19060_26186# a_21300_24464# VSS ppolyf_u_1k r_width=4u r_length=8u
+X297 OUTP.t35 a_17421_1180.t37 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X298 VDD a_1329_11569.t19 a_1549_9860.t6 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X299 a_9669_17280.t2 INP.t15 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X300 a_10281_17280.t7 INN.t23 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X301 VSS a_9669_17280.t16 OUTP.t38 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X302 VDD a_17421_1180.t3 a_17421_1180.t2 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X303 VDD a_17421_1180.t24 OUTN.t38 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X304 VDD a_1329_11569.t71 a_1549_9860.t27 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X305 a_1549_9860.t12 a_1329_11569.t30 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X306 VDD a_1329_11569.t31 a_1549_9860.t12 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X307 a_1549_9860.t27 a_1329_11569.t70 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X308 a_9669_17280.t3 INP.t25 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X309 a_4969_1909# a_4969_1909# VSS VSS nfet_03v3 ad=0.795p pd=3.53u as=0.795p ps=3.53u w=3u l=0.35u
+X310 INP.t1 VSS cap_mim_2f0_m4m5_noshield c_width=45u c_length=45u
+X311 VSS a_10281_17280.t27 OUTN.t31 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X312 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X313 a_10281_17280.t10 INN.t29 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X314 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X315 VSS IREF IREF VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X316 OUTP.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X317 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X318 VSS a_9669_17280.t18 OUTP.t39 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X319 VSS a_10281_17280.t23 OUTN.t29 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X320 OUTN.t37 a_17421_1180.t21 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X321 a_1549_9860.t1 INN.t30 a_10281_17280.t10 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X322 OUTN.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X323 a_1549_9860.t8 a_1329_11569.t22 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X324 a_1549_9860.t29 a_1329_11569.t74 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X325 VSS a_7009_1419# a_7009_1419# VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=1u
+X326 a_40640_19586# OUTP.t37 VSS ppolyf_u_1k r_width=1u r_length=10u
+X327 VDD a_1329_11569.t73 a_1549_9860.t28 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X328 a_1549_9860.t1 INN.t9 a_10281_17280.t15 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X329 a_7009_1419# a_7009_1419# VSS VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=1u
+X330 VSS a_9669_17280.t24 OUTP.t42 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X331 OUTN.t35 a_17421_1180.t13 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X332 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X333 a_1549_9860.t1 INP.t14 a_9669_17280.t2 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X334 OUTP.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X335 a_1549_9860.t1 INN.t34 a_10281_17280.t13 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X336 VSS a_7621_1419.t31 a_9669_17280.t11 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X337 a_10281_17280.t0 INN.t1 a_1549_9860.t0 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X338 OUTN.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X339 a_10281_17280.t18 a_7621_1419.t18 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X340 VSS a_10281_17280.t25 OUTN.t30 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X341 VDD a_17421_1180.t28 OUTN.t39 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X342 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X343 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X344 a_10281_17280.t16 a_17940_24464# VSS ppolyf_u_1k r_width=4u r_length=1.6u
+X345 VDD a_1329_11569.t25 a_1549_9860.t9 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X346 a_1549_9860.t1 INN.t2 a_10281_17280.t0 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X347 a_10281_17280.t18 a_7621_1419.t10 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X348 VSS a_9669_17280.t26 OUTP.t43 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.35u
+X349 a_1549_9860.t9 a_1329_11569.t24 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X350 a_1549_9860.t24 a_1329_11569.t64 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X351 VSS a_7009_1419# a_7621_1419.t3 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=1u
+X352 VDD a_1329_11569.t63 a_1549_9860.t23 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X353 VSS IREF a_1329_11569.t0 VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X354 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X355 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X356 OUTP.t44 a_12949_2329# cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X357 INN.t5 OUTP.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X358 a_10281_17280.t4 INN.t16 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X359 a_7009_1419# a_6789_2329# a_6720_1419# VDD pfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=1u
+X360 INP.t2 OUTN.t0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X361 VSS a_9669_17280.t22 OUTP.t41 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.35u
+X362 a_1549_9860.t1 INN.t7 a_10281_17280.t14 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X363 a_10281_17280.t6 INN.t20 a_1549_9860.t1 VDD pfet_03v3 ad=5.3p pd=20.53u as=5.3p ps=20.53u w=20u l=0.5u
+X364 OUTN.t39 a_17421_1180.t27 VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X365 VDD a_1329_11569.t61 a_1549_9860.t22 VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+C0 a_9669_17280.t1 a_7621_1419.n0 4.1378f
+C1 a_9669_17280.t1 a_17421_1180.n16 3.20085f
+C2 a_9669_17280.t1 a_1549_9860.t1 40.0213f
+C3 a_9669_17280.t1 a_10281_17280.t18 17.9272f
+C4 a_9669_17280.t1 a_16820_24464# 1.06492f
+C5 a_9669_17280.t1 a_17940_24464# 0.13954f
+C6 a_9669_17280.t1 a_19304_17220# 0.01625f
+C7 a_9669_17280.t1 a_20170_17459# 0.01739f
+C8 a_9669_17280.t1 a_24656_17459# 0.0102f
+C9 a_9669_17280.t1 a_25360_17220# 0.01044f
+C10 a_9669_17280.t1 a_36768_17220# 0.0378f
+C11 a_9669_17280.t1 a_38960_17464# 0.04767f
+C12 a_9669_17280.t1 a_40220_17464# 1.28544f
+C13 a_9669_17280.t1 a_12949_2329# 0.3173f
+C14 a_9669_17280.t1 a_26720_10039# 0.02058f
+C15 a_9669_17280.t1 a_40196_10039# 0.02058f
+C16 a_9669_17280.t1 VDD 8.44953f
+C17 a_9669_17280.t1 VSS 21.2874f
+C18 a_9669_17280.t1 OUTN 6.2567f
+C19 a_9669_17280.t1 OUTP 1.46105f
+C20 a_9669_17280.t1 INP 9.45847f
+C21 a_9669_17280.t1 INN 1.20505f
+C22 a_7621_1419.n0 a_17421_1180.n16 0.30643f
+C23 a_7621_1419.n0 a_1549_9860.t1 0.05967f
+C24 a_7621_1419.n0 a_1329_11569.n38 0.18246f
+C25 a_7621_1419.n0 a_10281_17280.t18 4.23706f
+C26 a_7621_1419.n0 a_16820_24464# 0.10568f
+C27 a_7621_1419.n0 a_17940_24464# 0.10073f
+C28 a_7621_1419.n0 a_9120_17220# 0.0101f
+C29 a_7621_1419.n0 a_19304_17220# 0.01298f
+C30 a_7621_1419.n0 a_6789_2329# 0.34784f
+C31 a_7621_1419.n0 a_12949_2329# 0.77897f
+C32 a_7621_1419.n0 a_10729_9860# 0.06829f
+C33 a_7621_1419.n0 a_4969_1909# 0.57074f
+C34 a_7621_1419.n0 a_6720_1419# 0.84849f
+C35 a_7621_1419.n0 a_7009_1419# 1.97219f
+C36 a_7621_1419.n0 a_9300_1359# 0.01044f
+C37 a_7621_1419.n0 VDD 2.50942f
+C38 a_7621_1419.n0 VSS 30.1656f
+C39 a_7621_1419.n0 OUTN 0.11787f
+C40 a_7621_1419.n0 OUTP 0.11197f
+C41 a_7621_1419.n0 INP 0.20637f
+C42 a_7621_1419.n0 INN 0.10427f
+C43 a_17421_1180.n16 a_1549_9860.t1 0.08326f
+C44 a_17421_1180.n16 a_1329_11569.n38 0.08343f
+C45 a_17421_1180.n16 a_10281_17280.t18 0.08568f
+C46 a_17421_1180.n16 a_16820_24464# 3.85369f
+C47 a_17421_1180.n16 a_17940_24464# 0.04941f
+C48 a_17421_1180.n16 a_25360_17220# 0.04574f
+C49 a_17421_1180.n16 a_36768_17220# 0.0101f
+C50 a_17421_1180.n16 a_6789_2329# 0.31374f
+C51 a_17421_1180.n16 a_12949_2329# 0.53193f
+C52 a_17421_1180.n16 a_13169_1419# 0.47099f
+C53 a_17421_1180.n16 VDD 39.2924f
+C54 a_17421_1180.n16 VSS 4.53786f
+C55 a_17421_1180.n16 OUTN 4.95431f
+C56 a_17421_1180.n16 OUTP 4.68095f
+C57 a_17421_1180.n16 INP 0.36071f
+C58 a_17421_1180.n16 INN 0.29878f
+C59 a_1549_9860.t1 a_1329_11569.n38 15.3323f
+C60 a_1549_9860.t1 a_10281_17280.t18 32.5941f
+C61 a_1549_9860.t1 a_16820_24464# 0.09613f
+C62 a_1549_9860.t1 a_17940_24464# 0.06649f
+C63 a_1549_9860.t1 a_6789_2329# 0.09057f
+C64 a_1549_9860.t1 a_40220_17464# 0.21302f
+C65 a_1549_9860.t1 a_12949_2329# 0.20609f
+C66 a_1549_9860.t1 a_10729_9860# 3.47364f
+C67 a_1549_9860.t1 a_4969_1909# 0.2534f
+C68 a_1549_9860.t1 a_6720_1419# 0.06438f
+C69 a_1549_9860.t1 a_25872_9800# 0.01039f
+C70 a_1549_9860.t1 a_26720_10039# 0.2829f
+C71 a_1549_9860.t1 a_40196_10039# 0.27118f
+C72 a_1549_9860.t1 VDD 58.8124f
+C73 a_1549_9860.t1 VSS 0.16211f
+C74 a_1549_9860.t1 OUTN 0.47608f
+C75 a_1549_9860.t1 OUTP 0.43986f
+C76 a_1549_9860.t1 INP 10.8199f
+C77 a_1549_9860.t1 INN 10.0904f
+C78 a_1329_11569.n38 a_16820_24464# 0.19405f
+C79 a_1329_11569.n38 a_17940_24464# 0.11127f
+C80 a_1329_11569.n38 a_6789_2329# 0.15956f
+C81 a_1329_11569.n38 a_12949_2329# 0.51128f
+C82 a_1329_11569.n38 a_1000_9800# 0.0101f
+C83 a_1329_11569.n38 a_10729_9860# 2.16962f
+C84 a_1329_11569.n38 a_4969_1909# 1.9641f
+C85 a_1329_11569.n38 a_6720_1419# 0.45434f
+C86 a_1329_11569.n38 a_25872_9800# 0.0101f
+C87 a_1329_11569.n38 VDD 77.7123f
+C88 a_1329_11569.n38 VSS 2.09738f
+C89 a_1329_11569.n38 INP 0.17144f
+C90 a_1329_11569.n38 IREF 0.78736f
+C91 a_10281_17280.t18 a_16820_24464# 0.14361f
+C92 a_10281_17280.t18 a_17940_24464# 3.18444f
+C93 a_10281_17280.t18 a_19304_17220# 0.01269f
+C94 a_10281_17280.t18 a_6789_2329# 0.03658f
+C95 a_10281_17280.t18 a_38120_19586# 0.0319f
+C96 a_10281_17280.t18 a_38540_17464# 0.01206f
+C97 a_10281_17280.t18 a_38960_17464# 0.04148f
+C98 a_10281_17280.t18 a_12949_2329# 1.26607f
+C99 a_10281_17280.t18 VDD 7.71752f
+C100 a_10281_17280.t18 VSS 15.0065f
+C101 a_10281_17280.t18 OUTN 5.90514f
+C102 a_10281_17280.t18 OUTP 0.84084f
+C103 a_10281_17280.t18 INP 1.08165f
+C104 a_10281_17280.t18 INN 10.1704f
+C105 a_19060_26186# a_20180_26186# 0.49534f
+C106 a_19060_26186# VSS 1.56057f
+C107 a_16820_24464# a_17940_24464# 2.26108f
+C108 a_16820_24464# a_6789_2329# 0.07391f
+C109 a_16820_24464# a_12949_2329# 0.03486f
+C110 a_16820_24464# a_13169_1419# 0.03641f
+C111 a_16820_24464# a_17876_1120# 0.04617f
+C112 a_16820_24464# VDD 1.99703f
+C113 a_16820_24464# VSS 6.87028f
+C114 a_16820_24464# OUTN 0.09037f
+C115 a_16820_24464# OUTP 3.36374f
+C116 a_16820_24464# INP 0.08075f
+C117 a_16820_24464# INN 0.09561f
+C118 a_17940_24464# a_6789_2329# 0.14338f
+C119 a_17940_24464# a_40220_17464# 0.91714f
+C120 a_17940_24464# a_12949_2329# 0.03275f
+C121 a_17940_24464# VDD 1.06613f
+C122 a_17940_24464# VSS 8.82052f
+C123 a_17940_24464# OUTN 3.36495f
+C124 a_17940_24464# OUTP 0.61904f
+C125 a_17940_24464# INP 0.08075f
+C126 a_17940_24464# INN 0.07158f
+C127 a_20180_26186# VSS 1.65657f
+C128 a_21300_24464# a_22420_24464# 0.49534f
+C129 a_21300_24464# VSS 1.65566f
+C130 a_21300_24464# OUTP 0.01285f
+C131 a_22420_24464# VSS 1.87528f
+C132 a_22420_24464# INP 0.01054f
+C133 a_23540_26186# a_24660_26186# 0.49534f
+C134 a_23540_26186# VSS 1.55953f
+C135 a_23540_26186# INP 0.02845f
+C136 a_24660_26186# VSS 1.67403f
+C137 a_24660_26186# INP 0.08899f
+C138 a_24660_26186# INN 0.06263f
+C139 a_9120_17220# a_12949_2329# 0.02388f
+C140 a_9120_17220# VSS 2.2223f
+C141 a_19304_17220# a_12949_2329# 0.02423f
+C142 a_19304_17220# VSS 2.22593f
+C143 a_20170_17459# VSS 0.72499f
+C144 a_24656_17459# VSS 0.72499f
+C145 a_24656_17459# OUTP 0.0154f
+C146 a_25360_17220# VDD 2.15849f
+C147 a_25360_17220# VSS 0.07121f
+C148 a_25360_17220# OUTN 0.0125f
+C149 a_25360_17220# OUTP 0.01674f
+C150 a_36768_17220# a_12949_2329# 0.01835f
+C151 a_36768_17220# VDD 2.14536f
+C152 a_36768_17220# VSS 0.07121f
+C153 a_36768_17220# OUTP 0.0149f
+C154 a_37700_19586# a_38120_19586# 0.20791f
+C155 a_37700_19586# VSS 0.56093f
+C156 a_6789_2329# a_38540_17464# 0.02051f
+C157 a_6789_2329# a_12949_2329# 1.34531f
+C158 a_6789_2329# a_4969_1909# 0.53023f
+C159 a_6789_2329# a_6720_1419# 0.59897f
+C160 a_6789_2329# a_6460_1359# 0.0101f
+C161 a_6789_2329# a_7009_1419# 0.50157f
+C162 a_6789_2329# a_9300_1359# 0.0101f
+C163 a_6789_2329# VDD 6.77745f
+C164 a_6789_2329# VSS 2.61324f
+C165 a_6789_2329# OUTN 0.21516f
+C166 a_6789_2329# OUTP 0.25138f
+C167 a_6789_2329# INP 0.18283f
+C168 a_6789_2329# INN 0.09324f
+C169 a_38120_19586# VSS 0.56162f
+C170 a_38540_17464# a_38960_17464# 0.20063f
+C171 a_38540_17464# a_12949_2329# 0.08945f
+C172 a_38540_17464# VSS 0.50775f
+C173 a_38540_17464# OUTN 0.01438f
+C174 a_38540_17464# OUTP 0.01089f
+C175 a_38960_17464# a_40220_17464# 0.08399f
+C176 a_38960_17464# a_12949_2329# 0.29395f
+C177 a_38960_17464# VSS 0.56162f
+C178 a_38960_17464# OUTN 0.05418f
+C179 a_38960_17464# OUTP 0.01108f
+C180 a_40640_19586# a_41060_19586# 0.20791f
+C181 a_40640_19586# VSS 0.56492f
+C182 a_40220_17464# a_12949_2329# 0.23956f
+C183 a_40220_17464# a_40196_10039# 0.05246f
+C184 a_40220_17464# VDD 1.26115f
+C185 a_40220_17464# VSS 4.43907f
+C186 a_40220_17464# OUTN 1.07444f
+C187 a_40220_17464# OUTP 1.01441f
+C188 a_40220_17464# INP 0.13496f
+C189 a_12949_2329# a_10729_9860# 1.74915f
+C190 a_12949_2329# a_4969_1909# 0.07429f
+C191 a_12949_2329# a_6720_1419# 0.0817f
+C192 a_12949_2329# a_12620_1359# 0.0101f
+C193 a_12949_2329# a_13169_1419# 0.51558f
+C194 a_12949_2329# a_15460_1359# 0.0101f
+C195 a_12949_2329# VDD 14.6221f
+C196 a_12949_2329# VSS 8.79245f
+C197 a_12949_2329# OUTN 5.36178f
+C198 a_12949_2329# OUTP 5.82209f
+C199 a_12949_2329# INP 0.2033f
+C200 a_12949_2329# INN 0.40609f
+C201 a_12949_2329# VCM 0.42162f
+C202 a_41060_19586# VSS 0.56093f
+C203 a_41060_19586# OUTN 0.02851f
+C204 a_1000_9800# VDD 2.14853f
+C205 a_1000_9800# VSS 0.06605f
+C206 a_10729_9860# a_4969_1909# 1.99945f
+C207 a_10729_9860# a_6720_1419# 3.98252f
+C208 a_10729_9860# a_12620_1359# 0.09315f
+C209 a_10729_9860# a_13169_1419# 2.10932f
+C210 a_10729_9860# a_15460_1359# 0.09315f
+C211 a_10729_9860# VDD 5.21464f
+C212 a_10729_9860# VSS 0.90955f
+C213 a_10729_9860# VCM 0.89607f
+C214 a_4969_1909# a_6720_1419# 1.19899f
+C215 a_4969_1909# a_4770_1120# 0.01913f
+C216 a_4969_1909# a_5736_1120# 0.01804f
+C217 a_4969_1909# a_7009_1419# 0.24205f
+C218 a_4969_1909# VDD 5.13749f
+C219 a_4969_1909# VSS 3.12284f
+C220 a_6720_1419# a_6460_1359# 0.09315f
+C221 a_6720_1419# a_7009_1419# 2.25474f
+C222 a_6720_1419# a_9300_1359# 0.12027f
+C223 a_6720_1419# a_13169_1419# 0.01611f
+C224 a_6720_1419# VDD 2.30642f
+C225 a_6720_1419# VSS 0.29123f
+C226 a_25872_9800# VDD 2.14337f
+C227 a_25872_9800# VSS 0.07121f
+C228 a_26720_10039# VDD 3.12677f
+C229 a_26720_10039# VSS 0.15054f
+C230 a_26720_10039# INP 0.04999f
+C231 a_40196_10039# VDD 3.12677f
+C232 a_40196_10039# VSS 0.15054f
+C233 a_40196_10039# INP 0.0101f
+C234 a_1080_1120# VSS 3.45961f
+C235 a_1080_1120# IREF 0.0101f
+C236 a_3696_1120# VSS 3.44133f
+C237 a_3696_1120# IREF 0.06928f
+C238 a_4770_1120# VSS 0.5817f
+C239 a_5736_1120# VSS 0.5817f
+C240 a_6460_1359# VDD 1.07533f
+C241 a_6460_1359# VSS 0.03474f
+C242 a_7009_1419# a_10100_1120# 0.03669f
+C243 a_7009_1419# a_11716_1120# 0.0101f
+C244 a_7009_1419# VDD 0.24716f
+C245 a_7009_1419# VSS 3.50919f
+C246 a_9300_1359# VDD 1.07533f
+C247 a_9300_1359# VSS 0.03474f
+C248 a_10100_1120# VSS 1.25784f
+C249 a_11716_1120# VSS 1.25784f
+C250 a_12620_1359# VDD 1.07533f
+C251 a_12620_1359# VSS 0.03474f
+C252 a_13169_1419# a_15460_1359# 0.01284f
+C253 a_13169_1419# a_16260_1120# 0.04535f
+C254 a_13169_1419# a_17876_1120# 0.0101f
+C255 a_13169_1419# VDD 0.2341f
+C256 a_13169_1419# VSS 5.97431f
+C257 a_13169_1419# VCM 0.13017f
+C258 a_15460_1359# VDD 1.07533f
+C259 a_15460_1359# VSS 0.04614f
+C260 a_16260_1120# VSS 2.25084f
+C261 a_17876_1120# VSS 2.31827f
+C262 VDD VSS 22.9816f
+C263 VDD OUTN 14.041f
+C264 VDD OUTP 22.9888f
+C265 VDD INP 34.4524f
+C266 VDD INN 24.1514f
+C267 VDD IREF 0.02318f
+C268 VDD VCM 2.16973f
+C269 VSS OUTN 14.1081f
+C270 VSS OUTP 20.1827f
+C271 VSS INP 10.9733f
+C272 VSS INN 15.7236f
+C273 VSS IREF 8.02028f
+C274 VSS VCM 6.41498f
+C275 OUTN OUTP 24.1939f
+C276 OUTN INP 15.5092f
+C277 OUTN INN 6.57697f
+C278 OUTP INP 0.82381f
+C279 OUTP INN 19.6147f
+C280 INP INN 5.07878f
+C281 IREF VCM 0.10702f
+R0 a_9669_17280.n3 a_9669_17280.t24 53.1862
+R1 a_9669_17280.n4 a_9669_17280.t22 53.1862
+R2 a_9669_17280.n6 a_9669_17280.t19 53.1862
+R3 a_9669_17280.n5 a_9669_17280.t17 53.1862
+R4 a_9669_17280.n2 a_9669_17280.n0 23.508
+R5 a_9669_17280.n0 a_9669_17280.t5 22.1109
+R6 a_9669_17280.n0 a_9669_17280.n1 3.19711
+R7 a_9669_17280.n1 a_9669_17280.t13 3.13656
+R8 a_9669_17280.n1 a_9669_17280.t14 2.64477
+R9 a_9669_17280.n1 a_9669_17280.t7 2.64477
+R10 a_9669_17280.n1 a_9669_17280.t8 2.64477
+R11 a_9669_17280.n0 a_9669_17280.t9 2.64477
+R12 a_9669_17280.n0 a_9669_17280.t10 2.64477
+R13 a_9669_17280.n0 a_9669_17280.t11 2.64477
+R14 a_9669_17280.n0 a_9669_17280.t12 2.64477
+R15 a_9669_17280.t0 a_9669_17280.t1 2.44418
+R16 a_9669_17280.t3 a_9669_17280.t4 1.60202
+R17 a_9669_17280.t1 a_9669_17280.t2 1.32479
+R18 a_9669_17280.t2 a_9669_17280.t3 1.15925
+R19 a_9669_17280.t25 a_9669_17280.t26 211.554
+R20 a_9669_17280.t25 a_9669_17280.n3 121.526
+R21 a_9669_17280.t26 a_9669_17280.n3 150.309
+R22 a_9669_17280.t23 a_9669_17280.n3 83.5109
+R23 a_9669_17280.t23 a_9669_17280.n4 250.531
+R24 a_9669_17280.n3 a_9669_17280.n4 59.3343
+R25 a_9669_17280.t21 a_9669_17280.n4 87.0566
+R26 a_9669_17280.t21 a_9669_17280.n2 217.641
+R27 a_9669_17280.n4 a_9669_17280.n2 51.5447
+R28 a_9669_17280.t16 a_9669_17280.n5 121.526
+R29 a_9669_17280.t16 a_9669_17280.t15 211.554
+R30 a_9669_17280.n5 a_9669_17280.t15 150.309
+R31 a_9669_17280.t18 a_9669_17280.n6 250.531
+R32 a_9669_17280.t18 a_9669_17280.n5 83.5109
+R33 a_9669_17280.n6 a_9669_17280.n5 59.3343
+R34 a_9669_17280.t20 a_9669_17280.n2 217.641
+R35 a_9669_17280.t20 a_9669_17280.n6 87.0566
+R36 a_9669_17280.n2 a_9669_17280.n6 51.5447
+R37 a_9669_17280.t6 a_9669_17280.t4 46.2892
+R38 a_9669_17280.t6 a_9669_17280.n2 156.577
+R39 a_9669_17280.t4 a_9669_17280.n2 89.1901
+R40 a_7621_1419.n0 a_7621_1419.t0 65.1794
+R41 a_7621_1419.n7 a_7621_1419.t21 29.2005
+R42 a_7621_1419.n6 a_7621_1419.t23 29.2005
+R43 a_7621_1419.n5 a_7621_1419.t25 29.2005
+R44 a_7621_1419.n4 a_7621_1419.t27 29.2005
+R45 a_7621_1419.n3 a_7621_1419.t29 29.2005
+R46 a_7621_1419.n2 a_7621_1419.t31 29.2005
+R47 a_7621_1419.n1 a_7621_1419.t33 29.2005
+R48 a_7621_1419.n14 a_7621_1419.t18 29.2005
+R49 a_7621_1419.n13 a_7621_1419.t16 29.2005
+R50 a_7621_1419.n12 a_7621_1419.t14 29.2005
+R51 a_7621_1419.n11 a_7621_1419.t12 29.2005
+R52 a_7621_1419.n10 a_7621_1419.t10 29.2005
+R53 a_7621_1419.n9 a_7621_1419.t8 29.2005
+R54 a_7621_1419.n8 a_7621_1419.t6 29.2005
+R55 a_7621_1419.t2 a_7621_1419.t1 3.37423
+R56 a_7621_1419.t34 a_7621_1419.t35 160.886
+R57 a_7621_1419.t34 a_7621_1419.n1 53.3975
+R58 a_7621_1419.t35 a_7621_1419.n1 79.9236
+R59 a_7621_1419.t32 a_7621_1419.n1 72.9062
+R60 a_7621_1419.t32 a_7621_1419.n2 72.9062
+R61 a_7621_1419.n1 a_7621_1419.n2 36.2179
+R62 a_7621_1419.t30 a_7621_1419.n2 72.9062
+R63 a_7621_1419.t30 a_7621_1419.n3 72.9062
+R64 a_7621_1419.n2 a_7621_1419.n3 36.2179
+R65 a_7621_1419.t28 a_7621_1419.n3 72.9062
+R66 a_7621_1419.t28 a_7621_1419.n4 72.9062
+R67 a_7621_1419.n3 a_7621_1419.n4 36.2179
+R68 a_7621_1419.t26 a_7621_1419.n4 72.9062
+R69 a_7621_1419.t26 a_7621_1419.n5 72.9062
+R70 a_7621_1419.n4 a_7621_1419.n5 36.2179
+R71 a_7621_1419.t24 a_7621_1419.n5 72.9062
+R72 a_7621_1419.t24 a_7621_1419.n6 72.9062
+R73 a_7621_1419.n5 a_7621_1419.n6 36.2179
+R74 a_7621_1419.t22 a_7621_1419.n6 72.9062
+R75 a_7621_1419.t22 a_7621_1419.n7 72.9062
+R76 a_7621_1419.n6 a_7621_1419.n7 36.2179
+R77 a_7621_1419.t20 a_7621_1419.n7 101.109
+R78 a_7621_1419.t20 a_7621_1419.n0 51.4332
+R79 a_7621_1419.n7 a_7621_1419.n0 25.5507
+R80 a_7621_1419.t5 a_7621_1419.n8 53.3975
+R81 a_7621_1419.t5 a_7621_1419.t4 160.886
+R82 a_7621_1419.n8 a_7621_1419.t4 79.9236
+R83 a_7621_1419.t7 a_7621_1419.n9 72.9062
+R84 a_7621_1419.t7 a_7621_1419.n8 72.9062
+R85 a_7621_1419.n9 a_7621_1419.n8 36.2179
+R86 a_7621_1419.t9 a_7621_1419.n10 72.9062
+R87 a_7621_1419.t9 a_7621_1419.n9 72.9062
+R88 a_7621_1419.n10 a_7621_1419.n9 36.2179
+R89 a_7621_1419.t11 a_7621_1419.n11 72.9062
+R90 a_7621_1419.t11 a_7621_1419.n10 72.9062
+R91 a_7621_1419.n11 a_7621_1419.n10 36.2179
+R92 a_7621_1419.t13 a_7621_1419.n12 72.9062
+R93 a_7621_1419.t13 a_7621_1419.n11 72.9062
+R94 a_7621_1419.n12 a_7621_1419.n11 36.2179
+R95 a_7621_1419.t15 a_7621_1419.n13 72.9062
+R96 a_7621_1419.t15 a_7621_1419.n12 72.9062
+R97 a_7621_1419.n13 a_7621_1419.n12 36.2179
+R98 a_7621_1419.t17 a_7621_1419.n14 72.9062
+R99 a_7621_1419.t17 a_7621_1419.n13 72.9062
+R100 a_7621_1419.n14 a_7621_1419.n13 36.2179
+R101 a_7621_1419.t19 a_7621_1419.n0 51.0534
+R102 a_7621_1419.t19 a_7621_1419.n14 102.106
+R103 a_7621_1419.n0 a_7621_1419.n14 25.3621
+R104 a_7621_1419.n0 a_7621_1419.t3 64.0397
+R105 a_7621_1419.n0 a_7621_1419.t1 113.629
+R106 a_7621_1419.t3 a_7621_1419.t1 34.067
+R107 a_17421_1180.n7 a_17421_1180.t6 29.2005
+R108 a_17421_1180.n6 a_17421_1180.t24 29.2005
+R109 a_17421_1180.n5 a_17421_1180.t26 29.2005
+R110 a_17421_1180.n4 a_17421_1180.t28 29.2005
+R111 a_17421_1180.n3 a_17421_1180.t30 29.2005
+R112 a_17421_1180.n2 a_17421_1180.t32 29.2005
+R113 a_17421_1180.n1 a_17421_1180.t34 29.2005
+R114 a_17421_1180.n0 a_17421_1180.t36 29.2005
+R115 a_17421_1180.n15 a_17421_1180.t1 29.2005
+R116 a_17421_1180.n14 a_17421_1180.t21 29.2005
+R117 a_17421_1180.n13 a_17421_1180.t19 29.2005
+R118 a_17421_1180.n12 a_17421_1180.t17 29.2005
+R119 a_17421_1180.n11 a_17421_1180.t15 29.2005
+R120 a_17421_1180.n10 a_17421_1180.t13 29.2005
+R121 a_17421_1180.n9 a_17421_1180.t11 29.2005
+R122 a_17421_1180.n8 a_17421_1180.t9 29.2005
+R123 a_17421_1180.t5 a_17421_1180.t2 3.46544
+R124 a_17421_1180.t37 a_17421_1180.t38 160.886
+R125 a_17421_1180.t37 a_17421_1180.n0 53.3975
+R126 a_17421_1180.t38 a_17421_1180.n0 79.9236
+R127 a_17421_1180.t35 a_17421_1180.n0 72.9062
+R128 a_17421_1180.t35 a_17421_1180.n1 72.9062
+R129 a_17421_1180.n0 a_17421_1180.n1 36.2179
+R130 a_17421_1180.t33 a_17421_1180.n1 72.9062
+R131 a_17421_1180.t33 a_17421_1180.n2 72.9062
+R132 a_17421_1180.n1 a_17421_1180.n2 36.2179
+R133 a_17421_1180.t31 a_17421_1180.n2 72.9062
+R134 a_17421_1180.t31 a_17421_1180.n3 72.9062
+R135 a_17421_1180.n2 a_17421_1180.n3 36.2179
+R136 a_17421_1180.t29 a_17421_1180.n3 72.9062
+R137 a_17421_1180.t29 a_17421_1180.n4 72.9062
+R138 a_17421_1180.n3 a_17421_1180.n4 36.2179
+R139 a_17421_1180.t27 a_17421_1180.n4 72.9062
+R140 a_17421_1180.t27 a_17421_1180.n5 72.9062
+R141 a_17421_1180.n4 a_17421_1180.n5 36.2179
+R142 a_17421_1180.t25 a_17421_1180.n5 72.9062
+R143 a_17421_1180.t25 a_17421_1180.n6 72.9062
+R144 a_17421_1180.n5 a_17421_1180.n6 36.2179
+R145 a_17421_1180.t23 a_17421_1180.n6 72.9062
+R146 a_17421_1180.t23 a_17421_1180.n7 72.9062
+R147 a_17421_1180.n6 a_17421_1180.n7 36.2179
+R148 a_17421_1180.t4 a_17421_1180.n7 102.106
+R149 a_17421_1180.t4 a_17421_1180.n16 51.0534
+R150 a_17421_1180.n7 a_17421_1180.n16 25.3621
+R151 a_17421_1180.t8 a_17421_1180.n8 53.3975
+R152 a_17421_1180.t8 a_17421_1180.t7 160.886
+R153 a_17421_1180.n8 a_17421_1180.t7 79.9236
+R154 a_17421_1180.t10 a_17421_1180.n9 72.9062
+R155 a_17421_1180.t10 a_17421_1180.n8 72.9062
+R156 a_17421_1180.n9 a_17421_1180.n8 36.2179
+R157 a_17421_1180.t12 a_17421_1180.n10 72.9062
+R158 a_17421_1180.t12 a_17421_1180.n9 72.9062
+R159 a_17421_1180.n10 a_17421_1180.n9 36.2179
+R160 a_17421_1180.t14 a_17421_1180.n11 72.9062
+R161 a_17421_1180.t14 a_17421_1180.n10 72.9062
+R162 a_17421_1180.n11 a_17421_1180.n10 36.2179
+R163 a_17421_1180.t16 a_17421_1180.n12 72.9062
+R164 a_17421_1180.t16 a_17421_1180.n11 72.9062
+R165 a_17421_1180.n12 a_17421_1180.n11 36.2179
+R166 a_17421_1180.t18 a_17421_1180.n13 72.9062
+R167 a_17421_1180.t18 a_17421_1180.n12 72.9062
+R168 a_17421_1180.n13 a_17421_1180.n12 36.2179
+R169 a_17421_1180.t20 a_17421_1180.n14 72.9062
+R170 a_17421_1180.t20 a_17421_1180.n13 72.9062
+R171 a_17421_1180.n14 a_17421_1180.n13 36.2179
+R172 a_17421_1180.t22 a_17421_1180.n15 72.9062
+R173 a_17421_1180.t22 a_17421_1180.n14 72.9062
+R174 a_17421_1180.n15 a_17421_1180.n14 36.2179
+R175 a_17421_1180.t3 a_17421_1180.n16 51.0534
+R176 a_17421_1180.t3 a_17421_1180.n15 102.106
+R177 a_17421_1180.n16 a_17421_1180.n15 25.3621
+R178 a_17421_1180.n16 a_17421_1180.t0 94.0271
+R179 a_17421_1180.n16 a_17421_1180.t2 37.7088
+R180 a_17421_1180.t0 a_17421_1180.t2 173.464
+R181 a_1549_9860.t1 a_1549_9860.n13 12.6864
+R182 a_1549_9860.n0 a_1549_9860.t15 6.01662
+R183 a_1549_9860.n13 a_1549_9860.t33 5.50019
+R184 a_1549_9860.n0 a_1549_9860.t21 5.3609
+R185 a_1549_9860.n0 a_1549_9860.t32 5.3609
+R186 a_1549_9860.n1 a_1549_9860.t2 5.3609
+R187 a_1549_9860.n1 a_1549_9860.t3 5.3609
+R188 a_1549_9860.n2 a_1549_9860.t4 5.3609
+R189 a_1549_9860.n2 a_1549_9860.t5 5.3609
+R190 a_1549_9860.n3 a_1549_9860.t6 5.3609
+R191 a_1549_9860.n3 a_1549_9860.t7 5.3609
+R192 a_1549_9860.n4 a_1549_9860.t8 5.3609
+R193 a_1549_9860.n4 a_1549_9860.t9 5.3609
+R194 a_1549_9860.n5 a_1549_9860.t10 5.3609
+R195 a_1549_9860.n5 a_1549_9860.t11 5.3609
+R196 a_1549_9860.n6 a_1549_9860.t12 5.3609
+R197 a_1549_9860.n6 a_1549_9860.t13 5.3609
+R198 a_1549_9860.n14 a_1549_9860.t16 5.3609
+R199 a_1549_9860.n7 a_1549_9860.t18 5.3609
+R200 a_1549_9860.n7 a_1549_9860.t19 5.3609
+R201 a_1549_9860.n8 a_1549_9860.t20 5.3609
+R202 a_1549_9860.n8 a_1549_9860.t22 5.3609
+R203 a_1549_9860.n9 a_1549_9860.t23 5.3609
+R204 a_1549_9860.n9 a_1549_9860.t24 5.3609
+R205 a_1549_9860.n10 a_1549_9860.t25 5.3609
+R206 a_1549_9860.n10 a_1549_9860.t26 5.3609
+R207 a_1549_9860.n11 a_1549_9860.t27 5.3609
+R208 a_1549_9860.n11 a_1549_9860.t28 5.3609
+R209 a_1549_9860.n12 a_1549_9860.t29 5.3609
+R210 a_1549_9860.n12 a_1549_9860.t30 5.3609
+R211 a_1549_9860.n13 a_1549_9860.t31 5.3609
+R212 a_1549_9860.t0 a_1549_9860.t1 3.07482
+R213 a_1549_9860.n1 a_1549_9860.n0 1.96764
+R214 a_1549_9860.n12 a_1549_9860.n11 1.31193
+R215 a_1549_9860.n11 a_1549_9860.n10 1.31193
+R216 a_1549_9860.n10 a_1549_9860.n9 1.31193
+R217 a_1549_9860.n9 a_1549_9860.n8 1.31193
+R218 a_1549_9860.n8 a_1549_9860.n7 1.31193
+R219 a_1549_9860.n6 a_1549_9860.n5 1.31193
+R220 a_1549_9860.n5 a_1549_9860.n4 1.31193
+R221 a_1549_9860.n4 a_1549_9860.n3 1.31193
+R222 a_1549_9860.n3 a_1549_9860.n2 1.31193
+R223 a_1549_9860.n2 a_1549_9860.n1 1.31193
+R224 a_1549_9860.n13 a_1549_9860.n12 1.17264
+R225 a_1549_9860.n7 a_1549_9860.n14 2.9442
+R226 a_1549_9860.n7 a_1549_9860.t17 12.0327
+R227 a_1549_9860.n14 a_1549_9860.t17 12.0327
+R228 a_1549_9860.n14 a_1549_9860.n6 7.02488
+R229 a_1549_9860.n14 a_1549_9860.t14 28.7123
+R230 a_1549_9860.n6 a_1549_9860.t14 8.20387
+R231 a_1329_11569.n18 a_1329_11569.t43 29.2005
+R232 a_1329_11569.n17 a_1329_11569.t45 29.2005
+R233 a_1329_11569.n16 a_1329_11569.t47 29.2005
+R234 a_1329_11569.n15 a_1329_11569.t49 29.2005
+R235 a_1329_11569.n14 a_1329_11569.t51 29.2005
+R236 a_1329_11569.n13 a_1329_11569.t53 29.2005
+R237 a_1329_11569.n12 a_1329_11569.t55 29.2005
+R238 a_1329_11569.n11 a_1329_11569.t57 29.2005
+R239 a_1329_11569.n10 a_1329_11569.t59 29.2005
+R240 a_1329_11569.n9 a_1329_11569.t61 29.2005
+R241 a_1329_11569.n8 a_1329_11569.t63 29.2005
+R242 a_1329_11569.n7 a_1329_11569.t65 29.2005
+R243 a_1329_11569.n6 a_1329_11569.t67 29.2005
+R244 a_1329_11569.n5 a_1329_11569.t69 29.2005
+R245 a_1329_11569.n4 a_1329_11569.t71 29.2005
+R246 a_1329_11569.n3 a_1329_11569.t73 29.2005
+R247 a_1329_11569.n2 a_1329_11569.t75 29.2005
+R248 a_1329_11569.n1 a_1329_11569.t77 29.2005
+R249 a_1329_11569.n0 a_1329_11569.t79 29.2005
+R250 a_1329_11569.n37 a_1329_11569.t1 29.2005
+R251 a_1329_11569.n36 a_1329_11569.t40 29.2005
+R252 a_1329_11569.n35 a_1329_11569.t38 29.2005
+R253 a_1329_11569.n34 a_1329_11569.t36 29.2005
+R254 a_1329_11569.n33 a_1329_11569.t34 29.2005
+R255 a_1329_11569.n32 a_1329_11569.t32 29.2005
+R256 a_1329_11569.n31 a_1329_11569.t30 29.2005
+R257 a_1329_11569.n30 a_1329_11569.t28 29.2005
+R258 a_1329_11569.n29 a_1329_11569.t26 29.2005
+R259 a_1329_11569.n28 a_1329_11569.t24 29.2005
+R260 a_1329_11569.n27 a_1329_11569.t22 29.2005
+R261 a_1329_11569.n26 a_1329_11569.t20 29.2005
+R262 a_1329_11569.n25 a_1329_11569.t18 29.2005
+R263 a_1329_11569.n24 a_1329_11569.t16 29.2005
+R264 a_1329_11569.n23 a_1329_11569.t14 29.2005
+R265 a_1329_11569.n22 a_1329_11569.t12 29.2005
+R266 a_1329_11569.n21 a_1329_11569.t10 29.2005
+R267 a_1329_11569.n20 a_1329_11569.t8 29.2005
+R268 a_1329_11569.n19 a_1329_11569.t6 29.2005
+R269 a_1329_11569.t80 a_1329_11569.t81 160.886
+R270 a_1329_11569.t80 a_1329_11569.n0 53.3975
+R271 a_1329_11569.t81 a_1329_11569.n0 79.9236
+R272 a_1329_11569.t78 a_1329_11569.n0 72.9062
+R273 a_1329_11569.t78 a_1329_11569.n1 72.9062
+R274 a_1329_11569.n0 a_1329_11569.n1 36.2179
+R275 a_1329_11569.t76 a_1329_11569.n1 72.9062
+R276 a_1329_11569.t76 a_1329_11569.n2 72.9062
+R277 a_1329_11569.n1 a_1329_11569.n2 36.2179
+R278 a_1329_11569.t74 a_1329_11569.n2 72.9062
+R279 a_1329_11569.t74 a_1329_11569.n3 72.9062
+R280 a_1329_11569.n2 a_1329_11569.n3 36.2179
+R281 a_1329_11569.t72 a_1329_11569.n3 72.9062
+R282 a_1329_11569.t72 a_1329_11569.n4 72.9062
+R283 a_1329_11569.n3 a_1329_11569.n4 36.2179
+R284 a_1329_11569.t70 a_1329_11569.n4 72.9062
+R285 a_1329_11569.t70 a_1329_11569.n5 72.9062
+R286 a_1329_11569.n4 a_1329_11569.n5 36.2179
+R287 a_1329_11569.t68 a_1329_11569.n5 72.9062
+R288 a_1329_11569.t68 a_1329_11569.n6 72.9062
+R289 a_1329_11569.n5 a_1329_11569.n6 36.2179
+R290 a_1329_11569.t66 a_1329_11569.n6 72.9062
+R291 a_1329_11569.t66 a_1329_11569.n7 72.9062
+R292 a_1329_11569.n6 a_1329_11569.n7 36.2179
+R293 a_1329_11569.t64 a_1329_11569.n7 72.9062
+R294 a_1329_11569.t64 a_1329_11569.n8 72.9062
+R295 a_1329_11569.n7 a_1329_11569.n8 36.2179
+R296 a_1329_11569.t62 a_1329_11569.n8 72.9062
+R297 a_1329_11569.t62 a_1329_11569.n9 72.9062
+R298 a_1329_11569.n8 a_1329_11569.n9 36.2179
+R299 a_1329_11569.t60 a_1329_11569.n9 72.9062
+R300 a_1329_11569.t60 a_1329_11569.n10 72.9062
+R301 a_1329_11569.n9 a_1329_11569.n10 36.2179
+R302 a_1329_11569.t58 a_1329_11569.n10 72.9062
+R303 a_1329_11569.t58 a_1329_11569.n11 72.9062
+R304 a_1329_11569.n10 a_1329_11569.n11 36.2179
+R305 a_1329_11569.t56 a_1329_11569.n11 72.9062
+R306 a_1329_11569.t56 a_1329_11569.n12 72.9062
+R307 a_1329_11569.n11 a_1329_11569.n12 36.2179
+R308 a_1329_11569.t54 a_1329_11569.n12 72.9062
+R309 a_1329_11569.t54 a_1329_11569.n13 72.9062
+R310 a_1329_11569.n12 a_1329_11569.n13 36.2179
+R311 a_1329_11569.t52 a_1329_11569.n13 72.9062
+R312 a_1329_11569.t52 a_1329_11569.n14 72.9062
+R313 a_1329_11569.n13 a_1329_11569.n14 36.2179
+R314 a_1329_11569.t50 a_1329_11569.n14 72.9062
+R315 a_1329_11569.t50 a_1329_11569.n15 72.9062
+R316 a_1329_11569.n14 a_1329_11569.n15 36.2179
+R317 a_1329_11569.t48 a_1329_11569.n15 72.9062
+R318 a_1329_11569.t48 a_1329_11569.n16 72.9062
+R319 a_1329_11569.n15 a_1329_11569.n16 36.2179
+R320 a_1329_11569.t46 a_1329_11569.n16 72.9062
+R321 a_1329_11569.t46 a_1329_11569.n17 72.9062
+R322 a_1329_11569.n16 a_1329_11569.n17 36.2179
+R323 a_1329_11569.t44 a_1329_11569.n17 72.9062
+R324 a_1329_11569.t44 a_1329_11569.n18 72.9062
+R325 a_1329_11569.n17 a_1329_11569.n18 36.2179
+R326 a_1329_11569.t42 a_1329_11569.n18 102.106
+R327 a_1329_11569.t42 a_1329_11569.n38 51.0534
+R328 a_1329_11569.n18 a_1329_11569.n38 25.3621
+R329 a_1329_11569.t5 a_1329_11569.n19 53.3975
+R330 a_1329_11569.t5 a_1329_11569.t4 160.886
+R331 a_1329_11569.n19 a_1329_11569.t4 79.9236
+R332 a_1329_11569.t7 a_1329_11569.n20 72.9062
+R333 a_1329_11569.t7 a_1329_11569.n19 72.9062
+R334 a_1329_11569.n20 a_1329_11569.n19 36.2179
+R335 a_1329_11569.t9 a_1329_11569.n21 72.9062
+R336 a_1329_11569.t9 a_1329_11569.n20 72.9062
+R337 a_1329_11569.n21 a_1329_11569.n20 36.2179
+R338 a_1329_11569.t11 a_1329_11569.n22 72.9062
+R339 a_1329_11569.t11 a_1329_11569.n21 72.9062
+R340 a_1329_11569.n22 a_1329_11569.n21 36.2179
+R341 a_1329_11569.t13 a_1329_11569.n23 72.9062
+R342 a_1329_11569.t13 a_1329_11569.n22 72.9062
+R343 a_1329_11569.n23 a_1329_11569.n22 36.2179
+R344 a_1329_11569.t15 a_1329_11569.n24 72.9062
+R345 a_1329_11569.t15 a_1329_11569.n23 72.9062
+R346 a_1329_11569.n24 a_1329_11569.n23 36.2179
+R347 a_1329_11569.t17 a_1329_11569.n25 72.9062
+R348 a_1329_11569.t17 a_1329_11569.n24 72.9062
+R349 a_1329_11569.n25 a_1329_11569.n24 36.2179
+R350 a_1329_11569.t19 a_1329_11569.n26 72.9062
+R351 a_1329_11569.t19 a_1329_11569.n25 72.9062
+R352 a_1329_11569.n26 a_1329_11569.n25 36.2179
+R353 a_1329_11569.t21 a_1329_11569.n27 72.9062
+R354 a_1329_11569.t21 a_1329_11569.n26 72.9062
+R355 a_1329_11569.n27 a_1329_11569.n26 36.2179
+R356 a_1329_11569.t23 a_1329_11569.n28 72.9062
+R357 a_1329_11569.t23 a_1329_11569.n27 72.9062
+R358 a_1329_11569.n28 a_1329_11569.n27 36.2179
+R359 a_1329_11569.t25 a_1329_11569.n29 72.9062
+R360 a_1329_11569.t25 a_1329_11569.n28 72.9062
+R361 a_1329_11569.n29 a_1329_11569.n28 36.2179
+R362 a_1329_11569.t27 a_1329_11569.n30 72.9062
+R363 a_1329_11569.t27 a_1329_11569.n29 72.9062
+R364 a_1329_11569.n30 a_1329_11569.n29 36.2179
+R365 a_1329_11569.t29 a_1329_11569.n31 72.9062
+R366 a_1329_11569.t29 a_1329_11569.n30 72.9062
+R367 a_1329_11569.n31 a_1329_11569.n30 36.2179
+R368 a_1329_11569.t31 a_1329_11569.n32 72.9062
+R369 a_1329_11569.t31 a_1329_11569.n31 72.9062
+R370 a_1329_11569.n32 a_1329_11569.n31 36.2179
+R371 a_1329_11569.t33 a_1329_11569.n33 72.9062
+R372 a_1329_11569.t33 a_1329_11569.n32 72.9062
+R373 a_1329_11569.n33 a_1329_11569.n32 36.2179
+R374 a_1329_11569.t35 a_1329_11569.n34 72.9062
+R375 a_1329_11569.t35 a_1329_11569.n33 72.9062
+R376 a_1329_11569.n34 a_1329_11569.n33 36.2179
+R377 a_1329_11569.t37 a_1329_11569.n35 72.9062
+R378 a_1329_11569.t37 a_1329_11569.n34 72.9062
+R379 a_1329_11569.n35 a_1329_11569.n34 36.2179
+R380 a_1329_11569.t39 a_1329_11569.n36 72.9062
+R381 a_1329_11569.t39 a_1329_11569.n35 72.9062
+R382 a_1329_11569.n36 a_1329_11569.n35 36.2179
+R383 a_1329_11569.t41 a_1329_11569.n37 72.9062
+R384 a_1329_11569.t41 a_1329_11569.n36 72.9062
+R385 a_1329_11569.n37 a_1329_11569.n36 36.2179
+R386 a_1329_11569.t3 a_1329_11569.n38 51.0534
+R387 a_1329_11569.t3 a_1329_11569.n37 102.106
+R388 a_1329_11569.n38 a_1329_11569.n37 25.3621
+R389 a_1329_11569.n38 a_1329_11569.t0 54.4698
+R390 a_1329_11569.n38 a_1329_11569.t2 66.0623
+R391 a_1329_11569.t0 a_1329_11569.t2 73.9764
+R392 a_10281_17280.n7 a_10281_17280.t22 52.9776
+R393 a_10281_17280.n8 a_10281_17280.t24 52.9776
+R394 a_10281_17280.n6 a_10281_17280.t27 52.9776
+R395 a_10281_17280.n5 a_10281_17280.t29 52.9776
+R396 a_10281_17280.t19 a_10281_17280.t18 3.07945
+R397 a_10281_17280.n0 a_10281_17280.t0 3.05127
+R398 a_10281_17280.n3 a_10281_17280.t13 2.72101
+R399 a_10281_17280.n0 a_10281_17280.t11 2.7202
+R400 a_10281_17280.n0 a_10281_17280.t14 2.7202
+R401 a_10281_17280.n0 a_10281_17280.t15 2.7202
+R402 a_10281_17280.n1 a_10281_17280.t1 2.7202
+R403 a_10281_17280.n1 a_10281_17280.t2 2.7202
+R404 a_10281_17280.n1 a_10281_17280.t3 2.7202
+R405 a_10281_17280.n1 a_10281_17280.t4 2.7202
+R406 a_10281_17280.n1 a_10281_17280.t5 2.7202
+R407 a_10281_17280.n1 a_10281_17280.t6 2.7202
+R408 a_10281_17280.n2 a_10281_17280.t7 2.7202
+R409 a_10281_17280.n2 a_10281_17280.t8 2.7202
+R410 a_10281_17280.n3 a_10281_17280.t9 2.7202
+R411 a_10281_17280.n3 a_10281_17280.t10 2.7202
+R412 a_10281_17280.n3 a_10281_17280.t12 2.7202
+R413 a_10281_17280.n2 a_10281_17280.n1 1.82139
+R414 a_10281_17280.n1 a_10281_17280.n0 1.32479
+R415 a_10281_17280.n3 a_10281_17280.n2 1.32398
+R416 a_10281_17280.t17 a_10281_17280.n3 34.6406
+R417 a_10281_17280.t17 a_10281_17280.n4 116.019
+R418 a_10281_17280.n3 a_10281_17280.n4 76.0095
+R419 a_10281_17280.t30 a_10281_17280.t31 210.482
+R420 a_10281_17280.t30 a_10281_17280.n5 121.296
+R421 a_10281_17280.t31 a_10281_17280.n5 150.135
+R422 a_10281_17280.t28 a_10281_17280.n5 83.2328
+R423 a_10281_17280.t28 a_10281_17280.n6 249.697
+R424 a_10281_17280.n5 a_10281_17280.n6 59.3695
+R425 a_10281_17280.t26 a_10281_17280.n6 165.821
+R426 a_10281_17280.t26 a_10281_17280.n4 87.631
+R427 a_10281_17280.n6 a_10281_17280.n4 20.8359
+R428 a_10281_17280.t21 a_10281_17280.n7 121.296
+R429 a_10281_17280.t21 a_10281_17280.t20 210.482
+R430 a_10281_17280.n7 a_10281_17280.t20 150.135
+R431 a_10281_17280.t23 a_10281_17280.n8 249.697
+R432 a_10281_17280.t23 a_10281_17280.n7 83.2328
+R433 a_10281_17280.n8 a_10281_17280.n7 59.3695
+R434 a_10281_17280.t25 a_10281_17280.n4 85.7642
+R435 a_10281_17280.t25 a_10281_17280.n8 171.528
+R436 a_10281_17280.n4 a_10281_17280.n8 20.3921
+R437 a_10281_17280.n4 a_10281_17280.t18 32.1858
+R438 a_10281_17280.n4 a_10281_17280.t16 74.8362
+R439 a_10281_17280.t18 a_10281_17280.t16 42.7451
+R440 OUTP.n5 OUTP.t45 12.7384
+R441 OUTP.n6 OUTP.t0 10.5376
+R442 OUTP.n2 OUTP.n5 9.0914
+R443 OUTP.n5 OUTP.n4 7.41147
+R444 OUTP.n5 OUTP.n6 4.23357
+R445 OUTP.n3 OUTP.t38 3.32204
+R446 OUTP.n0 OUTP.t28 3.27471
+R447 OUTP.n1 OUTP.t35 3.27471
+R448 OUTP.n4 OUTP.t43 3.04883
+R449 OUTP.n3 OUTP.t39 3.03918
+R450 OUTP.n3 OUTP.t40 3.03918
+R451 OUTP.n4 OUTP.t41 3.03918
+R452 OUTP.n4 OUTP.t42 3.03918
+R453 OUTP.n0 OUTP.t29 2.78293
+R454 OUTP.n0 OUTP.t30 2.78293
+R455 OUTP.n2 OUTP.t31 2.78293
+R456 OUTP.n2 OUTP.t32 2.78293
+R457 OUTP.n1 OUTP.t33 2.78293
+R458 OUTP.n1 OUTP.t34 2.78293
+R459 OUTP.n2 OUTP.n1 1.85755
+R460 OUTP.n2 OUTP.n0 1.34005
+R461 OUTP.n4 OUTP.n3 1.26371
+R462 OUTP.n6 OUTP.t44 37.8475
+R463 OUTP.n6 OUTP.t36 20.7474
+R464 OUTP.t44 OUTP.t36 42.0159
+R465 OUTP.n2 OUTP 32.1339
+R466 OUTP.n2 OUTP.t37 40.9628
+R467 OUTP OUTP.t37 37.4997
+R468 OUTN.n2 OUTN.t45 14.923
+R469 OUTN.n2 OUTN.n3 9.63663
+R470 OUTN.n4 OUTN.t42 8.79059
+R471 OUTN.n1 OUTN.n4 8.6072
+R472 OUTN.n2 OUTN.n0 4.88744
+R473 OUTN.n1 OUTN.t28 3.55593
+R474 OUTN.n3 OUTN.t33 3.53825
+R475 OUTN.n1 OUTN.t29 3.50128
+R476 OUTN.n1 OUTN.t30 3.50128
+R477 OUTN.n1 OUTN.t31 3.50128
+R478 OUTN.n3 OUTN.t32 3.50128
+R479 OUTN.n0 OUTN.t41 3.19645
+R480 OUTN.n0 OUTN.t36 2.70467
+R481 OUTN.n0 OUTN.t37 2.70467
+R482 OUTN.n0 OUTN.t38 2.70467
+R483 OUTN.n0 OUTN.t39 2.70467
+R484 OUTN.n0 OUTN.t40 2.70467
+R485 OUTN.n3 OUTN.n1 1.18175
+R486 OUTN.n0 OUTN.t34 9.098
+R487 OUTN.n0 OUTN.t35 7.6981
+R488 OUTN.t34 OUTN.t35 9.09579
+R489 OUTN.n4 OUTN.t44 21.797
+R490 OUTN.n4 OUTN.t0 4.0931
+R491 OUTN.t44 OUTN.t0 31.0092
+R492 OUTN OUTN.n2 23.9191
+R493 OUTN OUTN.t43 30.8587
+R494 OUTN.n2 OUTN.t43 44.8344
+R495 INP.n1 INP.t32 155.49
+R496 INP.n2 INP.t30 155.49
+R497 INP.n3 INP.t28 155.49
+R498 INP.n4 INP.t26 155.49
+R499 INP.n5 INP.t24 155.49
+R500 INP.n6 INP.t22 155.49
+R501 INP.n7 INP.t20 155.49
+R502 INP.n14 INP.t17 155.49
+R503 INP.n13 INP.t15 155.49
+R504 INP.n12 INP.t13 155.49
+R505 INP.n11 INP.t11 155.49
+R506 INP.n10 INP.t9 155.49
+R507 INP.n9 INP.t7 155.49
+R508 INP.n8 INP.t5 155.49
+R509 INP.n0 INP.t0 7.25969
+R510 INP.n0 INP.t1 43.5353
+R511 INP.n0 INP.t2 14.0243
+R512 INP.t1 INP.t2 9.65265
+R513 INP.t33 INP.t34 924.184
+R514 INP.t33 INP.n1 240.119
+R515 INP.t34 INP.n1 262.887
+R516 INP.t31 INP.n1 222.064
+R517 INP.t31 INP.n2 666.189
+R518 INP.n1 INP.n2 63.1668
+R519 INP.t29 INP.n2 222.064
+R520 INP.t29 INP.n3 666.189
+R521 INP.n2 INP.n3 63.1668
+R522 INP.t27 INP.n3 222.064
+R523 INP.t27 INP.n4 666.189
+R524 INP.n3 INP.n4 63.1668
+R525 INP.t25 INP.n4 222.064
+R526 INP.t25 INP.n5 666.189
+R527 INP.n4 INP.n5 63.1668
+R528 INP.t23 INP.n5 222.064
+R529 INP.t23 INP.n6 666.189
+R530 INP.n5 INP.n6 63.1668
+R531 INP.t21 INP.n6 222.064
+R532 INP.t21 INP.n7 666.189
+R533 INP.n6 INP.n7 63.1668
+R534 INP.t19 INP.n7 232.429
+R535 INP.t19 INP.n15 581.073
+R536 INP.n7 INP.n15 55.0962
+R537 INP.t4 INP.n8 240.119
+R538 INP.t4 INP.t3 924.184
+R539 INP.n8 INP.t3 262.887
+R540 INP.t6 INP.n9 666.189
+R541 INP.t6 INP.n8 222.064
+R542 INP.n9 INP.n8 63.1668
+R543 INP.t8 INP.n10 666.189
+R544 INP.t8 INP.n9 222.064
+R545 INP.n10 INP.n9 63.1668
+R546 INP.t10 INP.n11 666.189
+R547 INP.t10 INP.n10 222.064
+R548 INP.n11 INP.n10 63.1668
+R549 INP.t12 INP.n12 666.189
+R550 INP.t12 INP.n11 222.064
+R551 INP.n12 INP.n11 63.1668
+R552 INP.t14 INP.n13 666.189
+R553 INP.t14 INP.n12 222.064
+R554 INP.n13 INP.n12 63.1668
+R555 INP.t16 INP.n14 666.189
+R556 INP.t16 INP.n13 222.064
+R557 INP.n14 INP.n13 63.1668
+R558 INP.t18 INP.n15 581.073
+R559 INP.t18 INP.n14 232.429
+R560 INP.n15 INP.n14 55.0962
+R561 INP.n0 INP 39.0756
+R562 INP.n0 INP.n15 23.6531
+R563 INP INP.n15 67.6919
+R564 INN.n8 INN.t3 153.885
+R565 INN.n9 INN.t6 153.885
+R566 INN.n10 INN.t8 153.885
+R567 INN.n11 INN.t10 153.885
+R568 INN.n12 INN.t12 153.885
+R569 INN.n13 INN.t14 153.885
+R570 INN.n14 INN.t16 153.885
+R571 INN.n7 INN.t19 153.885
+R572 INN.n6 INN.t22 153.885
+R573 INN.n5 INN.t24 153.885
+R574 INN.n4 INN.t26 153.885
+R575 INN.n3 INN.t28 153.885
+R576 INN.n2 INN.t30 153.885
+R577 INN.n1 INN.t32 153.885
+R578 INN INN.n0 21.7333
+R579 INN.n0 INN.n15 19.1977
+R580 INN.n0 INN.t0 4.1527
+R581 INN.t21 INN.n0 47.4801
+R582 INN.t21 INN.t5 18.8579
+R583 INN.n0 INN.t5 7.61814
+R584 INN.t33 INN.t34 909.203
+R585 INN.t33 INN.n1 238.476
+R586 INN.t34 INN.n1 261.324
+R587 INN.t31 INN.n1 219.923
+R588 INN.t31 INN.n2 659.765
+R589 INN.n1 INN.n2 63.2105
+R590 INN.t29 INN.n2 219.923
+R591 INN.t29 INN.n3 659.765
+R592 INN.n2 INN.n3 63.2105
+R593 INN.t27 INN.n3 219.923
+R594 INN.t27 INN.n4 659.765
+R595 INN.n3 INN.n4 63.2105
+R596 INN.t25 INN.n4 219.923
+R597 INN.t25 INN.n5 659.765
+R598 INN.n4 INN.n5 63.2105
+R599 INN.t23 INN.n5 219.923
+R600 INN.t23 INN.n6 659.765
+R601 INN.n5 INN.n6 63.2105
+R602 INN.t20 INN.n6 219.923
+R603 INN.t20 INN.n7 659.765
+R604 INN.n6 INN.n7 63.2105
+R605 INN.t18 INN.n7 476.396
+R606 INN.t18 INN.n15 238.198
+R607 INN.n7 INN.n15 22.8215
+R608 INN.t2 INN.n8 238.476
+R609 INN.t2 INN.t1 909.203
+R610 INN.n8 INN.t1 261.324
+R611 INN.t4 INN.n9 659.765
+R612 INN.t4 INN.n8 219.923
+R613 INN.n9 INN.n8 63.2105
+R614 INN.t7 INN.n10 659.765
+R615 INN.t7 INN.n9 219.923
+R616 INN.n10 INN.n9 63.2105
+R617 INN.t9 INN.n11 659.765
+R618 INN.t9 INN.n10 219.923
+R619 INN.n11 INN.n10 63.2105
+R620 INN.t11 INN.n12 659.765
+R621 INN.t11 INN.n11 219.923
+R622 INN.n12 INN.n11 63.2105
+R623 INN.t13 INN.n13 659.765
+R624 INN.t13 INN.n12 219.923
+R625 INN.n13 INN.n12 63.2105
+R626 INN.t15 INN.n14 659.765
+R627 INN.t15 INN.n13 219.923
+R628 INN.n14 INN.n13 63.2105
+R629 INN.t17 INN.n15 238.198
+R630 INN.t17 INN.n14 476.396
+R631 INN.n15 INN.n14 22.8215
+C282 VCM VSUBS 3.20507f
+C283 IREF VSUBS 6.08435f
+C284 INN VSUBS 0.82059f
+C285 INP VSUBS 1.1227f
+C286 OUTP VSUBS 0.7388f
+C287 OUTN VSUBS 0.6814f
+C288 VSS VSUBS 0.182p
+C289 VDD VSUBS 0.78096p
+C290 a_17876_1120# VSUBS 0.13339f
+C291 a_16260_1120# VSUBS 0.13339f
+C292 a_15460_1359# VSUBS 0.07602f
+C293 a_13169_1419# VSUBS 1.29065f ; **FLOATING
+C294 a_12620_1359# VSUBS 0.07602f
+C295 a_11716_1120# VSUBS 0.07602f
+C296 a_10100_1120# VSUBS 0.07602f
+C297 a_9300_1359# VSUBS 0.07602f
+C298 a_7009_1419# VSUBS 1.10169f ; **FLOATING
+C299 a_6460_1359# VSUBS 0.07602f
+C300 a_5736_1120# VSUBS 0.05235f
+C301 a_4770_1120# VSUBS 0.05235f
+C302 a_3696_1120# VSUBS 0.14773f
+C303 a_1080_1120# VSUBS 0.14773f
+C304 a_40196_10039# VSUBS 0.29833f
+C305 a_26720_10039# VSUBS 0.29833f
+C306 a_25872_9800# VSUBS 0.13339f
+C307 a_6720_1419# VSUBS 3.03531f ; **FLOATING
+C308 a_4969_1909# VSUBS 5.28329f ; **FLOATING
+C309 a_10729_9860# VSUBS 0.89285f ; **FLOATING
+C310 a_1000_9800# VSUBS 0.13339f
+C311 a_41060_19586# VSUBS 0.38459f ; **FLOATING
+C312 a_12949_2329# VSUBS 14.1676f ; **FLOATING
+C313 a_40220_17464# VSUBS 22.784f ; **FLOATING
+C314 a_40640_19586# VSUBS 0.44263f ; **FLOATING
+C315 a_38960_17464# VSUBS 0.28148f ; **FLOATING
+C316 a_38540_17464# VSUBS 0.39948f ; **FLOATING
+C317 a_38120_19586# VSUBS 0.41946f ; **FLOATING
+C318 a_6789_2329# VSUBS 14.4864f ; **FLOATING
+C319 a_37700_19586# VSUBS 0.38459f ; **FLOATING
+C320 a_36768_17220# VSUBS 0.13339f
+C321 a_25360_17220# VSUBS 0.13339f
+C322 a_24656_17459# VSUBS 0.06669f
+C323 a_20170_17459# VSUBS 0.06669f
+C324 a_19304_17220# VSUBS 0.13339f
+C325 a_9120_17220# VSUBS 0.13339f
+C326 a_24660_26186# VSUBS 1.00765f ; **FLOATING
+C327 a_23540_26186# VSUBS 0.94734f ; **FLOATING
+C328 a_22420_24464# VSUBS 1.0054f ; **FLOATING
+C329 a_21300_24464# VSUBS 0.94734f ; **FLOATING
+C330 a_20180_26186# VSUBS 1.0054f ; **FLOATING
+C331 a_17940_24464# VSUBS 13.1883f ; **FLOATING
+C332 a_16820_24464# VSUBS 10.4368f ; **FLOATING
+C333 a_19060_26186# VSUBS 0.95649f ; **FLOATING
+C334 INN.t5 VSUBS 19.6662f ; **FLOATING
+C335 INN.n0 VSUBS 2.36854f ; **FLOATING
+C336 INN.t21 VSUBS 44.9895f ; **FLOATING
+C337 INN.t0 VSUBS 0.04564f ; **FLOATING
+C338 INN.t18 VSUBS 0.09927f ; **FLOATING
+C339 INN.t19 VSUBS 0.09808f ; **FLOATING
+C340 INN.t20 VSUBS 0.1012f ; **FLOATING
+C341 INN.t22 VSUBS 0.09808f ; **FLOATING
+C342 INN.t23 VSUBS 0.1012f ; **FLOATING
+C343 INN.t24 VSUBS 0.09808f ; **FLOATING
+C344 INN.t25 VSUBS 0.1012f ; **FLOATING
+C345 INN.t26 VSUBS 0.09808f ; **FLOATING
+C346 INN.t27 VSUBS 0.1012f ; **FLOATING
+C347 INN.t28 VSUBS 0.09808f ; **FLOATING
+C348 INN.t29 VSUBS 0.1012f ; **FLOATING
+C349 INN.t30 VSUBS 0.09808f ; **FLOATING
+C350 INN.t31 VSUBS 0.1012f ; **FLOATING
+C351 INN.t32 VSUBS 0.09808f ; **FLOATING
+C352 INN.t33 VSUBS 0.11326f ; **FLOATING
+C353 INN.t34 VSUBS 0.11532f ; **FLOATING
+C354 INN.n1 VSUBS 0.13171f ; **FLOATING
+C355 INN.n2 VSUBS 0.08976f ; **FLOATING
+C356 INN.n3 VSUBS 0.08976f ; **FLOATING
+C357 INN.n4 VSUBS 0.08976f ; **FLOATING
+C358 INN.n5 VSUBS 0.08976f ; **FLOATING
+C359 INN.n6 VSUBS 0.08976f ; **FLOATING
+C360 INN.n7 VSUBS 0.06959f ; **FLOATING
+C361 INN.t17 VSUBS 0.09927f ; **FLOATING
+C362 INN.t16 VSUBS 0.09808f ; **FLOATING
+C363 INN.t15 VSUBS 0.1012f ; **FLOATING
+C364 INN.t14 VSUBS 0.09808f ; **FLOATING
+C365 INN.t13 VSUBS 0.1012f ; **FLOATING
+C366 INN.t12 VSUBS 0.09808f ; **FLOATING
+C367 INN.t11 VSUBS 0.1012f ; **FLOATING
+C368 INN.t10 VSUBS 0.09808f ; **FLOATING
+C369 INN.t9 VSUBS 0.1012f ; **FLOATING
+C370 INN.t8 VSUBS 0.09808f ; **FLOATING
+C371 INN.t7 VSUBS 0.1012f ; **FLOATING
+C372 INN.t6 VSUBS 0.09808f ; **FLOATING
+C373 INN.t4 VSUBS 0.1012f ; **FLOATING
+C374 INN.t3 VSUBS 0.09808f ; **FLOATING
+C375 INN.t2 VSUBS 0.11326f ; **FLOATING
+C376 INN.t1 VSUBS 0.11532f ; **FLOATING
+C377 INN.n8 VSUBS 0.13171f ; **FLOATING
+C378 INN.n9 VSUBS 0.08976f ; **FLOATING
+C379 INN.n10 VSUBS 0.08976f ; **FLOATING
+C380 INN.n11 VSUBS 0.08976f ; **FLOATING
+C381 INN.n12 VSUBS 0.08976f ; **FLOATING
+C382 INN.n13 VSUBS 0.08976f ; **FLOATING
+C383 INN.n14 VSUBS 0.06959f ; **FLOATING
+C384 INN.n15 VSUBS 0.94044f ; **FLOATING
+C385 INP.t2 VSUBS 20.6823f ; **FLOATING
+C386 INP.t1 VSUBS 46.9562f ; **FLOATING
+C387 INP.t0 VSUBS 0.05754f ; **FLOATING
+C388 INP.n0 VSUBS 1.95018f ; **FLOATING
+C389 INP.t19 VSUBS 0.10528f ; **FLOATING
+C390 INP.t20 VSUBS 0.1023f ; **FLOATING
+C391 INP.t21 VSUBS 0.10553f ; **FLOATING
+C392 INP.t22 VSUBS 0.1023f ; **FLOATING
+C393 INP.t23 VSUBS 0.10553f ; **FLOATING
+C394 INP.t24 VSUBS 0.1023f ; **FLOATING
+C395 INP.t25 VSUBS 0.10553f ; **FLOATING
+C396 INP.t26 VSUBS 0.1023f ; **FLOATING
+C397 INP.t27 VSUBS 0.10553f ; **FLOATING
+C398 INP.t28 VSUBS 0.1023f ; **FLOATING
+C399 INP.t29 VSUBS 0.10553f ; **FLOATING
+C400 INP.t30 VSUBS 0.1023f ; **FLOATING
+C401 INP.t31 VSUBS 0.10553f ; **FLOATING
+C402 INP.t32 VSUBS 0.1023f ; **FLOATING
+C403 INP.t33 VSUBS 0.1181f ; **FLOATING
+C404 INP.t34 VSUBS 0.12025f ; **FLOATING
+C405 INP.n1 VSUBS 0.13819f ; **FLOATING
+C406 INP.n2 VSUBS 0.09402f ; **FLOATING
+C407 INP.n3 VSUBS 0.09402f ; **FLOATING
+C408 INP.n4 VSUBS 0.09402f ; **FLOATING
+C409 INP.n5 VSUBS 0.09402f ; **FLOATING
+C410 INP.n6 VSUBS 0.09402f ; **FLOATING
+C411 INP.n7 VSUBS 0.09135f ; **FLOATING
+C412 INP.t18 VSUBS 0.10528f ; **FLOATING
+C413 INP.t17 VSUBS 0.1023f ; **FLOATING
+C414 INP.t16 VSUBS 0.10553f ; **FLOATING
+C415 INP.t15 VSUBS 0.1023f ; **FLOATING
+C416 INP.t14 VSUBS 0.10553f ; **FLOATING
+C417 INP.t13 VSUBS 0.1023f ; **FLOATING
+C418 INP.t12 VSUBS 0.10553f ; **FLOATING
+C419 INP.t11 VSUBS 0.1023f ; **FLOATING
+C420 INP.t10 VSUBS 0.10553f ; **FLOATING
+C421 INP.t9 VSUBS 0.1023f ; **FLOATING
+C422 INP.t8 VSUBS 0.10553f ; **FLOATING
+C423 INP.t7 VSUBS 0.1023f ; **FLOATING
+C424 INP.t6 VSUBS 0.10553f ; **FLOATING
+C425 INP.t5 VSUBS 0.1023f ; **FLOATING
+C426 INP.t4 VSUBS 0.1181f ; **FLOATING
+C427 INP.t3 VSUBS 0.12025f ; **FLOATING
+C428 INP.n8 VSUBS 0.13819f ; **FLOATING
+C429 INP.n9 VSUBS 0.09402f ; **FLOATING
+C430 INP.n10 VSUBS 0.09402f ; **FLOATING
+C431 INP.n11 VSUBS 0.09402f ; **FLOATING
+C432 INP.n12 VSUBS 0.09402f ; **FLOATING
+C433 INP.n13 VSUBS 0.09402f ; **FLOATING
+C434 INP.n14 VSUBS 0.09135f ; **FLOATING
+C435 INP.n15 VSUBS 1.16049f ; **FLOATING
+C436 OUTN.n0 VSUBS 0.74016f ; **FLOATING
+C437 OUTN.n1 VSUBS 0.36559f ; **FLOATING
+C438 OUTN.t33 VSUBS 0.04666f ; **FLOATING
+C439 OUTN.t32 VSUBS 0.04653f ; **FLOATING
+C440 OUTN.t31 VSUBS 0.04653f ; **FLOATING
+C441 OUTN.t30 VSUBS 0.04653f ; **FLOATING
+C442 OUTN.t29 VSUBS 0.04653f ; **FLOATING
+C443 OUTN.t28 VSUBS 0.04675f ; **FLOATING
+C444 OUTN.n2 VSUBS 2.17886f ; **FLOATING
+C445 OUTN.t44 VSUBS 8.50844f ; **FLOATING
+C446 OUTN.n3 VSUBS 0.25823f ; **FLOATING
+C447 OUTN.t41 VSUBS 0.10544f ; **FLOATING
+C448 OUTN.t40 VSUBS 0.09576f ; **FLOATING
+C449 OUTN.t39 VSUBS 0.09576f ; **FLOATING
+C450 OUTN.t38 VSUBS 0.09576f ; **FLOATING
+C451 OUTN.t37 VSUBS 0.09576f ; **FLOATING
+C452 OUTN.t36 VSUBS 0.09576f ; **FLOATING
+C453 OUTN.t35 VSUBS 0.15474f ; **FLOATING
+C454 OUTN.t34 VSUBS 0.15535f ; **FLOATING
+C455 OUTN.t0 VSUBS 7.40867f ; **FLOATING
+C456 OUTN.t42 VSUBS 0.08829f ; **FLOATING
+C457 OUTN.n4 VSUBS 1.15181f ; **FLOATING
+C458 OUTN.t45 VSUBS 17.6406f ; **FLOATING
+C459 OUTN.t43 VSUBS 0.21427f ; **FLOATING
+C460 OUTP.n0 VSUBS 0.29968f ; **FLOATING
+C461 OUTP.n1 VSUBS 0.29968f ; **FLOATING
+C462 OUTP.n2 VSUBS 1.19843f ; **FLOATING
+C463 OUTP.n3 VSUBS 0.19836f ; **FLOATING
+C464 OUTP.n4 VSUBS 0.25157f ; **FLOATING
+C465 OUTP.n5 VSUBS 1.37936f ; **FLOATING
+C466 OUTP.t43 VSUBS 0.04963f ; **FLOATING
+C467 OUTP.t42 VSUBS 0.0496f ; **FLOATING
+C468 OUTP.t41 VSUBS 0.0496f ; **FLOATING
+C469 OUTP.t40 VSUBS 0.0496f ; **FLOATING
+C470 OUTP.t39 VSUBS 0.0496f ; **FLOATING
+C471 OUTP.t38 VSUBS 0.05316f ; **FLOATING
+C472 OUTP.t44 VSUBS 9.64138f ; **FLOATING
+C473 OUTP.t35 VSUBS 0.11091f ; **FLOATING
+C474 OUTP.t34 VSUBS 0.10087f ; **FLOATING
+C475 OUTP.t33 VSUBS 0.10087f ; **FLOATING
+C476 OUTP.t32 VSUBS 0.10087f ; **FLOATING
+C477 OUTP.t31 VSUBS 0.10087f ; **FLOATING
+C478 OUTP.t30 VSUBS 0.10087f ; **FLOATING
+C479 OUTP.t29 VSUBS 0.10087f ; **FLOATING
+C480 OUTP.t28 VSUBS 0.11091f ; **FLOATING
+C481 OUTP.t0 VSUBS 7.47591f ; **FLOATING
+C482 OUTP.t36 VSUBS 0.738f ; **FLOATING
+C483 OUTP.n6 VSUBS 1.23445f ; **FLOATING
+C484 OUTP.t45 VSUBS 18.7763f ; **FLOATING
+C485 OUTP.t37 VSUBS 0.40328f ; **FLOATING
+C486 a_10281_17280.n0 VSUBS 0.33298f ; **FLOATING
+C487 a_10281_17280.n1 VSUBS 0.52393f ; **FLOATING
+C488 a_10281_17280.n2 VSUBS 0.1888f ; **FLOATING
+C489 a_10281_17280.n3 VSUBS 0.59561f ; **FLOATING
+C490 a_10281_17280.n4 VSUBS 0.58875f ; **FLOATING
+C491 a_10281_17280.t19 VSUBS 0.10821f ; **FLOATING
+C492 a_10281_17280.t13 VSUBS 0.27332f ; **FLOATING
+C493 a_10281_17280.t12 VSUBS 0.27332f ; **FLOATING
+C494 a_10281_17280.t10 VSUBS 0.27332f ; **FLOATING
+C495 a_10281_17280.t9 VSUBS 0.27332f ; **FLOATING
+C496 a_10281_17280.t8 VSUBS 0.27332f ; **FLOATING
+C497 a_10281_17280.t7 VSUBS 0.27332f ; **FLOATING
+C498 a_10281_17280.t6 VSUBS 0.27332f ; **FLOATING
+C499 a_10281_17280.t5 VSUBS 0.27332f ; **FLOATING
+C500 a_10281_17280.t4 VSUBS 0.27332f ; **FLOATING
+C501 a_10281_17280.t3 VSUBS 0.27332f ; **FLOATING
+C502 a_10281_17280.t2 VSUBS 0.27332f ; **FLOATING
+C503 a_10281_17280.t1 VSUBS 0.27332f ; **FLOATING
+C504 a_10281_17280.t15 VSUBS 0.27332f ; **FLOATING
+C505 a_10281_17280.t14 VSUBS 0.27332f ; **FLOATING
+C506 a_10281_17280.t11 VSUBS 0.27332f ; **FLOATING
+C507 a_10281_17280.t0 VSUBS 0.27938f ; **FLOATING
+C508 a_10281_17280.t17 VSUBS 0.16659f ; **FLOATING
+C509 a_10281_17280.t26 VSUBS 0.02409f ; **FLOATING
+C510 a_10281_17280.t27 VSUBS 0.023f ; **FLOATING
+C511 a_10281_17280.t28 VSUBS 0.02674f ; **FLOATING
+C512 a_10281_17280.t29 VSUBS 0.023f ; **FLOATING
+C513 a_10281_17280.t30 VSUBS 0.03444f ; **FLOATING
+C514 a_10281_17280.t31 VSUBS 0.03511f ; **FLOATING
+C515 a_10281_17280.n5 VSUBS 0.05647f ; **FLOATING
+C516 a_10281_17280.n6 VSUBS 0.03454f ; **FLOATING
+C517 a_10281_17280.t25 VSUBS 0.02405f ; **FLOATING
+C518 a_10281_17280.t24 VSUBS 0.023f ; **FLOATING
+C519 a_10281_17280.t23 VSUBS 0.02674f ; **FLOATING
+C520 a_10281_17280.t22 VSUBS 0.023f ; **FLOATING
+C521 a_10281_17280.t21 VSUBS 0.03444f ; **FLOATING
+C522 a_10281_17280.t20 VSUBS 0.03511f ; **FLOATING
+C523 a_10281_17280.n7 VSUBS 0.05647f ; **FLOATING
+C524 a_10281_17280.n8 VSUBS 0.03438f ; **FLOATING
+C525 a_10281_17280.t16 VSUBS 0.2198f ; **FLOATING
+C526 a_10281_17280.t18 VSUBS 1.73929f ; **FLOATING
+C527 a_1329_11569.t2 VSUBS 0.25202f ; **FLOATING
+C528 a_1329_11569.t0 VSUBS 0.23721f ; **FLOATING
+C529 a_1329_11569.t42 VSUBS 0.07861f ; **FLOATING
+C530 a_1329_11569.t43 VSUBS 0.07347f ; **FLOATING
+C531 a_1329_11569.t44 VSUBS 0.08119f ; **FLOATING
+C532 a_1329_11569.t45 VSUBS 0.07347f ; **FLOATING
+C533 a_1329_11569.t46 VSUBS 0.08119f ; **FLOATING
+C534 a_1329_11569.t47 VSUBS 0.07347f ; **FLOATING
+C535 a_1329_11569.t48 VSUBS 0.08119f ; **FLOATING
+C536 a_1329_11569.t49 VSUBS 0.07347f ; **FLOATING
+C537 a_1329_11569.t50 VSUBS 0.08119f ; **FLOATING
+C538 a_1329_11569.t51 VSUBS 0.07347f ; **FLOATING
+C539 a_1329_11569.t52 VSUBS 0.08119f ; **FLOATING
+C540 a_1329_11569.t53 VSUBS 0.07347f ; **FLOATING
+C541 a_1329_11569.t54 VSUBS 0.08119f ; **FLOATING
+C542 a_1329_11569.t55 VSUBS 0.07347f ; **FLOATING
+C543 a_1329_11569.t56 VSUBS 0.08119f ; **FLOATING
+C544 a_1329_11569.t57 VSUBS 0.07347f ; **FLOATING
+C545 a_1329_11569.t58 VSUBS 0.08119f ; **FLOATING
+C546 a_1329_11569.t59 VSUBS 0.07347f ; **FLOATING
+C547 a_1329_11569.t60 VSUBS 0.08119f ; **FLOATING
+C548 a_1329_11569.t61 VSUBS 0.07347f ; **FLOATING
+C549 a_1329_11569.t62 VSUBS 0.08119f ; **FLOATING
+C550 a_1329_11569.t63 VSUBS 0.07347f ; **FLOATING
+C551 a_1329_11569.t64 VSUBS 0.08119f ; **FLOATING
+C552 a_1329_11569.t65 VSUBS 0.07347f ; **FLOATING
+C553 a_1329_11569.t66 VSUBS 0.08119f ; **FLOATING
+C554 a_1329_11569.t67 VSUBS 0.07347f ; **FLOATING
+C555 a_1329_11569.t68 VSUBS 0.08119f ; **FLOATING
+C556 a_1329_11569.t69 VSUBS 0.07347f ; **FLOATING
+C557 a_1329_11569.t70 VSUBS 0.08119f ; **FLOATING
+C558 a_1329_11569.t71 VSUBS 0.07347f ; **FLOATING
+C559 a_1329_11569.t72 VSUBS 0.08119f ; **FLOATING
+C560 a_1329_11569.t73 VSUBS 0.07347f ; **FLOATING
+C561 a_1329_11569.t74 VSUBS 0.08119f ; **FLOATING
+C562 a_1329_11569.t75 VSUBS 0.07347f ; **FLOATING
+C563 a_1329_11569.t76 VSUBS 0.08119f ; **FLOATING
+C564 a_1329_11569.t77 VSUBS 0.07347f ; **FLOATING
+C565 a_1329_11569.t78 VSUBS 0.08119f ; **FLOATING
+C566 a_1329_11569.t79 VSUBS 0.07347f ; **FLOATING
+C567 a_1329_11569.t80 VSUBS 0.09087f ; **FLOATING
+C568 a_1329_11569.t81 VSUBS 0.09764f ; **FLOATING
+C569 a_1329_11569.n0 VSUBS 0.08933f ; **FLOATING
+C570 a_1329_11569.n1 VSUBS 0.06985f ; **FLOATING
+C571 a_1329_11569.n2 VSUBS 0.06985f ; **FLOATING
+C572 a_1329_11569.n3 VSUBS 0.06985f ; **FLOATING
+C573 a_1329_11569.n4 VSUBS 0.06985f ; **FLOATING
+C574 a_1329_11569.n5 VSUBS 0.06985f ; **FLOATING
+C575 a_1329_11569.n6 VSUBS 0.06985f ; **FLOATING
+C576 a_1329_11569.n7 VSUBS 0.06985f ; **FLOATING
+C577 a_1329_11569.n8 VSUBS 0.06985f ; **FLOATING
+C578 a_1329_11569.n9 VSUBS 0.06985f ; **FLOATING
+C579 a_1329_11569.n10 VSUBS 0.06985f ; **FLOATING
+C580 a_1329_11569.n11 VSUBS 0.06985f ; **FLOATING
+C581 a_1329_11569.n12 VSUBS 0.06985f ; **FLOATING
+C582 a_1329_11569.n13 VSUBS 0.06985f ; **FLOATING
+C583 a_1329_11569.n14 VSUBS 0.06985f ; **FLOATING
+C584 a_1329_11569.n15 VSUBS 0.06985f ; **FLOATING
+C585 a_1329_11569.n16 VSUBS 0.06985f ; **FLOATING
+C586 a_1329_11569.n17 VSUBS 0.06985f ; **FLOATING
+C587 a_1329_11569.n18 VSUBS 0.06465f ; **FLOATING
+C588 a_1329_11569.t3 VSUBS 0.07861f ; **FLOATING
+C589 a_1329_11569.t1 VSUBS 0.07347f ; **FLOATING
+C590 a_1329_11569.t41 VSUBS 0.08119f ; **FLOATING
+C591 a_1329_11569.t40 VSUBS 0.07347f ; **FLOATING
+C592 a_1329_11569.t39 VSUBS 0.08119f ; **FLOATING
+C593 a_1329_11569.t38 VSUBS 0.07347f ; **FLOATING
+C594 a_1329_11569.t37 VSUBS 0.08119f ; **FLOATING
+C595 a_1329_11569.t36 VSUBS 0.07347f ; **FLOATING
+C596 a_1329_11569.t35 VSUBS 0.08119f ; **FLOATING
+C597 a_1329_11569.t34 VSUBS 0.07347f ; **FLOATING
+C598 a_1329_11569.t33 VSUBS 0.08119f ; **FLOATING
+C599 a_1329_11569.t32 VSUBS 0.07347f ; **FLOATING
+C600 a_1329_11569.t31 VSUBS 0.08119f ; **FLOATING
+C601 a_1329_11569.t30 VSUBS 0.07347f ; **FLOATING
+C602 a_1329_11569.t29 VSUBS 0.08119f ; **FLOATING
+C603 a_1329_11569.t28 VSUBS 0.07347f ; **FLOATING
+C604 a_1329_11569.t27 VSUBS 0.08119f ; **FLOATING
+C605 a_1329_11569.t26 VSUBS 0.07347f ; **FLOATING
+C606 a_1329_11569.t25 VSUBS 0.08119f ; **FLOATING
+C607 a_1329_11569.t24 VSUBS 0.07347f ; **FLOATING
+C608 a_1329_11569.t23 VSUBS 0.08119f ; **FLOATING
+C609 a_1329_11569.t22 VSUBS 0.07347f ; **FLOATING
+C610 a_1329_11569.t21 VSUBS 0.08119f ; **FLOATING
+C611 a_1329_11569.t20 VSUBS 0.07347f ; **FLOATING
+C612 a_1329_11569.t19 VSUBS 0.08119f ; **FLOATING
+C613 a_1329_11569.t18 VSUBS 0.07347f ; **FLOATING
+C614 a_1329_11569.t17 VSUBS 0.08119f ; **FLOATING
+C615 a_1329_11569.t16 VSUBS 0.07347f ; **FLOATING
+C616 a_1329_11569.t15 VSUBS 0.08119f ; **FLOATING
+C617 a_1329_11569.t14 VSUBS 0.07347f ; **FLOATING
+C618 a_1329_11569.t13 VSUBS 0.08119f ; **FLOATING
+C619 a_1329_11569.t12 VSUBS 0.07347f ; **FLOATING
+C620 a_1329_11569.t11 VSUBS 0.08119f ; **FLOATING
+C621 a_1329_11569.t10 VSUBS 0.07347f ; **FLOATING
+C622 a_1329_11569.t9 VSUBS 0.08119f ; **FLOATING
+C623 a_1329_11569.t8 VSUBS 0.07347f ; **FLOATING
+C624 a_1329_11569.t7 VSUBS 0.08119f ; **FLOATING
+C625 a_1329_11569.t6 VSUBS 0.07347f ; **FLOATING
+C626 a_1329_11569.t5 VSUBS 0.09087f ; **FLOATING
+C627 a_1329_11569.t4 VSUBS 0.09764f ; **FLOATING
+C628 a_1329_11569.n19 VSUBS 0.08933f ; **FLOATING
+C629 a_1329_11569.n20 VSUBS 0.06985f ; **FLOATING
+C630 a_1329_11569.n21 VSUBS 0.06985f ; **FLOATING
+C631 a_1329_11569.n22 VSUBS 0.06985f ; **FLOATING
+C632 a_1329_11569.n23 VSUBS 0.06985f ; **FLOATING
+C633 a_1329_11569.n24 VSUBS 0.06985f ; **FLOATING
+C634 a_1329_11569.n25 VSUBS 0.06985f ; **FLOATING
+C635 a_1329_11569.n26 VSUBS 0.06985f ; **FLOATING
+C636 a_1329_11569.n27 VSUBS 0.06985f ; **FLOATING
+C637 a_1329_11569.n28 VSUBS 0.06985f ; **FLOATING
+C638 a_1329_11569.n29 VSUBS 0.06985f ; **FLOATING
+C639 a_1329_11569.n30 VSUBS 0.06985f ; **FLOATING
+C640 a_1329_11569.n31 VSUBS 0.06985f ; **FLOATING
+C641 a_1329_11569.n32 VSUBS 0.06985f ; **FLOATING
+C642 a_1329_11569.n33 VSUBS 0.06985f ; **FLOATING
+C643 a_1329_11569.n34 VSUBS 0.06985f ; **FLOATING
+C644 a_1329_11569.n35 VSUBS 0.06985f ; **FLOATING
+C645 a_1329_11569.n36 VSUBS 0.06985f ; **FLOATING
+C646 a_1329_11569.n37 VSUBS 0.06465f ; **FLOATING
+C647 a_1329_11569.n38 VSUBS 1.14473f ; **FLOATING
+C648 a_1549_9860.n0 VSUBS 0.01563f ; **FLOATING
+C649 a_1549_9860.n1 VSUBS 0.01225f ; **FLOATING
+C650 a_1549_9860.n2 VSUBS 0.01225f ; **FLOATING
+C651 a_1549_9860.n3 VSUBS 0.01225f ; **FLOATING
+C652 a_1549_9860.n4 VSUBS 0.01225f ; **FLOATING
+C653 a_1549_9860.n5 VSUBS 0.01225f ; **FLOATING
+C654 a_1549_9860.n6 VSUBS 0.0311f ; **FLOATING
+C655 a_1549_9860.n7 VSUBS 0.01616f ; **FLOATING
+C656 a_1549_9860.n8 VSUBS 0.01225f ; **FLOATING
+C657 a_1549_9860.n9 VSUBS 0.01225f ; **FLOATING
+C658 a_1549_9860.n10 VSUBS 0.01225f ; **FLOATING
+C659 a_1549_9860.n11 VSUBS 0.01225f ; **FLOATING
+C660 a_1549_9860.n12 VSUBS 0.01225f ; **FLOATING
+C661 a_1549_9860.n13 VSUBS 0.05149f ; **FLOATING
+C662 a_1549_9860.t33 VSUBS 0.02468f ; **FLOATING
+C663 a_1549_9860.t31 VSUBS 0.02464f ; **FLOATING
+C664 a_1549_9860.t30 VSUBS 0.02464f ; **FLOATING
+C665 a_1549_9860.t29 VSUBS 0.02464f ; **FLOATING
+C666 a_1549_9860.t28 VSUBS 0.02464f ; **FLOATING
+C667 a_1549_9860.t27 VSUBS 0.02464f ; **FLOATING
+C668 a_1549_9860.t26 VSUBS 0.02464f ; **FLOATING
+C669 a_1549_9860.t25 VSUBS 0.02464f ; **FLOATING
+C670 a_1549_9860.t24 VSUBS 0.02464f ; **FLOATING
+C671 a_1549_9860.t23 VSUBS 0.02464f ; **FLOATING
+C672 a_1549_9860.t22 VSUBS 0.02464f ; **FLOATING
+C673 a_1549_9860.t20 VSUBS 0.02464f ; **FLOATING
+C674 a_1549_9860.t19 VSUBS 0.02464f ; **FLOATING
+C675 a_1549_9860.t18 VSUBS 0.02464f ; **FLOATING
+C676 a_1549_9860.t17 VSUBS 0.0256f ; **FLOATING
+C677 a_1549_9860.t16 VSUBS 0.02464f ; **FLOATING
+C678 a_1549_9860.t14 VSUBS 0.0286f ; **FLOATING
+C679 a_1549_9860.t13 VSUBS 0.02464f ; **FLOATING
+C680 a_1549_9860.t12 VSUBS 0.02464f ; **FLOATING
+C681 a_1549_9860.t11 VSUBS 0.02464f ; **FLOATING
+C682 a_1549_9860.t10 VSUBS 0.02464f ; **FLOATING
+C683 a_1549_9860.t9 VSUBS 0.02464f ; **FLOATING
+C684 a_1549_9860.t8 VSUBS 0.02464f ; **FLOATING
+C685 a_1549_9860.t7 VSUBS 0.02464f ; **FLOATING
+C686 a_1549_9860.t6 VSUBS 0.02464f ; **FLOATING
+C687 a_1549_9860.t5 VSUBS 0.02464f ; **FLOATING
+C688 a_1549_9860.t4 VSUBS 0.02464f ; **FLOATING
+C689 a_1549_9860.t3 VSUBS 0.02464f ; **FLOATING
+C690 a_1549_9860.t2 VSUBS 0.02464f ; **FLOATING
+C691 a_1549_9860.t32 VSUBS 0.02464f ; **FLOATING
+C692 a_1549_9860.t21 VSUBS 0.02464f ; **FLOATING
+C693 a_1549_9860.t15 VSUBS 0.02505f ; **FLOATING
+C694 a_1549_9860.t1 VSUBS 2.3708f ; **FLOATING
+C695 a_1549_9860.t0 VSUBS 0.06099f ; **FLOATING
+C696 a_1549_9860.n14 VSUBS 0.03331f ; **FLOATING
+C697 a_17421_1180.t5 VSUBS 0.08605f ; **FLOATING
+C698 a_17421_1180.t0 VSUBS 0.3979f ; **FLOATING
+C699 a_17421_1180.t4 VSUBS 0.09672f ; **FLOATING
+C700 a_17421_1180.t6 VSUBS 0.0904f ; **FLOATING
+C701 a_17421_1180.t23 VSUBS 0.0999f ; **FLOATING
+C702 a_17421_1180.t24 VSUBS 0.0904f ; **FLOATING
+C703 a_17421_1180.t25 VSUBS 0.0999f ; **FLOATING
+C704 a_17421_1180.t26 VSUBS 0.0904f ; **FLOATING
+C705 a_17421_1180.t27 VSUBS 0.0999f ; **FLOATING
+C706 a_17421_1180.t28 VSUBS 0.0904f ; **FLOATING
+C707 a_17421_1180.t29 VSUBS 0.0999f ; **FLOATING
+C708 a_17421_1180.t30 VSUBS 0.0904f ; **FLOATING
+C709 a_17421_1180.t31 VSUBS 0.0999f ; **FLOATING
+C710 a_17421_1180.t32 VSUBS 0.0904f ; **FLOATING
+C711 a_17421_1180.t33 VSUBS 0.0999f ; **FLOATING
+C712 a_17421_1180.t34 VSUBS 0.0904f ; **FLOATING
+C713 a_17421_1180.t35 VSUBS 0.0999f ; **FLOATING
+C714 a_17421_1180.t36 VSUBS 0.0904f ; **FLOATING
+C715 a_17421_1180.t37 VSUBS 0.11181f ; **FLOATING
+C716 a_17421_1180.t38 VSUBS 0.12014f ; **FLOATING
+C717 a_17421_1180.n0 VSUBS 0.10992f ; **FLOATING
+C718 a_17421_1180.n1 VSUBS 0.08594f ; **FLOATING
+C719 a_17421_1180.n2 VSUBS 0.08594f ; **FLOATING
+C720 a_17421_1180.n3 VSUBS 0.08594f ; **FLOATING
+C721 a_17421_1180.n4 VSUBS 0.08594f ; **FLOATING
+C722 a_17421_1180.n5 VSUBS 0.08594f ; **FLOATING
+C723 a_17421_1180.n6 VSUBS 0.08594f ; **FLOATING
+C724 a_17421_1180.n7 VSUBS 0.07955f ; **FLOATING
+C725 a_17421_1180.t3 VSUBS 0.09672f ; **FLOATING
+C726 a_17421_1180.t1 VSUBS 0.0904f ; **FLOATING
+C727 a_17421_1180.t22 VSUBS 0.0999f ; **FLOATING
+C728 a_17421_1180.t21 VSUBS 0.0904f ; **FLOATING
+C729 a_17421_1180.t20 VSUBS 0.0999f ; **FLOATING
+C730 a_17421_1180.t19 VSUBS 0.0904f ; **FLOATING
+C731 a_17421_1180.t18 VSUBS 0.0999f ; **FLOATING
+C732 a_17421_1180.t17 VSUBS 0.0904f ; **FLOATING
+C733 a_17421_1180.t16 VSUBS 0.0999f ; **FLOATING
+C734 a_17421_1180.t15 VSUBS 0.0904f ; **FLOATING
+C735 a_17421_1180.t14 VSUBS 0.0999f ; **FLOATING
+C736 a_17421_1180.t13 VSUBS 0.0904f ; **FLOATING
+C737 a_17421_1180.t12 VSUBS 0.0999f ; **FLOATING
+C738 a_17421_1180.t11 VSUBS 0.0904f ; **FLOATING
+C739 a_17421_1180.t10 VSUBS 0.0999f ; **FLOATING
+C740 a_17421_1180.t9 VSUBS 0.0904f ; **FLOATING
+C741 a_17421_1180.t8 VSUBS 0.11181f ; **FLOATING
+C742 a_17421_1180.t7 VSUBS 0.12014f ; **FLOATING
+C743 a_17421_1180.n8 VSUBS 0.10992f ; **FLOATING
+C744 a_17421_1180.n9 VSUBS 0.08594f ; **FLOATING
+C745 a_17421_1180.n10 VSUBS 0.08594f ; **FLOATING
+C746 a_17421_1180.n11 VSUBS 0.08594f ; **FLOATING
+C747 a_17421_1180.n12 VSUBS 0.08594f ; **FLOATING
+C748 a_17421_1180.n13 VSUBS 0.08594f ; **FLOATING
+C749 a_17421_1180.n14 VSUBS 0.08594f ; **FLOATING
+C750 a_17421_1180.n15 VSUBS 0.07955f ; **FLOATING
+C751 a_17421_1180.n16 VSUBS 0.84371f ; **FLOATING
+C752 a_17421_1180.t2 VSUBS 0.32515f ; **FLOATING
+C753 a_7621_1419.t2 VSUBS 0.10189f ; **FLOATING
+C754 a_7621_1419.t3 VSUBS 0.49482f ; **FLOATING
+C755 a_7621_1419.n0 VSUBS 2.44956f ; **FLOATING
+C756 a_7621_1419.t0 VSUBS 0.59414f ; **FLOATING
+C757 a_7621_1419.t20 VSUBS 0.23446f ; **FLOATING
+C758 a_7621_1419.t21 VSUBS 0.219f ; **FLOATING
+C759 a_7621_1419.t22 VSUBS 0.242f ; **FLOATING
+C760 a_7621_1419.t23 VSUBS 0.219f ; **FLOATING
+C761 a_7621_1419.t24 VSUBS 0.242f ; **FLOATING
+C762 a_7621_1419.t25 VSUBS 0.219f ; **FLOATING
+C763 a_7621_1419.t26 VSUBS 0.242f ; **FLOATING
+C764 a_7621_1419.t27 VSUBS 0.219f ; **FLOATING
+C765 a_7621_1419.t28 VSUBS 0.242f ; **FLOATING
+C766 a_7621_1419.t29 VSUBS 0.219f ; **FLOATING
+C767 a_7621_1419.t30 VSUBS 0.242f ; **FLOATING
+C768 a_7621_1419.t31 VSUBS 0.219f ; **FLOATING
+C769 a_7621_1419.t32 VSUBS 0.242f ; **FLOATING
+C770 a_7621_1419.t33 VSUBS 0.219f ; **FLOATING
+C771 a_7621_1419.t34 VSUBS 0.27086f ; **FLOATING
+C772 a_7621_1419.t35 VSUBS 0.29104f ; **FLOATING
+C773 a_7621_1419.n1 VSUBS 0.26627f ; **FLOATING
+C774 a_7621_1419.n2 VSUBS 0.20819f ; **FLOATING
+C775 a_7621_1419.n3 VSUBS 0.20819f ; **FLOATING
+C776 a_7621_1419.n4 VSUBS 0.20819f ; **FLOATING
+C777 a_7621_1419.n5 VSUBS 0.20819f ; **FLOATING
+C778 a_7621_1419.n6 VSUBS 0.20819f ; **FLOATING
+C779 a_7621_1419.n7 VSUBS 0.19301f ; **FLOATING
+C780 a_7621_1419.t19 VSUBS 0.23431f ; **FLOATING
+C781 a_7621_1419.t18 VSUBS 0.219f ; **FLOATING
+C782 a_7621_1419.t17 VSUBS 0.242f ; **FLOATING
+C783 a_7621_1419.t16 VSUBS 0.219f ; **FLOATING
+C784 a_7621_1419.t15 VSUBS 0.242f ; **FLOATING
+C785 a_7621_1419.t14 VSUBS 0.219f ; **FLOATING
+C786 a_7621_1419.t13 VSUBS 0.242f ; **FLOATING
+C787 a_7621_1419.t12 VSUBS 0.219f ; **FLOATING
+C788 a_7621_1419.t11 VSUBS 0.242f ; **FLOATING
+C789 a_7621_1419.t10 VSUBS 0.219f ; **FLOATING
+C790 a_7621_1419.t9 VSUBS 0.242f ; **FLOATING
+C791 a_7621_1419.t8 VSUBS 0.219f ; **FLOATING
+C792 a_7621_1419.t7 VSUBS 0.242f ; **FLOATING
+C793 a_7621_1419.t6 VSUBS 0.219f ; **FLOATING
+C794 a_7621_1419.t5 VSUBS 0.27086f ; **FLOATING
+C795 a_7621_1419.t4 VSUBS 0.29104f ; **FLOATING
+C796 a_7621_1419.n8 VSUBS 0.26627f ; **FLOATING
+C797 a_7621_1419.n9 VSUBS 0.20819f ; **FLOATING
+C798 a_7621_1419.n10 VSUBS 0.20819f ; **FLOATING
+C799 a_7621_1419.n11 VSUBS 0.20819f ; **FLOATING
+C800 a_7621_1419.n12 VSUBS 0.20819f ; **FLOATING
+C801 a_7621_1419.n13 VSUBS 0.20819f ; **FLOATING
+C802 a_7621_1419.n14 VSUBS 0.19271f ; **FLOATING
+C803 a_7621_1419.t1 VSUBS 0.54464f ; **FLOATING
+C804 a_9669_17280.n0 VSUBS 0.4572f ; **FLOATING
+C805 a_9669_17280.n1 VSUBS 0.34114f ; **FLOATING
+C806 a_9669_17280.n2 VSUBS 0.41852f ; **FLOATING
+C807 a_9669_17280.t4 VSUBS 1.07376f ; **FLOATING
+C808 a_9669_17280.t12 VSUBS 0.07676f ; **FLOATING
+C809 a_9669_17280.t11 VSUBS 0.07676f ; **FLOATING
+C810 a_9669_17280.t10 VSUBS 0.07676f ; **FLOATING
+C811 a_9669_17280.t9 VSUBS 0.07676f ; **FLOATING
+C812 a_9669_17280.t8 VSUBS 0.07676f ; **FLOATING
+C813 a_9669_17280.t7 VSUBS 0.07676f ; **FLOATING
+C814 a_9669_17280.t14 VSUBS 0.07676f ; **FLOATING
+C815 a_9669_17280.t13 VSUBS 0.08471f ; **FLOATING
+C816 a_9669_17280.t0 VSUBS 0.19409f ; **FLOATING
+C817 a_9669_17280.t6 VSUBS 0.10615f ; **FLOATING
+C818 a_9669_17280.t5 VSUBS 0.12589f ; **FLOATING
+C819 a_9669_17280.t21 VSUBS 0.01843f ; **FLOATING
+C820 a_9669_17280.t22 VSUBS 0.01613f ; **FLOATING
+C821 a_9669_17280.t23 VSUBS 0.01875f ; **FLOATING
+C822 a_9669_17280.t24 VSUBS 0.01613f ; **FLOATING
+C823 a_9669_17280.t25 VSUBS 0.02415f ; **FLOATING
+C824 a_9669_17280.t26 VSUBS 0.02462f ; **FLOATING
+C825 a_9669_17280.n3 VSUBS 0.03964f ; **FLOATING
+C826 a_9669_17280.n4 VSUBS 0.03071f ; **FLOATING
+C827 a_9669_17280.t20 VSUBS 0.01843f ; **FLOATING
+C828 a_9669_17280.t19 VSUBS 0.01613f ; **FLOATING
+C829 a_9669_17280.t18 VSUBS 0.01875f ; **FLOATING
+C830 a_9669_17280.t17 VSUBS 0.01613f ; **FLOATING
+C831 a_9669_17280.t16 VSUBS 0.02415f ; **FLOATING
+C832 a_9669_17280.t15 VSUBS 0.02462f ; **FLOATING
+C833 a_9669_17280.n5 VSUBS 0.03964f ; **FLOATING
+C834 a_9669_17280.n6 VSUBS 0.03071f ; **FLOATING
+C835 a_9669_17280.t3 VSUBS 0.94467f ; **FLOATING
+C836 a_9669_17280.t2 VSUBS 0.88808f ; **FLOATING
+C837 a_9669_17280.t1 VSUBS 1.19555f ; **FLOATING
+.ends
+
+.temp 27
+.option gmin=1e-12 rshunt=1e12
+VDD vdd 0 3.3
+IB vdd iref 47u
+VVCM vcm 0 0.80
+IINP vcm inp dc 0 ac 0.5u
+IINN vcm inn dc 0 ac -0.5u
+XTIA 0 vdd inp inn iref vcm outp outn tia_if_pex
+.control
+set num_threads=1
+op
+let idd_ma = -i(vdd)*1e3
+let vout_cm = 0.5*(v(outp)+v(outn))
+print idd_ma vout_cm
+ac dec 20 100k 100meg
+let zt = mag((v(outp)-v(outn))/1u)
+meas ac zt4m find zt at=4.092meg
+print zt4m
+quit
+.endc
+.end

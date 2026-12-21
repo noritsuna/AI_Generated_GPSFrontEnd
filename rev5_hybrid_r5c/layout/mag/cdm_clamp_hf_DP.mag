@@ -1,0 +1,44 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 0
+<< nwell >>
+rect -248 -248 648 448
+<< nsubdiff >>
+rect -224 -224 624 -120
+rect -224 320 624 424
+rect -224 -120 -120 320
+rect 520 -120 624 320
+<< pdiode >>
+rect 0 0 400 200
+<< nsubdiffcont >>
+rect -211 -200 -133 400
+rect 533 -200 611 400
+rect -73 333 473 411
+rect -73 -211 473 -133
+<< pdiodec >>
+rect 13 13 387 187
+<< metal1 >>
+rect 0 0 400 200
+rect 0 0 400 200
+rect -211 -211 611 -133
+rect -211 333 611 411
+rect -211 -211 -133 411
+rect 533 -211 611 411
+rect -211 -211 611 -133
+rect -211 333 611 411
+<< metal2 >>
+rect 0 0 400 200
+rect 0 0 400 200
+rect -211 -211 611 -133
+rect -211 333 611 411
+<< via1 >>
+rect 12 12 388 188
+rect -199 -199 599 -145
+rect -199 345 599 399
+<< labels >>
+flabel metal2 s 0 0 400 200 0 FreeSans 80 0 0 0 OUT
+port 1 nsew signal bidirectional
+flabel metal2 s -211 -211 611 -133 0 FreeSans 80 0 0 0 VDD
+port 2 nsew signal bidirectional
+<< end >>

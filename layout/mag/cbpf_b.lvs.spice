@@ -1,0 +1,655 @@
+* NGSPICE file created from cbpf_b.ext - technology: gf180mcuD
+
+.subckt cbpf_b_AI_ML1 AI_x1 AI_ncm VSS
+X0 AI_x1 AI_ncm VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=0.5u
+X1 AI_x1 AI_ncm VSS VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=0.5u
+X2 VSS AI_ncm AI_x1 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+.ends
+
+.subckt cbpf_b_AI_ML2 AI_x2 AI_ncm VSS
+X0 AI_x2 AI_ncm VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=0.5u
+X1 AI_x2 AI_ncm VSS VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=0.5u
+X2 VSS AI_ncm AI_x2 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+.ends
+
+.subckt cbpf_b_CIN_C0 CIN_n0 YIN
+X0 CIN_n0 YIN cap_mim_2f0_m4m5_noshield c_width=10u c_length=10u
+.ends
+
+.subckt cbpf_b_CIN_C1 CIN_n1 YIN
+X0 CIN_n1 YIN cap_mim_2f0_m4m5_noshield c_width=14.14u c_length=14.14u
+.ends
+
+.subckt cbpf_b_CIN_C2 CIN_n2 YIN
+X0 CIN_n2 YIN cap_mim_2f0_m4m5_noshield c_width=20u c_length=20u
+.ends
+
+.subckt cbpf_b_AI_M3_AI_M4 YIP YIN AI_x1 AI_x2 VSS
+X0 VSS AI_x2 YIN VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X1 YIN AI_x2 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X2 VSS AI_x1 YIP VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X3 YIP AI_x1 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X4 YIN AI_x2 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X5 YIN AI_x2 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X6 VSS AI_x2 YIN VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X7 YIP AI_x1 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X8 YIP AI_x1 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=0.5u
+X9 VSS AI_x1 YIP VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X10 YIN AI_x2 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X11 VSS AI_x2 YIN VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X12 VSS AI_x1 YIP VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=0.5u
+X13 VSS AI_x2 YIN VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X14 VSS AI_x1 YIP VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X15 YIP AI_x1 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+.ends
+
+.subckt cbpf_b_CIN_C3 CIN_n3 YIN
+X0 CIN_n3 YIN cap_mim_2f0_m4m5_noshield c_width=28.28u c_length=28.28u
+.ends
+
+.subckt cbpf_b_AQ_MC1_AQ_MC2 AQ_tc AQ_pcm VDD VCR AQ_cms VSS
+X0 VDD AQ_cms AQ_tc VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X1 AQ_pcm VCR AQ_tc VSS nfet_03v3 ad=2.65p pd=10.53u as=4.45p ps=20.89u w=10u l=0.5u
+X2 AQ_tc VCR AQ_pcm VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X3 AQ_tc AQ_cms VDD VSS nfet_03v3 ad=4.45p pd=20.89u as=2.65p ps=10.53u w=10u l=0.5u
+.ends
+
+.subckt cbpf_b_AI_M1_AI_M2 AI_x1 AI_x2 gIp gIn AI_t
+X0 AI_t gIn AI_x2 AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X1 AI_x1 gIp AI_t AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X2 AI_x1 gIp AI_t AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X3 AI_t gIn AI_x2 AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X4 AI_x2 gIn AI_t AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X5 AI_x1 gIp AI_t AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X6 AI_x2 gIn AI_t AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X7 AI_x2 gIn AI_t AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X8 AI_t gIp AI_x1 AI_t pfet_03v3 ad=4.45p pd=20.89u as=2.65p ps=10.53u w=10u l=0.5u
+X9 AI_t gIn AI_x2 AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X10 AI_t gIp AI_x1 AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X11 AI_x1 gIp AI_t AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X12 AI_t gIp AI_x1 AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X13 AI_x1 gIp AI_t AI_t pfet_03v3 ad=2.65p pd=10.53u as=4.45p ps=20.89u w=10u l=0.5u
+X14 AI_t gIp AI_x1 AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X15 AI_t gIn AI_x2 AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X16 AI_x2 gIn AI_t AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X17 AI_t gIn AI_x2 AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X18 AI_x2 gIn AI_t AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X19 AI_t gIp AI_x1 AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X20 AI_t gIn AI_x2 AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X21 AI_t gIp AI_x1 AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X22 AI_x1 gIp AI_t AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X23 AI_x2 gIn AI_t AI_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+.ends
+
+.subckt cbpf_b_CQP_MS0 gQn CQP_n0 T0 VSS
+X0 CQP_n0 T0 gQn VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_CQN_CF gQp YQN
+X0 gQp YQN cap_mim_2f0_m4m5_noshield c_width=37.41u c_length=37.41u
+.ends
+
+.subckt cbpf_b_CQP_MS2 gQn CQP_n2 T2 VSS
+X0 gQn T2 CQP_n2 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 CQP_n2 T2 gQn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X2 gQn T2 CQP_n2 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X3 CQP_n2 T2 gQn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_CQP_MS1 gQn CQP_n1 T1 VSS
+X0 gQn T1 CQP_n1 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X1 CQP_n1 T1 gQn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_CQP_MS3 gQn CQP_n3 T3 VSS
+X0 gQn T3 CQP_n3 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 CQP_n3 T3 gQn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X2 CQP_n3 T3 gQn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X3 CQP_n3 T3 gQn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X4 gQn T3 CQP_n3 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X5 CQP_n3 T3 gQn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X6 gQn T3 CQP_n3 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X7 gQn T3 CQP_n3 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_CIN_MS0 gIp CIN_n0 T0 VSS
+X0 CIN_n0 T0 gIp VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_AQ_MP3_AQ_MP4_AQ_MPD YQP YQN AQ_pcm VDD
+X0 VDD AQ_pcm AQ_pcm VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X1 YQP AQ_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=1u
+X2 YQP AQ_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X3 VDD AQ_pcm YQN VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X4 VDD AQ_pcm YQP VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=1u
+X5 VDD AQ_pcm YQP VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X6 VDD AQ_pcm YQP VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X7 YQP AQ_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X8 VDD AQ_pcm YQP VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X9 VDD AQ_pcm YQN VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X10 YQN AQ_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X11 VDD AQ_pcm YQN VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X12 YQN AQ_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X13 AQ_pcm AQ_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X14 VDD AQ_pcm YQN VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X15 YQP AQ_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X16 YQP AQ_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X17 VDD AQ_pcm YQN VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X18 YQN AQ_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X19 YQN AQ_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X20 VDD AQ_pcm YQP VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X21 YQN AQ_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+.ends
+
+.subckt cbpf_b_AQ_CC1 YQP AQ_z1
+X0 YQP AQ_z1 cap_mim_2f0_m4m5_noshield c_width=24.49u c_length=24.49u
+.ends
+
+.subckt cbpf_b_CQP_C0 CQP_n0 YQP
+X0 CQP_n0 YQP cap_mim_2f0_m4m5_noshield c_width=10u c_length=10u
+.ends
+
+.subckt cbpf_b_CIN_MS1 gIp CIN_n1 T1 VSS
+X0 gIp T1 CIN_n1 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X1 CIN_n1 T1 gIp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_AQ_CC2 YQN AQ_z2
+X0 YQN AQ_z2 cap_mim_2f0_m4m5_noshield c_width=24.49u c_length=24.49u
+.ends
+
+.subckt cbpf_b_CQP_C1 CQP_n1 YQP
+X0 CQP_n1 YQP cap_mim_2f0_m4m5_noshield c_width=14.14u c_length=14.14u
+.ends
+
+.subckt cbpf_b_CIN_MS2 gIp CIN_n2 T2 VSS
+X0 gIp T2 CIN_n2 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 CIN_n2 T2 gIp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X2 gIp T2 CIN_n2 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X3 CIN_n2 T2 gIp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_AI_MC1_AI_MC2 AI_tc AI_pcm VDD VCR AI_cms VSS
+X0 VDD AI_cms AI_tc VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X1 AI_pcm VCR AI_tc VSS nfet_03v3 ad=2.65p pd=10.53u as=4.45p ps=20.89u w=10u l=0.5u
+X2 AI_tc VCR AI_pcm VSS nfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X3 AI_tc AI_cms VDD VSS nfet_03v3 ad=4.45p pd=20.89u as=2.65p ps=10.53u w=10u l=0.5u
+.ends
+
+.subckt cbpf_b_CQP_C2 CQP_n2 YQP
+X0 CQP_n2 YQP cap_mim_2f0_m4m5_noshield c_width=20u c_length=20u
+.ends
+
+.subckt cbpf_b_CIN_MS3 gIp CIN_n3 T3 VSS
+X0 gIp T3 CIN_n3 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 CIN_n3 T3 gIp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X2 CIN_n3 T3 gIp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X3 CIN_n3 T3 gIp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X4 gIp T3 CIN_n3 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X5 CIN_n3 T3 gIp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X6 gIp T3 CIN_n3 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X7 gIp T3 CIN_n3 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_CIP_CF gIn YIP
+X0 gIn YIP cap_mim_2f0_m4m5_noshield c_width=37.41u c_length=37.41u
+.ends
+
+.subckt cbpf_b_CQP_C3 CQP_n3 YQP
+X0 CQP_n3 YQP cap_mim_2f0_m4m5_noshield c_width=28.28u c_length=28.28u
+.ends
+
+.subckt cbpf_b_R1u_0 AI_ncm AI_x1 AI_x2 VSS
+X0 a_320_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X1 a_3260_2086# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X2 a_7040_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X3 a_3260_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X4 a_5360_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X5 a_1580_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X6 a_5360_2086# a_4520_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X7 a_1580_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X8 a_3680_2086# a_4520_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X9 a_320_2086# AI_ncm VSS ppolyf_u_1k r_width=1u r_length=10u
+X10 a_6620_2086# AI_x1 VSS ppolyf_u_1k r_width=1u r_length=10u
+X11 a_3680_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X12 a_6620_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X13 a_2000_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X14 a_4940_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X15 a_4940_2086# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X16 a_n100_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X17 a_7040_2086# AI_x2 VSS ppolyf_u_1k r_width=1u r_length=10u
+X18 a_2000_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X19 a_n100_2086# AI_ncm VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt cbpf_b_R4u_0 AI_x1 AI_z1 AI_x2 AI_z2 AQ_x1 AQ_z1 AQ_x2 AQ_z2 VSS
+X0 AI_z2 AI_x2 VSS ppolyf_u_1k r_width=4u r_length=1u
+X1 AQ_z2 AQ_x2 VSS ppolyf_u_1k r_width=4u r_length=1u
+X2 AQ_z1 AQ_x1 VSS ppolyf_u_1k r_width=4u r_length=1u
+X3 AI_z1 AI_x1 VSS ppolyf_u_1k r_width=4u r_length=1u
+.ends
+
+.subckt cbpf_b_AI_MP3_AI_MP4_AI_MPD YIP YIN AI_pcm VDD
+X0 VDD AI_pcm AI_pcm VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X1 YIP AI_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=1u
+X2 YIP AI_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X3 VDD AI_pcm YIN VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X4 VDD AI_pcm YIP VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=1u
+X5 VDD AI_pcm YIP VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X6 VDD AI_pcm YIP VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X7 YIP AI_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X8 VDD AI_pcm YIP VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X9 VDD AI_pcm YIN VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X10 YIN AI_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X11 VDD AI_pcm YIN VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X12 YIN AI_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X13 AI_pcm AI_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X14 VDD AI_pcm YIN VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X15 YIP AI_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X16 YIP AI_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X17 VDD AI_pcm YIN VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X18 YIN AI_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X19 YIN AI_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X20 VDD AI_pcm YIP VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X21 YIN AI_pcm VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+.ends
+
+.subckt cbpf_b_R1u_1 AQ_ncm AQ_x1 AQ_x2 VSS
+X0 a_320_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X1 a_3260_2086# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X2 a_7040_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X3 a_3260_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X4 a_5360_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X5 a_1580_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X6 a_5360_2086# a_4520_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X7 a_1580_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X8 a_3680_2086# a_4520_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X9 a_320_2086# AQ_ncm VSS ppolyf_u_1k r_width=1u r_length=10u
+X10 a_6620_2086# AQ_x1 VSS ppolyf_u_1k r_width=1u r_length=10u
+X11 a_3680_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X12 a_6620_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X13 a_2000_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X14 a_4940_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X15 a_4940_2086# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X16 a_n100_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X17 a_7040_2086# AQ_x2 VSS ppolyf_u_1k r_width=1u r_length=10u
+X18 a_2000_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X19 a_n100_2086# AQ_ncm VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt cbpf_b_R1u_2 AI_cms YIP YIN VDD AQ_cms YQP VSS
+X0 a_320_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X1 a_4100_2086# AI_cms VSS ppolyf_u_1k r_width=1u r_length=10u
+X2 a_6200_2086# a_7040_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X3 YIP a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X4 a_6200_2086# a_5360_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X5 a_1580_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X6 a_4520_2086# a_5360_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X7 a_1580_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X8 a_4520_2086# AQ_cms VSS ppolyf_u_1k r_width=1u r_length=10u
+X9 a_320_2086# AI_cms VSS ppolyf_u_1k r_width=1u r_length=10u
+X10 VDD a_6620_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X11 YIN a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X12 a_5780_2086# a_6620_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X13 a_2000_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X14 a_5780_2086# a_4940_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X15 a_4100_2086# a_4940_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X16 a_n100_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X17 YQP a_7040_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X18 a_2000_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X19 a_n100_2086# AI_cms VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt cbpf_b_R1u_3 AQ_cms YQN VDD gIn XIP gIp XIN gQn XQP gQp XQN YIP YIN VSS
+X0 a_320_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X1 a_4100_1108# gIn VSS ppolyf_u_1k r_width=1u r_length=5.11u
+X2 a_6200_1108# XQN VSS ppolyf_u_1k r_width=1u r_length=5.11u
+X3 YQN a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X4 a_6200_1108# gQp VSS ppolyf_u_1k r_width=1u r_length=5.11u
+X5 a_1580_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X6 YIP a_8300_n36# VSS ppolyf_u_1k r_width=1u r_length=6.87u
+X7 a_4520_1108# XIN VSS ppolyf_u_1k r_width=1u r_length=5.11u
+X8 a_7460_1460# a_8300_n36# VSS ppolyf_u_1k r_width=1u r_length=6.87u
+X9 a_1580_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X10 a_4520_1108# gIp VSS ppolyf_u_1k r_width=1u r_length=5.11u
+X11 a_320_2086# AQ_cms VSS ppolyf_u_1k r_width=1u r_length=10u
+X12 a_7460_1460# gIn VSS ppolyf_u_1k r_width=1u r_length=6.87u
+X13 VDD a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X14 a_5780_1108# XQP VSS ppolyf_u_1k r_width=1u r_length=5.11u
+X15 a_2000_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X16 YIN a_8720_n36# VSS ppolyf_u_1k r_width=1u r_length=6.87u
+X17 a_5780_1108# gQn VSS ppolyf_u_1k r_width=1u r_length=5.11u
+X18 a_7880_1460# a_8720_n36# VSS ppolyf_u_1k r_width=1u r_length=6.87u
+X19 a_4100_1108# XIP VSS ppolyf_u_1k r_width=1u r_length=5.11u
+X20 a_n100_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X21 a_7880_1460# gIp VSS ppolyf_u_1k r_width=1u r_length=6.87u
+X22 a_2000_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X23 a_n100_2086# AQ_cms VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt cbpf_b_R1u_4 gQn YQP gQp YQN gIn gIp YIN YIP VSS
+X0 a_320_1460# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=6.87u
+X1 YIN gQn VSS ppolyf_u_1k r_width=1u r_length=4.99u
+X2 YQP gIn VSS ppolyf_u_1k r_width=1u r_length=4.99u
+X3 YQP a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=6.87u
+X4 a_320_1460# gQp VSS ppolyf_u_1k r_width=1u r_length=6.87u
+X5 YIP gQp VSS ppolyf_u_1k r_width=1u r_length=4.99u
+X6 YQN gIp VSS ppolyf_u_1k r_width=1u r_length=4.99u
+X7 a_n100_1460# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=6.87u
+X8 YQN a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=6.87u
+X9 a_n100_1460# gQn VSS ppolyf_u_1k r_width=1u r_length=6.87u
+.ends
+
+.subckt cbpf_b_AQ_M3_AQ_M4 YQP YQN AQ_x1 AQ_x2 VSS
+X0 VSS AQ_x2 YQN VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X1 YQN AQ_x2 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X2 VSS AQ_x1 YQP VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X3 YQP AQ_x1 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X4 YQN AQ_x2 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X5 YQN AQ_x2 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X6 VSS AQ_x2 YQN VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X7 YQP AQ_x1 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X8 YQP AQ_x1 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=0.5u
+X9 VSS AQ_x1 YQP VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X10 YQN AQ_x2 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X11 VSS AQ_x2 YQN VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X12 VSS AQ_x1 YQP VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=0.5u
+X13 VSS AQ_x2 YQN VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X14 VSS AQ_x1 YQP VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+X15 YQP AQ_x1 VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+.ends
+
+.subckt cbpf_b_AQ_M1_AQ_M2 AQ_x1 AQ_x2 gQp gQn AQ_t
+X0 AQ_t gQn AQ_x2 AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X1 AQ_x1 gQp AQ_t AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X2 AQ_x1 gQp AQ_t AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X3 AQ_t gQn AQ_x2 AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X4 AQ_x2 gQn AQ_t AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X5 AQ_x1 gQp AQ_t AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X6 AQ_x2 gQn AQ_t AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X7 AQ_x2 gQn AQ_t AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X8 AQ_t gQp AQ_x1 AQ_t pfet_03v3 ad=4.45p pd=20.89u as=2.65p ps=10.53u w=10u l=0.5u
+X9 AQ_t gQn AQ_x2 AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X10 AQ_t gQp AQ_x1 AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X11 AQ_x1 gQp AQ_t AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X12 AQ_t gQp AQ_x1 AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X13 AQ_x1 gQp AQ_t AQ_t pfet_03v3 ad=2.65p pd=10.53u as=4.45p ps=20.89u w=10u l=0.5u
+X14 AQ_t gQp AQ_x1 AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X15 AQ_t gQn AQ_x2 AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X16 AQ_x2 gQn AQ_t AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X17 AQ_t gQn AQ_x2 AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X18 AQ_x2 gQn AQ_t AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X19 AQ_t gQp AQ_x1 AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X20 AQ_t gQn AQ_x2 AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X21 AQ_t gQp AQ_x1 AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X22 AQ_x1 gQp AQ_t AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+X23 AQ_x2 gQn AQ_t AQ_t pfet_03v3 ad=2.65p pd=10.53u as=2.65p ps=10.53u w=10u l=0.5u
+.ends
+
+.subckt cbpf_b_AI_MT_AQ_MT AI_t AQ_t PB VDD
+X0 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X1 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X2 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X4 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X5 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X6 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X7 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X8 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X9 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X10 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X11 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X12 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X13 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X14 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X15 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X16 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X17 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X18 VDD PB AI_t VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X19 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X20 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X21 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X22 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X23 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X24 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X25 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X26 VDD PB AI_t VDD pfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X27 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X28 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X29 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X30 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X31 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X32 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X33 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X34 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X35 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X36 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X37 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X38 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X39 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X40 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X41 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X42 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X43 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X44 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X45 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X46 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X47 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X48 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X49 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X50 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X51 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X52 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X53 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X54 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X55 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X56 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X57 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X58 AQ_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X59 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X60 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X61 VDD PB AQ_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X62 AI_t PB VDD VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X63 VDD PB AI_t VDD pfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt cbpf_b_AQ_ML1 AQ_x1 AQ_ncm VSS
+X0 AQ_x1 AQ_ncm VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=0.5u
+X1 AQ_x1 AQ_ncm VSS VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=0.5u
+X2 VSS AQ_ncm AQ_x1 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+.ends
+
+.subckt cbpf_b_AQ_ML2 AQ_x2 AQ_ncm VSS
+X0 AQ_x2 AQ_ncm VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=0.5u
+X1 AQ_x2 AQ_ncm VSS VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=0.5u
+X2 VSS AQ_ncm AQ_x2 VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=0.5u
+.ends
+
+.subckt cbpf_b_CQN_C0 CQN_n0 YQN
+X0 CQN_n0 YQN cap_mim_2f0_m4m5_noshield c_width=10u c_length=10u
+.ends
+
+.subckt cbpf_b_CQN_C1 CQN_n1 YQN
+X0 CQN_n1 YQN cap_mim_2f0_m4m5_noshield c_width=14.14u c_length=14.14u
+.ends
+
+.subckt cbpf_b_CIP_MS0 gIn CIP_n0 T0 VSS
+X0 CIP_n0 T0 gIn VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_CIN_CF gIp YIN
+X0 gIp YIN cap_mim_2f0_m4m5_noshield c_width=37.41u c_length=37.41u
+.ends
+
+.subckt cbpf_b_CQN_C3 CQN_n3 YQN
+X0 CQN_n3 YQN cap_mim_2f0_m4m5_noshield c_width=28.28u c_length=28.28u
+.ends
+
+.subckt cbpf_b_CQN_C2 CQN_n2 YQN
+X0 CQN_n2 YQN cap_mim_2f0_m4m5_noshield c_width=20u c_length=20u
+.ends
+
+.subckt cbpf_b_CIP_MS1 gIn CIP_n1 T1 VSS
+X0 gIn T1 CIP_n1 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X1 CIP_n1 T1 gIn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_CIP_MS2 gIn CIP_n2 T2 VSS
+X0 gIn T2 CIP_n2 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 CIP_n2 T2 gIn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X2 gIn T2 CIP_n2 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X3 CIP_n2 T2 gIn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_AI_CC1 YIP AI_z1
+X0 YIP AI_z1 cap_mim_2f0_m4m5_noshield c_width=24.49u c_length=24.49u
+.ends
+
+.subckt cbpf_b_CIP_MS3 gIn CIP_n3 T3 VSS
+X0 gIn T3 CIP_n3 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 CIP_n3 T3 gIn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X2 CIP_n3 T3 gIn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X3 CIP_n3 T3 gIn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X4 gIn T3 CIP_n3 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X5 CIP_n3 T3 gIn VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X6 gIn T3 CIP_n3 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X7 gIn T3 CIP_n3 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_AI_CC2 YIN AI_z2
+X0 YIN AI_z2 cap_mim_2f0_m4m5_noshield c_width=24.49u c_length=24.49u
+.ends
+
+.subckt cbpf_b_CIP_C0 CIP_n0 YIP
+X0 CIP_n0 YIP cap_mim_2f0_m4m5_noshield c_width=10u c_length=10u
+.ends
+
+.subckt cbpf_b_AI_MTC_AQ_MTC AI_tc AQ_tc NB VSS
+X0 AI_tc NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X1 VSS NB AI_tc VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X2 VSS NB AI_tc VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 AI_tc NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X4 AI_tc NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X5 AQ_tc NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X6 VSS NB AQ_tc VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X7 VSS NB AQ_tc VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X8 AQ_tc NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X9 AQ_tc NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X10 VSS NB AQ_tc VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X11 AI_tc NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X12 VSS NB AI_tc VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X13 AQ_tc NB VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X14 VSS NB AQ_tc VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X15 VSS NB AI_tc VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt cbpf_b_CIP_C1 CIP_n1 YIP
+X0 CIP_n1 YIP cap_mim_2f0_m4m5_noshield c_width=14.14u c_length=14.14u
+.ends
+
+.subckt cbpf_b_CQN_MS0 gQp CQN_n0 T0 VSS
+X0 CQN_n0 T0 gQp VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_CIP_C2 CIP_n2 YIP
+X0 CIP_n2 YIP cap_mim_2f0_m4m5_noshield c_width=20u c_length=20u
+.ends
+
+.subckt cbpf_b_CQN_MS1 gQp CQN_n1 T1 VSS
+X0 gQp T1 CQN_n1 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X1 CQN_n1 T1 gQp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_CIP_C3 CIP_n3 YIP
+X0 CIP_n3 YIP cap_mim_2f0_m4m5_noshield c_width=28.28u c_length=28.28u
+.ends
+
+.subckt cbpf_b_CQN_MS2 gQp CQN_n2 T2 VSS
+X0 gQp T2 CQN_n2 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 CQN_n2 T2 gQp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X2 gQp T2 CQN_n2 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X3 CQN_n2 T2 gQp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_CQN_MS3 gQp CQN_n3 T3 VSS
+X0 gQp T3 CQN_n3 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X1 CQN_n3 T3 gQp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X2 CQN_n3 T3 gQp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.78p ps=8.89u w=4u l=0.28u
+X3 CQN_n3 T3 gQp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X4 gQp T3 CQN_n3 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X5 CQN_n3 T3 gQp VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+X6 gQp T3 CQN_n3 VSS nfet_03v3 ad=1.78p pd=8.89u as=1.06p ps=4.53u w=4u l=0.28u
+X7 gQp T3 CQN_n3 VSS nfet_03v3 ad=1.06p pd=4.53u as=1.06p ps=4.53u w=4u l=0.28u
+.ends
+
+.subckt cbpf_b_CQP_CF gQn YQP
+X0 gQn YQP cap_mim_2f0_m4m5_noshield c_width=37.41u c_length=37.41u
+.ends
+
+.subckt cbpf_b VSS VDD XIP XIN XQP XQN VCR PB NB T0 T1 T2 T3 YIP YIN YQP YQN
+XXAI_ML1 XR4u_0/AI_x1 XR1u_0/AI_ncm VSS cbpf_b_AI_ML1
+XXAI_ML2 XR4u_0/AI_x2 XR1u_0/AI_ncm VSS cbpf_b_AI_ML2
+XXCIN_C0 XCIN_C0/CIN_n0 YIN cbpf_b_CIN_C0
+XXCIN_C1 XCIN_C1/CIN_n1 YIN cbpf_b_CIN_C1
+XXCIN_C2 XCIN_C2/CIN_n2 YIN cbpf_b_CIN_C2
+XXAI_M3_AI_M4 YIP YIN XR4u_0/AI_x1 XR4u_0/AI_x2 VSS cbpf_b_AI_M3_AI_M4
+XXCIN_C3 XCIN_C3/CIN_n3 YIN cbpf_b_CIN_C3
+XXAQ_MC1_AQ_MC2 XAQ_MC1_AQ_MC2/AQ_tc XAQ_MC1_AQ_MC2/AQ_pcm VDD VCR XR1u_3/AQ_cms VSS
++ cbpf_b_AQ_MC1_AQ_MC2
+XXAI_M1_AI_M2 XR4u_0/AI_x1 XR4u_0/AI_x2 XR1u_4/gIp XR1u_4/gIn XAI_MT_AQ_MT/AI_t cbpf_b_AI_M1_AI_M2
+XXCQP_MS0 XR1u_4/gQn XCQP_C0/CQP_n0 T0 VSS cbpf_b_CQP_MS0
+XXCQN_CF XR1u_4/gQp YQN cbpf_b_CQN_CF
+XXCQP_MS2 XR1u_4/gQn XCQP_C2/CQP_n2 T2 VSS cbpf_b_CQP_MS2
+XXCQP_MS1 XR1u_4/gQn XCQP_C1/CQP_n1 T1 VSS cbpf_b_CQP_MS1
+XXCQP_MS3 XR1u_4/gQn XCQP_C3/CQP_n3 T3 VSS cbpf_b_CQP_MS3
+XXCIN_MS0 XR1u_4/gIp XCIN_C0/CIN_n0 T0 VSS cbpf_b_CIN_MS0
+XXAQ_MP3_AQ_MP4_AQ_MPD YQP YQN XAQ_MC1_AQ_MC2/AQ_pcm VDD cbpf_b_AQ_MP3_AQ_MP4_AQ_MPD
+XXAQ_CC1 YQP XR4u_0/AQ_z1 cbpf_b_AQ_CC1
+XXCQP_C0 XCQP_C0/CQP_n0 YQP cbpf_b_CQP_C0
+XXCIN_MS1 XR1u_4/gIp XCIN_C1/CIN_n1 T1 VSS cbpf_b_CIN_MS1
+XXAQ_CC2 YQN XR4u_0/AQ_z2 cbpf_b_AQ_CC2
+XXCQP_C1 XCQP_C1/CQP_n1 YQP cbpf_b_CQP_C1
+XXCIN_MS2 XR1u_4/gIp XCIN_C2/CIN_n2 T2 VSS cbpf_b_CIN_MS2
+XXAI_MC1_AI_MC2 XAI_MTC_AQ_MTC/AI_tc XAI_MC1_AI_MC2/AI_pcm VDD VCR XR1u_2/AI_cms VSS
++ cbpf_b_AI_MC1_AI_MC2
+XXCQP_C2 XCQP_C2/CQP_n2 YQP cbpf_b_CQP_C2
+XXCIN_MS3 XR1u_4/gIp XCIN_C3/CIN_n3 T3 VSS cbpf_b_CIN_MS3
+XXCIP_CF XR1u_4/gIn YIP cbpf_b_CIP_CF
+XXCQP_C3 XCQP_C3/CQP_n3 YQP cbpf_b_CQP_C3
+XXR1u_0 XR1u_0/AI_ncm XR4u_0/AI_x1 XR4u_0/AI_x2 VSS cbpf_b_R1u_0
+XXR4u_0 XR4u_0/AI_x1 XR4u_0/AI_z1 XR4u_0/AI_x2 XR4u_0/AI_z2 XR4u_0/AQ_x1 XR4u_0/AQ_z1
++ XR4u_0/AQ_x2 XR4u_0/AQ_z2 VSS cbpf_b_R4u_0
+XXAI_MP3_AI_MP4_AI_MPD YIP YIN XAI_MC1_AI_MC2/AI_pcm VDD cbpf_b_AI_MP3_AI_MP4_AI_MPD
+XXR1u_1 XR1u_1/AQ_ncm XR4u_0/AQ_x1 XR4u_0/AQ_x2 VSS cbpf_b_R1u_1
+XXR1u_2 XR1u_2/AI_cms YIP YIN VDD XR1u_3/AQ_cms YQP VSS cbpf_b_R1u_2
+XXR1u_3 XR1u_3/AQ_cms YQN VDD XR1u_4/gIn XIP XR1u_4/gIp XIN XR1u_4/gQn XQP XR1u_4/gQp
++ XQN YIP YIN VSS cbpf_b_R1u_3
+XXR1u_4 XR1u_4/gQn YQP XR1u_4/gQp YQN XR1u_4/gIn XR1u_4/gIp YIN YIP VSS cbpf_b_R1u_4
+XXAQ_M3_AQ_M4 YQP YQN XR4u_0/AQ_x1 XR4u_0/AQ_x2 VSS cbpf_b_AQ_M3_AQ_M4
+XXAQ_M1_AQ_M2 XR4u_0/AQ_x1 XR4u_0/AQ_x2 XR1u_4/gQp XR1u_4/gQn XAQ_M1_AQ_M2/AQ_t cbpf_b_AQ_M1_AQ_M2
+XXAI_MT_AQ_MT XAI_MT_AQ_MT/AI_t XAQ_M1_AQ_M2/AQ_t PB VDD cbpf_b_AI_MT_AQ_MT
+XXAQ_ML1 XR4u_0/AQ_x1 XR1u_1/AQ_ncm VSS cbpf_b_AQ_ML1
+XXAQ_ML2 XR4u_0/AQ_x2 XR1u_1/AQ_ncm VSS cbpf_b_AQ_ML2
+XXCQN_C0 XCQN_C0/CQN_n0 YQN cbpf_b_CQN_C0
+XXCQN_C1 XCQN_C1/CQN_n1 YQN cbpf_b_CQN_C1
+XXCIP_MS0 XR1u_4/gIn XCIP_C0/CIP_n0 T0 VSS cbpf_b_CIP_MS0
+XXCIN_CF XR1u_4/gIp YIN cbpf_b_CIN_CF
+XXCQN_C3 XCQN_C3/CQN_n3 YQN cbpf_b_CQN_C3
+XXCQN_C2 XCQN_C2/CQN_n2 YQN cbpf_b_CQN_C2
+XXCIP_MS1 XR1u_4/gIn XCIP_C1/CIP_n1 T1 VSS cbpf_b_CIP_MS1
+XXCIP_MS2 XR1u_4/gIn XCIP_C2/CIP_n2 T2 VSS cbpf_b_CIP_MS2
+XXAI_CC1 YIP XR4u_0/AI_z1 cbpf_b_AI_CC1
+XXCIP_MS3 XR1u_4/gIn XCIP_C3/CIP_n3 T3 VSS cbpf_b_CIP_MS3
+XXAI_CC2 YIN XR4u_0/AI_z2 cbpf_b_AI_CC2
+XXCIP_C0 XCIP_C0/CIP_n0 YIP cbpf_b_CIP_C0
+XXAI_MTC_AQ_MTC XAI_MTC_AQ_MTC/AI_tc XAQ_MC1_AQ_MC2/AQ_tc NB VSS cbpf_b_AI_MTC_AQ_MTC
+XXCIP_C1 XCIP_C1/CIP_n1 YIP cbpf_b_CIP_C1
+XXCQN_MS0 XR1u_4/gQp XCQN_C0/CQN_n0 T0 VSS cbpf_b_CQN_MS0
+XXCIP_C2 XCIP_C2/CIP_n2 YIP cbpf_b_CIP_C2
+XXCQN_MS1 XR1u_4/gQp XCQN_C1/CQN_n1 T1 VSS cbpf_b_CQN_MS1
+XXCIP_C3 XCIP_C3/CIP_n3 YIP cbpf_b_CIP_C3
+XXCQN_MS2 XR1u_4/gQp XCQN_C2/CQN_n2 T2 VSS cbpf_b_CQN_MS2
+XXCQN_MS3 XR1u_4/gQp XCQN_C3/CQN_n3 T3 VSS cbpf_b_CQN_MS3
+XXCQP_CF XR1u_4/gQn YQP cbpf_b_CQP_CF
+.ends
+

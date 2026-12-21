@@ -1,0 +1,65 @@
+{
+  "cell_name": "test_sq_single_3t",
+  "gds_path": "/home/noritsuna/GPS/inductor/out/test_sq_single_3t.gds",
+  "shape": "sq",
+  "topology": "single",
+  "turns": 3,
+  "width_um": 10.0,
+  "space_um": 3.0,
+  "inner_diam_um": 100.0,
+  "outer_diam_um": 172.0,
+  "feed_len_um": 30.0,
+  "center_tap": false,
+  "guard_ring": "open",
+  "guard_gap_um": 15.0,
+  "guard_width_um": 4.0,
+  "blk_margin_um": 10.0,
+  "via4_count": 392,
+  "via3_count": 0,
+  "contact_count": 10962,
+  "bbox_um": [
+    -115.2,
+    -126.0,
+    115.2,
+    115.2
+  ],
+  "ports_um": {
+    "P1": {
+      "layer": "Metal5",
+      "box": [
+        -13.0,
+        -116.0,
+        -3.0,
+        -114.0
+      ]
+    },
+    "P2": {
+      "layer": "Metal5",
+      "box": [
+        3.0,
+        -116.0,
+        13.0,
+        -114.0
+      ]
+    },
+    "GND": {
+      "layer": "Metal1",
+      "box": [
+        -4.0,
+        -105.0,
+        4.0,
+        -101.0
+      ]
+    }
+  },
+  "analytical_estimate": {
+    "L_mohan_nH": 2.064,
+    "d_in_um": 100.0,
+    "d_out_um": 172.0,
+    "d_avg_um": 136.0,
+    "fill_ratio": 0.265,
+    "total_len_um": 1632.0,
+    "Rdc_est_30k_ohm": 1.795,
+    "Rdc_est_9k_ohm": 6.528
+  }
+}

@@ -1,0 +1,724 @@
+* NGSPICE file created from vga_chain_r5.ext - technology: gf180mcuD
+
+.subckt vga_chain_r5_V1_MP0N_V1_MP0P a1n a1p VDD
+X0 VDD a1p a1p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X1 VDD a1p a1p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X2 a1p a1p VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X3 a1n a1n VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X4 VDD a1n a1n VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+X5 a1p a1p VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X6 a1n a1n VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X7 VDD a1n a1n VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt vga_chain_r5_MPR pbv VDD
+X0 pbv pbv VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X1 VDD pbv pbv VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt vga_chain_r5_V2_MPBN_V2_MPBP a2n a2p V2_gbn V2_gbp VDD
+X0 VDD V2_gbp a2p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X1 a2p V2_gbp VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X2 a2n V2_gbn VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X3 VDD V2_gbn a2n VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X4 a2p V2_gbp VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X5 VDD V2_gbp a2p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X6 a2p V2_gbp VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X7 VDD V2_gbn a2n VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X8 a2n V2_gbn VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X9 VDD V2_gbp a2p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X10 a2n V2_gbn VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X11 VDD V2_gbn a2n VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+X12 a2p V2_gbp VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X13 VDD V2_gbp a2p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X14 a2n V2_gbn VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X15 VDD V2_gbn a2n VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt vga_chain_r5_MDC1_MDC2 dct a1p a1n dcp dcn VSS
+X0 dct dcp a1p VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X1 a1p dcp dct VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=1u
+X2 a1n dcn dct VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=1u
+X3 dct dcn a1n VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=1u
+.ends
+
+.subckt vga_chain_r5_V1_MPBN_V1_MPBP a1n a1p V1_gbn V1_gbp VDD
+X0 VDD V1_gbp a1p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X1 a1p V1_gbp VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X2 a1n V1_gbn VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X3 VDD V1_gbn a1n VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X4 a1p V1_gbp VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X5 VDD V1_gbp a1p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X6 a1p V1_gbp VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X7 VDD V1_gbn a1n VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X8 a1n V1_gbn VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X9 VDD V1_gbp a1p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X10 a1n V1_gbn VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X11 VDD V1_gbn a1n VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+X12 a1p V1_gbp VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X13 VDD V1_gbp a1p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X14 a1n V1_gbn VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X15 VDD V1_gbn a1n VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt vga_chain_r5_V3_TGDP1 OUTP V3_gbp G3B VDD
+X0 V3_gbp G3B OUTP VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V3_TGDP2 pbv V3_gbp V3_gbb VDD
+X0 V3_gbp V3_gbb pbv VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_TGDP1 a2p V2_gbp G2B VDD
+X0 V2_gbp G2B a2p VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_MGBN V1_gbb G1B VSS
+X0 V1_gbb G1B VSS VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt vga_chain_r5_CDC1 dcp dcn
+X0 dcp dcn cap_mim_2f0_m4m5_noshield c_width=50u c_length=50u
+.ends
+
+.subckt vga_chain_r5_V2_TGDP2 pbv V2_gbp V2_gbb VDD
+X0 V2_gbp V2_gbb pbv VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_TGDP1 a1p V1_gbp G1B VDD
+X0 V1_gbp G1B a1p VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_MGAN V1_gab G1A VSS
+X0 V1_gab G1A VSS VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt vga_chain_r5_V3_TGDN1 OUTP V3_gbp V3_gbb VSS
+X0 V3_gbp V3_gbb OUTP VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_CDC2 dcn dcp
+X0 dcn dcp cap_mim_2f0_m4m5_noshield c_width=50u c_length=50u
+.ends
+
+.subckt vga_chain_r5_V3_TGBP1 OUTP V3_gap G3A VDD
+X0 V3_gap G3A OUTP VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_TGDP2 pbv V1_gbp V1_gbb VDD
+X0 V1_gbp V1_gbb pbv VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_MGBP V1_gbb G1B VDD
+X0 V1_gbb G1B VDD VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt vga_chain_r5_V3_TGDN2 pbv V3_gbp G3B VSS
+X0 V3_gbp G3B pbv VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_TGDN1 a2p V2_gbp V2_gbb VSS
+X0 V2_gbp V2_gbb a2p VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V3_MPAN_V3_MPAP OUTN OUTP V3_gan V3_gap VDD
+X0 VDD V3_gap OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X1 VDD V3_gap OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X2 OUTP V3_gap VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X3 OUTN V3_gan VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X4 VDD V3_gan OUTN VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+X5 OUTP V3_gap VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X6 OUTN V3_gan VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X7 VDD V3_gan OUTN VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt vga_chain_r5_V3_TGBP2 pbv V3_gap V3_gab VDD
+X0 V3_gap V3_gab pbv VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_TGBP1 a2p V2_gap G2A VDD
+X0 V2_gap G2A a2p VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_MGAP V1_gab G1A VDD
+X0 V1_gab G1A VDD VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt vga_chain_r5_V2_TGDN2 pbv V2_gbp G2B VSS
+X0 V2_gbp G2B pbv VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_TGDN1 a1p V1_gbp V1_gbb VSS
+X0 V1_gbp V1_gbb a1p VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_TGBP2 pbv V2_gap V2_gab VDD
+X0 V2_gap V2_gab pbv VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_TGBP1 a1p V1_gap G1A VDD
+X0 V1_gap G1A a1p VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V3_TGBN2 pbv V3_gap G3A VSS
+X0 V3_gap G3A pbv VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V3_TGBN1 OUTP V3_gap V3_gab VSS
+X0 V3_gap V3_gab OUTP VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_TGDN2 pbv V1_gbp G1B VSS
+X0 V1_gbp G1B pbv VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_R1u_0 pbv g1p g1n VSS
+X0 a_320_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X1 a_3260_2086# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X2 a_7040_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X3 a_3260_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X4 a_5360_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X5 a_1580_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X6 a_8300_2086# g1p VSS ppolyf_u_1k r_width=1u r_length=10u
+X7 a_5360_2086# a_4520_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X8 a_8300_2086# a_7460_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X9 a_1580_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X10 a_3680_2086# a_4520_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X11 a_320_2086# pbv VSS ppolyf_u_1k r_width=1u r_length=10u
+X12 a_6620_2086# a_7460_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X13 a_3680_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X14 a_6620_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X15 a_2000_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X16 a_8720_2086# g1n VSS ppolyf_u_1k r_width=1u r_length=10u
+X17 a_4940_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X18 a_8720_2086# a_7880_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X19 a_4940_2086# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X20 a_n100_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X21 a_7040_2086# a_7880_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X22 a_2000_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X23 a_n100_2086# pbv VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt vga_chain_r5_V1_TGBP2 pbv V1_gap V1_gab VDD
+X0 V1_gap V1_gab pbv VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_TGBN1 a2p V2_gap V2_gab VSS
+X0 V2_gap V2_gab a2p VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_R1u_1 dcp OUTP dcn OUTN VSS
+X0 a_13760_2086# a_12920_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X1 a_320_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X2 a_3260_2086# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X3 a_12080_2086# a_12920_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X4 a_7040_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X5 a_15020_2086# OUTP VSS ppolyf_u_1k r_width=1u r_length=10u
+X6 a_3260_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X7 a_5360_2086# a_6200_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X8 a_1580_2086# a_2420_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X9 a_8300_2086# a_9140_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X10 a_5360_2086# a_4520_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X11 a_8300_2086# a_7460_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X12 a_1580_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X13 a_3680_2086# a_4520_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X14 a_12080_2086# a_11240_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X15 a_320_2086# dcn VSS ppolyf_u_1k r_width=1u r_length=10u
+X16 a_6620_2086# a_7460_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X17 a_15020_2086# a_14180_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X18 a_3680_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X19 a_10400_2086# a_11240_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X20 a_6620_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X21 a_2000_2086# a_2840_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X22 a_10400_2086# a_9560_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X23 a_13340_2086# a_14180_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X24 a_8720_2086# a_9560_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X25 a_4940_2086# a_5780_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X26 a_13340_2086# a_12500_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X27 a_8720_2086# a_7880_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X28 a_4940_2086# a_4100_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X29 a_11660_2086# a_12500_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X30 a_15440_2086# OUTN VSS ppolyf_u_1k r_width=1u r_length=10u
+X31 a_n100_2086# a_740_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X32 a_7040_2086# a_7880_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X33 a_15440_2086# a_14600_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X34 a_11660_2086# a_10820_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X35 a_13760_2086# a_14600_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X36 a_2000_2086# a_1160_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X37 a_9980_2086# a_10820_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+X38 a_n100_2086# dcp VSS ppolyf_u_1k r_width=1u r_length=10u
+X39 a_9980_2086# a_9140_n36# VSS ppolyf_u_1k r_width=1u r_length=10u
+.ends
+
+.subckt vga_chain_r5_V2_MPAN_V2_MPAP a2n a2p V2_gan V2_gap VDD
+X0 VDD V2_gap a2p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X1 VDD V2_gap a2p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X2 a2p V2_gap VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X3 a2n V2_gan VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X4 VDD V2_gan a2n VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+X5 a2p V2_gap VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X6 a2n V2_gan VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X7 VDD V2_gan a2n VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt vga_chain_r5_V1_TGBN1 a1p V1_gap V1_gab VSS
+X0 V1_gap V1_gab a1p VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_TGBN2 pbv V2_gap G2A VSS
+X0 V2_gap G2A pbv VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_MN_LOC_MTR_V1_MT_V2_MT_V3_MT_MDC_T V1_t V2_t V3_t dct IREF pbv
++ VSS
+X0 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X1 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X2 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X3 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X4 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X5 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X6 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X7 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X8 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X9 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X10 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X11 IREF IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X12 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X13 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X14 VSS IREF IREF VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X15 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X16 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=3.56p ps=16.89u w=8u l=2u
+X17 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X18 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X19 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X20 VSS IREF V1_t VSS nfet_03v3 ad=3.56p pd=16.89u as=2.12p ps=8.53u w=8u l=2u
+X21 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X22 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X23 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X24 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X25 dct IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X26 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X27 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X28 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X29 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X30 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X31 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X32 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X33 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X34 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X35 dct IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X36 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X37 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X38 VSS IREF dct VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X39 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X40 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X41 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X42 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X43 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X44 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X45 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X46 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X47 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X48 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X49 pbv IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X50 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X51 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X52 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X53 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X54 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X55 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X56 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X57 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X58 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X59 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X60 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X61 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X62 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X63 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X64 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X65 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X66 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X67 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X68 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X69 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X70 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X71 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X72 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X73 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X74 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X75 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X76 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X77 VSS IREF dct VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X78 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X79 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X80 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X81 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X82 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X83 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X84 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X85 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X86 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X87 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X88 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X89 V1_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X90 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X91 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X92 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X93 VSS IREF V3_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X94 VSS IREF pbv VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X95 VSS IREF V1_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X96 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X97 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X98 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X99 V2_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X100 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X101 VSS IREF V2_t VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X102 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+X103 V3_t IREF VSS VSS nfet_03v3 ad=2.12p pd=8.53u as=2.12p ps=8.53u w=8u l=2u
+.ends
+
+.subckt vga_chain_r5_V1_TGBN2 pbv V1_gap G1A VSS
+X0 V1_gap G1A pbv VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_MPAN_V1_MPAP a1n a1p V1_gan V1_gap VDD
+X0 VDD V1_gap a1p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X1 VDD V1_gap a1p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X2 a1p V1_gap VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X3 a1n V1_gan VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X4 VDD V1_gan a1n VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+X5 a1p V1_gap VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X6 a1n V1_gan VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X7 VDD V1_gan a1n VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt vga_chain_r5_V1_M1_V1_M2 V1_t a1n a1p g1p g1n VSS
+X0 V1_t g1n a1p VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X1 a1p g1n V1_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X2 V1_t g1p a1n VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X3 a1n g1p V1_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X4 a1p g1n V1_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X5 a1p g1n V1_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X6 V1_t g1n a1p VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X7 a1n g1p V1_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X8 a1n g1p V1_t VSS nfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.5u
+X9 V1_t g1p a1n VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X10 a1p g1n V1_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X11 V1_t g1n a1p VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X12 V1_t g1p a1n VSS nfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.5u
+X13 V1_t g1n a1p VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X14 V1_t g1p a1n VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X15 a1n g1p V1_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+.ends
+
+.subckt vga_chain_r5_V3_MGBN V3_gbb G3B VSS
+X0 V3_gbb G3B VSS VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt vga_chain_r5_V3_MGAN V3_gab G3A VSS
+X0 V3_gab G3A VSS VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt vga_chain_r5_V3_MGBP V3_gbb G3B VDD
+X0 V3_gbb G3B VDD VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt vga_chain_r5_V3_MGAP V3_gab G3A VDD
+X0 V3_gab G3A VDD VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt vga_chain_r5_V2_M1_V2_M2 V2_t a2n a2p a1p a1n VSS
+X0 V2_t a1n a2p VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X1 a2p a1n V2_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X2 V2_t a1p a2n VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X3 a2n a1p V2_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X4 a2p a1n V2_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X5 a2p a1n V2_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X6 V2_t a1n a2p VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X7 a2n a1p V2_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X8 a2n a1p V2_t VSS nfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.5u
+X9 V2_t a1p a2n VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X10 a2p a1n V2_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X11 V2_t a1n a2p VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X12 V2_t a1p a2n VSS nfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.5u
+X13 V2_t a1n a2p VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X14 V2_t a1p a2n VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X15 a2n a1p V2_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+.ends
+
+.subckt vga_chain_r5_V3_TGCP1 OUTN V3_gbn G3B VDD
+X0 V3_gbn G3B OUTN VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V3_M1_V3_M2 V3_t OUTN OUTP a2p a2n VSS
+X0 V3_t a2n OUTP VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X1 OUTP a2n V3_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X2 V3_t a2p OUTN VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X3 OUTN a2p V3_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X4 OUTP a2n V3_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X5 OUTP a2n V3_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X6 V3_t a2n OUTP VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X7 OUTN a2p V3_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X8 OUTN a2p V3_t VSS nfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.5u
+X9 V3_t a2p OUTN VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X10 OUTP a2n V3_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X11 V3_t a2n OUTP VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X12 V3_t a2p OUTN VSS nfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.5u
+X13 V3_t a2n OUTP VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X14 V3_t a2p OUTN VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+X15 OUTN a2p V3_t VSS nfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.5u
+.ends
+
+.subckt vga_chain_r5_V3_TGCP2 pbv V3_gbn V3_gbb VDD
+X0 V3_gbn V3_gbb pbv VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_CPBV pbv VDD
+X0 pbv VDD cap_mim_2f0_m4m5_noshield c_width=35u c_length=35u
+.ends
+
+.subckt vga_chain_r5_V2_TGCP2 pbv V2_gbn V2_gbb VDD
+X0 V2_gbn V2_gbb pbv VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_TGCP1 a2n V2_gbn G2B VDD
+X0 V2_gbn G2B a2n VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V3_TGCN1 OUTN V3_gbn V3_gbb VSS
+X0 V3_gbn V3_gbb OUTN VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V3_TGAP1 OUTN V3_gan G3A VDD
+X0 V3_gan G3A OUTN VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_TGCP1 a1n V1_gbn G1B VDD
+X0 V1_gbn G1B a1n VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V3_TGCN2 pbv V3_gbn G3B VSS
+X0 V3_gbn G3B pbv VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_TGCN1 a2n V2_gbn V2_gbb VSS
+X0 V2_gbn V2_gbb a2n VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_TGCN1 a1n V1_gbn V1_gbb VSS
+X0 V1_gbn V1_gbb a1n VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V3_TGAP2 pbv V3_gan V3_gab VDD
+X0 V3_gan V3_gab pbv VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_TGAP1 a2n V2_gan G2A VDD
+X0 V2_gan G2A a2n VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_TGCP2 pbv V1_gbn V1_gbb VDD
+X0 V1_gbn V1_gbb pbv VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_TGCN2 pbv V2_gbn G2B VSS
+X0 V2_gbn G2B pbv VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V3_MP0N_V3_MP0P OUTN OUTP VDD
+X0 VDD OUTP OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X1 VDD OUTP OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X2 OUTP OUTP VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X3 OUTN OUTN VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X4 VDD OUTN OUTN VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+X5 OUTP OUTP VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X6 OUTN OUTN VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X7 VDD OUTN OUTN VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt vga_chain_r5_V2_TGAP2 pbv V2_gan V2_gab VDD
+X0 V2_gan V2_gab pbv VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_TGAP1 a1n V1_gan G1A VDD
+X0 V1_gan G1A a1n VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V3_TGAN1 OUTN V3_gan V3_gab VSS
+X0 V3_gan V3_gab OUTN VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V1_TGCN2 pbv V1_gbn G1B VSS
+X0 V1_gbn G1B pbv VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_MGBN V2_gbb G2B VSS
+X0 V2_gbb G2B VSS VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt vga_chain_r5_V1_TGAP2 pbv V1_gan V1_gab VDD
+X0 V1_gan V1_gab pbv VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V3_TGAN2 pbv V3_gan G3A VSS
+X0 V3_gan G3A pbv VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_TGAN1 a2n V2_gan V2_gab VSS
+X0 V2_gan V2_gab a2n VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_CC1 g1p INP
+X0 g1p INP cap_mim_2f0_m4m5_noshield c_width=45u c_length=45u
+.ends
+
+.subckt vga_chain_r5_V1_TGAN1 a1n V1_gan V1_gab VSS
+X0 V1_gan V1_gab a1n VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_MGAN V2_gab G2A VSS
+X0 V2_gab G2A VSS VSS nfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt vga_chain_r5_V2_TGAN2 pbv V2_gan G2A VSS
+X0 V2_gan G2A pbv VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_CC2 g1n INN
+X0 g1n INN cap_mim_2f0_m4m5_noshield c_width=45u c_length=45u
+.ends
+
+.subckt vga_chain_r5_V2_MP0N_V2_MP0P a2n a2p VDD
+X0 VDD a2p a2p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X1 VDD a2p a2p VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X2 a2p a2p VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X3 a2n a2n VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X4 VDD a2n a2n VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+X5 a2p a2p VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X6 a2n a2n VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X7 VDD a2n a2n VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt vga_chain_r5_V1_TGAN2 pbv V1_gan G1A VSS
+X0 V1_gan G1A pbv VSS nfet_03v3 ad=0.89p pd=4.89u as=0.89p ps=4.89u w=2u l=0.28u
+.ends
+
+.subckt vga_chain_r5_V2_MGBP V2_gbb G2B VDD
+X0 V2_gbb G2B VDD VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt vga_chain_r5_V3_MPBN_V3_MPBP OUTN OUTP V3_gbn V3_gbp VDD
+X0 VDD V3_gbp OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X1 OUTP V3_gbp VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X2 OUTN V3_gbn VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X3 VDD V3_gbn OUTN VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X4 OUTP V3_gbp VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X5 VDD V3_gbp OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X6 OUTP V3_gbp VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X7 VDD V3_gbn OUTN VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X8 OUTN V3_gbn VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=2.67p ps=12.89u w=6u l=0.56u
+X9 VDD V3_gbp OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X10 OUTN V3_gbn VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X11 VDD V3_gbn OUTN VDD pfet_03v3 ad=2.67p pd=12.89u as=1.59p ps=6.53u w=6u l=0.56u
+X12 OUTP V3_gbp VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X13 VDD V3_gbp OUTP VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X14 OUTN V3_gbn VDD VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+X15 VDD V3_gbn OUTN VDD pfet_03v3 ad=1.59p pd=6.53u as=1.59p ps=6.53u w=6u l=0.56u
+.ends
+
+.subckt vga_chain_r5_V2_MGAP V2_gab G2A VDD
+X0 V2_gab G2A VDD VDD pfet_03v3 ad=1.78p pd=8.89u as=1.78p ps=8.89u w=4u l=1u
+.ends
+
+.subckt vga_chain_r5 VSS VDD INP INN G1A G1B G2A G2B G3A G3B IREF OUTP OUTN
+XXV1_MP0N_V1_MP0P XV1_TGCP1/a1n XV1_TGDP1/a1p VDD vga_chain_r5_V1_MP0N_V1_MP0P
+XXMPR XMPR/pbv VDD vga_chain_r5_MPR
+XXV2_MPBN_V2_MPBP XV2_TGCP1/a2n XV2_TGDP1/a2p XV2_TGCP2/V2_gbn XV2_TGDP2/V2_gbp VDD
++ vga_chain_r5_V2_MPBN_V2_MPBP
+XXMDC1_MDC2 XMDC1_MDC2/dct XV1_TGDP1/a1p XV1_TGCP1/a1n XCDC2/dcp XCDC2/dcn VSS vga_chain_r5_MDC1_MDC2
+XXV1_MPBN_V1_MPBP XV1_TGCP1/a1n XV1_TGDP1/a1p XV1_TGCP2/V1_gbn XV1_TGDP2/V1_gbp VDD
++ vga_chain_r5_V1_MPBN_V1_MPBP
+XXV3_TGDP1 OUTP XV3_TGDP2/V3_gbp G3B VDD vga_chain_r5_V3_TGDP1
+XXV3_TGDP2 XMPR/pbv XV3_TGDP2/V3_gbp XV3_MGBP/V3_gbb VDD vga_chain_r5_V3_TGDP2
+XXV2_TGDP1 XV2_TGDP1/a2p XV2_TGDP2/V2_gbp G2B VDD vga_chain_r5_V2_TGDP1
+XXV1_MGBN XV1_MGBP/V1_gbb G1B VSS vga_chain_r5_V1_MGBN
+XXCDC1 XCDC2/dcp XCDC2/dcn vga_chain_r5_CDC1
+XXV2_TGDP2 XMPR/pbv XV2_TGDP2/V2_gbp XV2_MGBP/V2_gbb VDD vga_chain_r5_V2_TGDP2
+XXV1_TGDP1 XV1_TGDP1/a1p XV1_TGDP2/V1_gbp G1B VDD vga_chain_r5_V1_TGDP1
+XXV1_MGAN XV1_MGAP/V1_gab G1A VSS vga_chain_r5_V1_MGAN
+XXV3_TGDN1 OUTP XV3_TGDP2/V3_gbp XV3_MGBP/V3_gbb VSS vga_chain_r5_V3_TGDN1
+XXCDC2 XCDC2/dcn XCDC2/dcp vga_chain_r5_CDC2
+XXV3_TGBP1 OUTP XV3_TGBP2/V3_gap G3A VDD vga_chain_r5_V3_TGBP1
+XXV1_TGDP2 XMPR/pbv XV1_TGDP2/V1_gbp XV1_MGBP/V1_gbb VDD vga_chain_r5_V1_TGDP2
+XXV1_MGBP XV1_MGBP/V1_gbb G1B VDD vga_chain_r5_V1_MGBP
+XXV3_TGDN2 XMPR/pbv XV3_TGDP2/V3_gbp G3B VSS vga_chain_r5_V3_TGDN2
+XXV2_TGDN1 XV2_TGDP1/a2p XV2_TGDP2/V2_gbp XV2_MGBP/V2_gbb VSS vga_chain_r5_V2_TGDN1
+XXV3_MPAN_V3_MPAP OUTN OUTP XV3_TGAP2/V3_gan XV3_TGBP2/V3_gap VDD vga_chain_r5_V3_MPAN_V3_MPAP
+XXV3_TGBP2 XMPR/pbv XV3_TGBP2/V3_gap XV3_MGAP/V3_gab VDD vga_chain_r5_V3_TGBP2
+XXV2_TGBP1 XV2_TGDP1/a2p XV2_TGBP2/V2_gap G2A VDD vga_chain_r5_V2_TGBP1
+XXV1_MGAP XV1_MGAP/V1_gab G1A VDD vga_chain_r5_V1_MGAP
+XXV2_TGDN2 XMPR/pbv XV2_TGDP2/V2_gbp G2B VSS vga_chain_r5_V2_TGDN2
+XXV1_TGDN1 XV1_TGDP1/a1p XV1_TGDP2/V1_gbp XV1_MGBP/V1_gbb VSS vga_chain_r5_V1_TGDN1
+XXV2_TGBP2 XMPR/pbv XV2_TGBP2/V2_gap XV2_MGAP/V2_gab VDD vga_chain_r5_V2_TGBP2
+XXV1_TGBP1 XV1_TGDP1/a1p XV1_TGBP2/V1_gap G1A VDD vga_chain_r5_V1_TGBP1
+XXV3_TGBN2 XMPR/pbv XV3_TGBP2/V3_gap G3A VSS vga_chain_r5_V3_TGBN2
+XXV3_TGBN1 OUTP XV3_TGBP2/V3_gap XV3_MGAP/V3_gab VSS vga_chain_r5_V3_TGBN1
+XXV1_TGDN2 XMPR/pbv XV1_TGDP2/V1_gbp G1B VSS vga_chain_r5_V1_TGDN2
+XXR1u_0 XMPR/pbv XCC1/g1p XCC2/g1n VSS vga_chain_r5_R1u_0
+XXV1_TGBP2 XMPR/pbv XV1_TGBP2/V1_gap XV1_MGAP/V1_gab VDD vga_chain_r5_V1_TGBP2
+XXV2_TGBN1 XV2_TGDP1/a2p XV2_TGBP2/V2_gap XV2_MGAP/V2_gab VSS vga_chain_r5_V2_TGBN1
+XXR1u_1 XCDC2/dcp OUTP XCDC2/dcn OUTN VSS vga_chain_r5_R1u_1
+XXV2_MPAN_V2_MPAP XV2_TGCP1/a2n XV2_TGDP1/a2p XV2_TGAP2/V2_gan XV2_TGBP2/V2_gap VDD
++ vga_chain_r5_V2_MPAN_V2_MPAP
+XXV1_TGBN1 XV1_TGDP1/a1p XV1_TGBP2/V1_gap XV1_MGAP/V1_gab VSS vga_chain_r5_V1_TGBN1
+XXV2_TGBN2 XMPR/pbv XV2_TGBP2/V2_gap G2A VSS vga_chain_r5_V2_TGBN2
+XXMN_LOC_MTR_V1_MT_V2_MT_V3_MT_MDC_T XV1_M1_V1_M2/V1_t XV2_M1_V2_M2/V2_t XV3_M1_V3_M2/V3_t
++ XMDC1_MDC2/dct IREF XMPR/pbv VSS vga_chain_r5_MN_LOC_MTR_V1_MT_V2_MT_V3_MT_MDC_T
+XXV1_TGBN2 XMPR/pbv XV1_TGBP2/V1_gap G1A VSS vga_chain_r5_V1_TGBN2
+XXV1_MPAN_V1_MPAP XV1_TGCP1/a1n XV1_TGDP1/a1p XV1_TGAP2/V1_gan XV1_TGBP2/V1_gap VDD
++ vga_chain_r5_V1_MPAN_V1_MPAP
+XXV1_M1_V1_M2 XV1_M1_V1_M2/V1_t XV1_TGCP1/a1n XV1_TGDP1/a1p XCC1/g1p XCC2/g1n VSS
++ vga_chain_r5_V1_M1_V1_M2
+XXV3_MGBN XV3_MGBP/V3_gbb G3B VSS vga_chain_r5_V3_MGBN
+XXV3_MGAN XV3_MGAP/V3_gab G3A VSS vga_chain_r5_V3_MGAN
+XXV3_MGBP XV3_MGBP/V3_gbb G3B VDD vga_chain_r5_V3_MGBP
+XXV3_MGAP XV3_MGAP/V3_gab G3A VDD vga_chain_r5_V3_MGAP
+XXV2_M1_V2_M2 XV2_M1_V2_M2/V2_t XV2_TGCP1/a2n XV2_TGDP1/a2p XV1_TGDP1/a1p XV1_TGCP1/a1n
++ VSS vga_chain_r5_V2_M1_V2_M2
+XXV3_TGCP1 OUTN XV3_TGCP2/V3_gbn G3B VDD vga_chain_r5_V3_TGCP1
+XXV3_M1_V3_M2 XV3_M1_V3_M2/V3_t OUTN OUTP XV2_TGDP1/a2p XV2_TGCP1/a2n VSS vga_chain_r5_V3_M1_V3_M2
+XXV3_TGCP2 XMPR/pbv XV3_TGCP2/V3_gbn XV3_MGBP/V3_gbb VDD vga_chain_r5_V3_TGCP2
+XXCPBV XMPR/pbv VDD vga_chain_r5_CPBV
+XXV2_TGCP2 XMPR/pbv XV2_TGCP2/V2_gbn XV2_MGBP/V2_gbb VDD vga_chain_r5_V2_TGCP2
+XXV2_TGCP1 XV2_TGCP1/a2n XV2_TGCP2/V2_gbn G2B VDD vga_chain_r5_V2_TGCP1
+XXV3_TGCN1 OUTN XV3_TGCP2/V3_gbn XV3_MGBP/V3_gbb VSS vga_chain_r5_V3_TGCN1
+XXV3_TGAP1 OUTN XV3_TGAP2/V3_gan G3A VDD vga_chain_r5_V3_TGAP1
+XXV1_TGCP1 XV1_TGCP1/a1n XV1_TGCP2/V1_gbn G1B VDD vga_chain_r5_V1_TGCP1
+XXV3_TGCN2 XMPR/pbv XV3_TGCP2/V3_gbn G3B VSS vga_chain_r5_V3_TGCN2
+XXV2_TGCN1 XV2_TGCP1/a2n XV2_TGCP2/V2_gbn XV2_MGBP/V2_gbb VSS vga_chain_r5_V2_TGCN1
+XXV1_TGCN1 XV1_TGCP1/a1n XV1_TGCP2/V1_gbn XV1_MGBP/V1_gbb VSS vga_chain_r5_V1_TGCN1
+XXV3_TGAP2 XMPR/pbv XV3_TGAP2/V3_gan XV3_MGAP/V3_gab VDD vga_chain_r5_V3_TGAP2
+XXV2_TGAP1 XV2_TGCP1/a2n XV2_TGAP2/V2_gan G2A VDD vga_chain_r5_V2_TGAP1
+XXV1_TGCP2 XMPR/pbv XV1_TGCP2/V1_gbn XV1_MGBP/V1_gbb VDD vga_chain_r5_V1_TGCP2
+XXV2_TGCN2 XMPR/pbv XV2_TGCP2/V2_gbn G2B VSS vga_chain_r5_V2_TGCN2
+XXV3_MP0N_V3_MP0P OUTN OUTP VDD vga_chain_r5_V3_MP0N_V3_MP0P
+XXV2_TGAP2 XMPR/pbv XV2_TGAP2/V2_gan XV2_MGAP/V2_gab VDD vga_chain_r5_V2_TGAP2
+XXV1_TGAP1 XV1_TGCP1/a1n XV1_TGAP2/V1_gan G1A VDD vga_chain_r5_V1_TGAP1
+XXV3_TGAN1 OUTN XV3_TGAP2/V3_gan XV3_MGAP/V3_gab VSS vga_chain_r5_V3_TGAN1
+XXV1_TGCN2 XMPR/pbv XV1_TGCP2/V1_gbn G1B VSS vga_chain_r5_V1_TGCN2
+XXV2_MGBN XV2_MGBP/V2_gbb G2B VSS vga_chain_r5_V2_MGBN
+XXV1_TGAP2 XMPR/pbv XV1_TGAP2/V1_gan XV1_MGAP/V1_gab VDD vga_chain_r5_V1_TGAP2
+XXV3_TGAN2 XMPR/pbv XV3_TGAP2/V3_gan G3A VSS vga_chain_r5_V3_TGAN2
+XXV2_TGAN1 XV2_TGCP1/a2n XV2_TGAP2/V2_gan XV2_MGAP/V2_gab VSS vga_chain_r5_V2_TGAN1
+XXCC1 XCC1/g1p INP vga_chain_r5_CC1
+XXV1_TGAN1 XV1_TGCP1/a1n XV1_TGAP2/V1_gan XV1_MGAP/V1_gab VSS vga_chain_r5_V1_TGAN1
+XXV2_MGAN XV2_MGAP/V2_gab G2A VSS vga_chain_r5_V2_MGAN
+XXV2_TGAN2 XMPR/pbv XV2_TGAP2/V2_gan G2A VSS vga_chain_r5_V2_TGAN2
+XXCC2 XCC2/g1n INN vga_chain_r5_CC2
+XXV2_MP0N_V2_MP0P XV2_TGCP1/a2n XV2_TGDP1/a2p VDD vga_chain_r5_V2_MP0N_V2_MP0P
+XXV1_TGAN2 XMPR/pbv XV1_TGAP2/V1_gan G1A VSS vga_chain_r5_V1_TGAN2
+XXV2_MGBP XV2_MGBP/V2_gbb G2B VDD vga_chain_r5_V2_MGBP
+XXV3_MPBN_V3_MPBP OUTN OUTP XV3_TGCP2/V3_gbn XV3_TGDP2/V3_gbp VDD vga_chain_r5_V3_MPBN_V3_MPBP
+XXV2_MGAP XV2_MGAP/V2_gab G2A VDD vga_chain_r5_V2_MGAP
+.ends
+

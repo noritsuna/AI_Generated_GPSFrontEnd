@@ -1,0 +1,32 @@
+# Slot 0p5x1 overrides of config.yaml (read after it: make SLOT=0p5x1 librelane).
+# The design is at the north end of the die; the pads in use are the 8 north pads and the 8 northernmost pads of
+# the west and of the east side.  The digital logic is in the strip below the analog macro; its pad signals run
+# through the standard-cell columns between the side pads and the macro (west 50 um, east 40 um of rows).
+
+# rows up to 10 um beside the macro (0p5x0p5: 18 um, no rows beside it)
+FP_MACRO_HORIZONTAL_HALO: 10
+
+# macro at [459.8, 2563.71], 1016.7 x 2088.9 um (macros_gnss_r5_0p5x1.yaml, rev.5b): keep the core grid off it
+PDN_OBSTRUCTIONS:
+- [Metal1, 449.8, 2550.5, 1486, 4658.4]
+- [Metal2, 449.8, 2550.5, 1486, 4658.4]
+- [Metal3, 449.8, 2550.5, 1486, 4658.4]
+- [Metal4, 449.8, 2550.5, 1486, 4658.4]
+- [Metal5, 449.8, 2550.5, 1486, 4658.4]
+
+# vertical ring 10 um wide (25 um in the template): the core starts at x = 410 instead of 442
+PDN_CORE_RING_VWIDTH: 10
+# vertical straps: one VDD / VSS pair in each column beside the macro (x = 432 and 432 + 12 x 88.5 = 1494 um)
+PDN_VPITCH: 88.5
+PDN_VOFFSET: 22
+
+# the cut-off COB supply pads (bond pad only) and the pads of the other design have no core connection
+IGNORE_DISCONNECTED_MODULES:
+- gf180mcu_fd_io__bi_24t
+- gf180mcu_ws_ip__qrcode_id
+- gf180mcu_ws_ip__shuttle_id
+- gf180mcu_ws_ip__project_id
+- gf180mcu_ws_ip__logo
+- gf180mcu_ws_ip__marker
+- gf180mcu_gnss_io__vddx
+- gf180mcu_gnss_io__afe_n

@@ -1,0 +1,25 @@
+s21_ttc_fe_r20_c25_rf50_pex (RBP 20k CC 25um):
+  Gm output common mode: p-p 1.5-2.5 us 299.352 mV, 2.5-2.7 us (kick) 299.037 mV, last 1 us 456.450 mV, mean 755.26 mV
+  TIA I common mode: p-p 1.5-2.5 us 123.419 mV, 2.5-2.7 us (kick) 122.866 mV, last 1 us 424.581 mV, mean 788.12 mV
+  TIA I differential: p-p 1.5-2.5 us 15.816 mV, 2.5-2.7 us (kick) 15.756 mV, last 1 us 15.923 mV, mean -10.49 mV
+  RF 50 uV: TIA output at 4.142 MHz I 5.5788 mV, Q 5.5082 mV, gain 40.95 / 40.84 dB, Q/I -0.111 dB, phase -89.84 deg
+    2.50-4.00 us: I 5.5959 mV
+    4.00-5.50 us: I 5.5604 mV
+s21_ttc_fe_r20_c25_rf50 (RBP 20k CC 25um):
+  Gm output common mode: p-p 1.5-2.5 us 375.872 mV, 2.5-2.7 us (kick) 375.236 mV, last 1 us 540.656 mV, mean 757.79 mV
+  vbp_gm: p-p 1.5-2.5 us 611.007 mV, 2.5-2.7 us (kick) 587.060 mV, last 1 us 587.057 mV, mean 1978.99 mV
+  vcm_o: p-p 1.5-2.5 us 1997.811 mV, 2.5-2.7 us (kick) 1987.701 mV, last 1 us 1988.491 mV, mean 1648.38 mV
+  TIA I common mode: p-p 1.5-2.5 us 158.584 mV, 2.5-2.7 us (kick) 157.980 mV, last 1 us 470.258 mV, mean 788.72 mV
+  TIA I differential: p-p 1.5-2.5 us 21.103 mV, 2.5-2.7 us (kick) 20.480 mV, last 1 us 21.700 mV, mean -14.69 mV
+  RF 50 uV: TIA output at 4.142 MHz I 7.8735 mV, Q 7.7864 mV, gain 43.94 / 43.85 dB, Q/I -0.097 dB, phase -89.91 deg
+    2.50-4.00 us: I 7.8674 mV
+    4.00-5.50 us: I 7.8799 mV
+s21_ttc_fe_r20_c25_mil10x35_nocc1_rf50 (RBP 20k CC 25um MIL=10,35 NOCC=1):
+  Gm output common mode: p-p 1.5-2.5 us 2.212 mV, 2.5-2.7 us (kick) 0.538 mV, last 1 us 356.242 mV, mean 754.84 mV
+  vbp_gm: p-p 1.5-2.5 us 60.646 mV, 2.5-2.7 us (kick) 12.955 mV, last 1 us 12.884 mV, mean 1979.98 mV
+  vcm_o: p-p 1.5-2.5 us 21.259 mV, 2.5-2.7 us (kick) 8.125 mV, last 1 us 8.096 mV, mean 1649.12 mV
+  TIA I common mode: p-p 1.5-2.5 us 0.546 mV, 2.5-2.7 us (kick) 0.070 mV, last 1 us 370.779 mV, mean 787.85 mV
+  TIA I differential: p-p 1.5-2.5 us 16.334 mV, 2.5-2.7 us (kick) 16.148 mV, last 1 us 16.151 mV, mean -14.73 mV
+  RF 50 uV: TIA output at 4.142 MHz I 8.0676 mV, Q 7.9743 mV, gain 44.16 / 44.05 dB, Q/I -0.101 dB, phase -89.87 deg
+    2.50-4.00 us: I 8.0678 mV
+    4.00-5.50 us: I 8.0677 mV

@@ -1,0 +1,7 @@
+.subckt loop_filter_r5 VC VT VREF_CAP VSS
+XRZ z VC VSS ppolyf_u_1k r_width=1u r_length=10u
+XC1 z VREF_CAP cap_mim_2f0_m4m5_noshield c_width=86.09e-6 c_length=86.09e-6 m=4
+XC2 VC VREF_CAP cap_mim_2f0_m4m5_noshield c_width=49.49e-6 c_length=49.49e-6 m=1
+XRVT VT VC VSS ppolyf_u_1k r_width=2u r_length=4u
+XC3 VT VREF_CAP cap_mim_2f0_m4m5_noshield c_width=21.79e-6 c_length=21.79e-6 m=1
+.ends
